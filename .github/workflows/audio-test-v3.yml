@@ -1,0 +1,41 @@
+name: WRN audio test V3
+on:
+  push:
+    paths:
+      - '.github/workflows/audio-test-v3.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - name: Independent encoder check
+        run: |
+          ffmpeg -v error -f lavfi -i sine=frequency=440:duration=5 -c:a aac local.m4a
+          ffmpeg -v error -i local.m4a -b:a 320k local.mp3
+          ffprobe -v error -show_entries stream=codec_name,bit_rate,duration local.mp3
+      - name: Download open movie with fallback
+        run: |
+          for url in 'https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_stereo.avi' 'https://www.w3schools.com/html/mov_bbb.mp4' 'https://media.w3.org/2010/05/bunny/trailer.mp4'; do
+            if curl -fL --connect-timeout 15 --max-time 120 "$url" -o input.video && ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 input.video | grep -q .; then
+              echo "$url" > source.txt
+              exit 0
+            fi
+          done
+          exit 1
+      - name: Convert and verify
+        run: |
+          ffmpeg -v error -i input.video -map 0:a:0 -vn -ar 44100 -c:a libmp3lame -b:a 320k output.mp3
+          ffmpeg -v error -i output.mp3 -f null -
+          python3 -c 'import subprocess as s,json; p=lambda f:json.loads(s.check_output(["ffprobe","-v","error","-select_streams","a:0","-show_entries","stream=duration,bit_rate,codec_name","-of","json",f]))["streams"][0]; a,b=p("input.video"),p("output.mp3"); print(a,b); assert b["codec_name"]=="mp3" and int(b["bit_rate"])==320000 and abs(float(a["duration"])-float(b["duration"]))<1'
+          echo 'Big Buck Bunny, Blender Foundation, CC BY 3.0; audio extraction and MP3 encoding. https://peach.blender.org/about/' >> source.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wrn-test-v3
+          path: |
+            output.mp3
+            source.txt
+          retention-days: 1
