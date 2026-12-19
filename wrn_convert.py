@@ -8,31 +8,20 @@ def duration(p):
     return float(run("ffprobe","-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",str(p)).strip())
 run("ffmpeg","-version")
 run("ffprobe","-version")
-import unicodedata
-def norm(s):
-    return " ".join(unicodedata.normalize("NFKC",s).casefold().split())
 def discover(track):
-    # Jamendo provides full tracks with explicit download permission.
-    # Require exact artist/title and CC0 or CC BY for radio reuse.
     import os
-    client=os.environ.get("JAMENDO_CLIENT_ID")
-    if not client: return []
-    artist, sep, title=track["title"].partition(" – ")
-    if not sep: return []
-    query=urllib.parse.urlencode({"client_id":client,"format":"json","search":title,"limit":100,"include":"licenses"})
-    with urllib.request.urlopen("https://api.jamendo.com/v3.0/tracks/?"+query,timeout=30) as response:
+    key=os.environ.get("YOUTUBE_API_KEY")
+    if not key:
+        print("YouTube API key missing")
+        return []
+    query=urllib.parse.urlencode({"key":key,"part":"snippet","type":"video","q":track["title"],"maxResults":5})
+    with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/search?"+query,timeout=30) as response:
         data=json.load(response)
-    urls=[]
-    for item in data.get("results",[]):
-        if norm(item.get("artist_name",""))!=norm(artist) or norm(item.get("name",""))!=norm(title): continue
-        license_url=item.get("license_ccurl","")
-        if not (license_url.startswith("https://creativecommons.org/licenses/by/") or license_url.startswith("https://creativecommons.org/publicdomain/zero/")): continue
-        if not item.get("audiodownload_allowed"): continue
-        url=item.get("audiodownload","")
-        if url.startswith("https://"):
-            urls.append(url)
-            print("Licensed source:",item.get("id"),license_url,artist,title)
-    return urls[:3]
+    candidates=[{"title":i["snippet"]["title"],"channel":i["snippet"]["channelTitle"],"url":"https://www.youtube.com/watch?v="+i["id"]["videoId"]} for i in data.get("items",[]) if i.get("id",{}).get("videoId")]
+    (ROOT/("youtube-"+str(int(track["id"]))+".json")).write_text(json.dumps(candidates,ensure_ascii=False,indent=2))
+    print("YouTube candidates:",len(candidates),track["title"])
+    # Watch URLs are not downloadable audio sources. Use separately authorized media.
+    return []
 
 catalog=[]
 for track in json.loads((ROOT/"queue.json").read_text()):
