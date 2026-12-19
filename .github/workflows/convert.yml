@@ -13,9 +13,12 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: python3 wrn_convert.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - uses: actions/upload-artifact@v4
         with:
           name: wrn-verified-audio
           path: |
             audio/
             catalog.json
+            youtube-*.json
