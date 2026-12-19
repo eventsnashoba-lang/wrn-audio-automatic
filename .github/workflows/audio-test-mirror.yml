@@ -1,0 +1,29 @@
+name: WRN audio mirror test
+on:
+  push:
+    paths:
+      - '.github/workflows/audio-test-mirror.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Download open movie
+        run: curl --fail --location --retry 2 --max-time 180 'https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4' -o input.mp4
+      - name: Convert and verify
+        run: |
+          ffmpeg -nostdin -v error -i input.mp4 -map 0:a:0 -vn -c:a libmp3lame -b:a 320k output.mp3
+          ffmpeg -v error -i output.mp3 -f null -
+          python3 -c 'import subprocess as s,json; p=lambda f:json.loads(s.check_output(["ffprobe","-v","error","-select_streams","a:0","-show_entries","stream=duration,bit_rate,codec_name","-of","json",f]))["streams"][0]; a,b=p("input.mp4"),p("output.mp3"); print(a,b); assert b["codec_name"]=="mp3" and int(b["bit_rate"])==320000 and abs(float(a["duration"])-float(b["duration"]))<1'
+          printf 'Big Buck Bunny — Blender Foundation, CC BY 3.0. Audio extracted and encoded as MP3. https://peach.blender.org/about/\n' > attribution.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wrn-mirror-test-mp3
+          path: |
+            output.mp3
+            attribution.txt
+          retention-days: 1
