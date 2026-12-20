@@ -1,0 +1,40 @@
+name: WRN - Vevioz API check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/vevioz-api-check.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check provider status and formats on CC BY sample
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse
+          base = 'https://api.vevioz.com/api/v1/'
+          sample = 'https://youtu.be/YE7VzlLtp-4'
+          ok = True
+          for label, path in [('status','status'),('sample metadata','info?'+urllib.parse.urlencode({'url':sample}))]:
+              try:
+                  req = urllib.request.Request(base+path, headers={'Accept':'application/json'})
+                  with urllib.request.urlopen(req,timeout=20) as res:
+                      data=json.load(res)
+                      print(label, 'HTTP',res.status)
+                      if isinstance(data,dict):
+                          print('Response keys:', sorted(data.keys()))
+                          for key in ('status','success','title','formats','audio_formats','qualities','verification_required','error','message'):
+                              if key in data:
+                                  print(key, str(data[key])[:1500])
+                      else:
+                          print('Unexpected response type:',type(data).__name__)
+              except Exception as e:
+                  print(label, 'FAILED:',e)
+                  ok=False
+          print('Preflight only. No download job submitted; no MP3 generated.')
+          if not ok:
+              raise SystemExit(1)
+          PY
