@@ -39,7 +39,7 @@ jobs:
         run: |
           python - <<'PY'
           import os, json, urllib.parse, urllib.request
-          share = 'https://youtu.be/K9fISloOznc'
+          share = 'https://youtu.be/eN8avVVelSc?is=faQ9YbbdBe-DeCwG'
           video_id = urllib.parse.urlparse(share).path.strip('/')
           params = urllib.parse.urlencode({'part':'snippet,contentDetails,status','id':video_id,'key':os.environ['YOUTUBE_API_KEY']})
           try:
