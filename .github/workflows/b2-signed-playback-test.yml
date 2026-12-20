@@ -1,0 +1,51 @@
+name: B2 signed audio access test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/b2-signed-playback-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install boto3
+          ffmpeg -v error -f lavfi -i sine=frequency=440:duration=5 -b:a 320k demo.mp3
+      - name: Test signed audio HTTP access
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+        run: |
+          python - <<'PY'
+          import boto3, os, urllib.request, hashlib
+          from botocore.config import Config
+          s=boto3.client('s3',endpoint_url='https://s3.eu-central-003.backblazeb2.com',region_name='eu-central-003',config=Config(signature_version='s3v4'))
+          bucket='wrn-audio-cloud'
+          key='tests/signed-'+os.environ['GITHUB_RUN_ID']+'.mp3'
+          data=open('demo.mp3','rb').read()
+          result=s.put_object(Bucket=bucket,Key=key,Body=data,ContentType='audio/mpeg')
+          try:
+              url=s.generate_presigned_url('get_object',Params={'Bucket':bucket,'Key':key},ExpiresIn=120)
+              try:
+                  with urllib.request.urlopen(url,timeout=20) as r:
+                      received=r.read()
+                      assert r.status==200 and hashlib.sha256(received).digest()==hashlib.sha256(data).digest()
+                      print('SIGNED HTTP 200; audio integrity verified')
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'Range':'bytes=0-1023'}),timeout=20) as r:
+                      assert r.status==206 and r.read()==data[:1024]
+                      print('SIGNED RANGE HTTP 206 verified')
+                  open('verified.mp3','wb').write(received)
+              except Exception:
+                  print('Signed access verification failed')
+                  raise SystemExit(1) from None
+          finally:
+              args={'Bucket':bucket,'Key':key}
+              if result.get('VersionId'): args['VersionId']=result['VersionId']
+              s.delete_object(**args)
+          PY
+          ffmpeg -v error -i verified.mp3 -f null -
