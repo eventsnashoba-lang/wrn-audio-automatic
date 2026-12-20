@@ -1,0 +1,27 @@
+name: Bridge library test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/bridge-library-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install yt-dlp
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: |
+          python -m yt_dlp --version
+          python -m yt_dlp --no-playlist --max-filesize 100M -o demo.mp4 https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+          ffmpeg -v error -i demo.mp4 -vn -c:a libmp3lame -b:a 320k demo.mp3
+          ffmpeg -v error -xerror -i demo.mp3 -f null -
+          ffprobe -v error -show_entries format=duration,bit_rate demo.mp3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-audio
+          path: demo.mp3
