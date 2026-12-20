@@ -1,0 +1,42 @@
+name: WRN B2 storage test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/b2-storage-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install boto3
+      - name: Generate original test audio
+        run: ffmpeg -v error -f lavfi -i sine=frequency=440:duration=5 -c:a libmp3lame -b:a 320k demo.mp3
+      - name: Verify private B2 upload and download
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+        run: |
+          python - <<'PY'
+          import boto3, hashlib, os
+          s3 = boto3.client('s3', endpoint_url='https://s3.eu-central-003.backblazeb2.com', region_name='eu-central-003')
+          bucket = 'wrn-audio-cloud'
+          key = 'tests/demo-' + os.environ['GITHUB_RUN_ID'] + '.mp3'
+          data = open('demo.mp3','rb').read()
+          result = s3.put_object(Bucket=bucket, Key=key, Body=data, ContentType='audio/mpeg')
+          try:
+              received = s3.get_object(Bucket=bucket, Key=key)['Body'].read()
+              assert hashlib.sha256(data).digest() == hashlib.sha256(received).digest()
+              print('B2 round trip verified:', len(received), 'bytes')
+          finally:
+              args = dict(Bucket=bucket, Key=key)
+              if result.get('VersionId'):
+                  args['VersionId'] = result['VersionId']
+              s3.delete_object(**args)
+          PY
