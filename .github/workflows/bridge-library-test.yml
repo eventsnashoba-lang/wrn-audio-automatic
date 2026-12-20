@@ -33,3 +33,22 @@ jobs:
         with:
           name: demo-audio
           path: demo.mp3
+      - name: Verify YouTube share link metadata
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.parse, urllib.request
+          share = 'https://youtu.be/K9fISloOznc'
+          video_id = urllib.parse.urlparse(share).path.strip('/')
+          params = urllib.parse.urlencode({'part':'snippet,contentDetails,status','id':video_id,'key':os.environ['YOUTUBE_API_KEY']})
+          try:
+              with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/videos?' + params, timeout=30) as response:
+                  data = json.load(response)
+          except urllib.error.HTTPError as e:
+              raise SystemExit('YouTube API HTTP status: ' + str(e.code))
+          if not data.get('items'):
+              raise SystemExit('Video not found')
+          v = data['items'][0]
+          print(json.dumps({'id':v['id'],'title':v['snippet']['title'],'channel':v['snippet']['channelTitle'],'duration':v['contentDetails']['duration'],'regionRestriction':v['contentDetails'].get('regionRestriction'),'embeddable':v['status'].get('embeddable')},ensure_ascii=False))
+          PY
