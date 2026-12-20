@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Andrea Berg – Du hast mich tausendmal belogen",
+    "videoId": "t8zQyi61-wo",
+    "shareUrl": "https://youtu.be/t8zQyi61-wo",
+    "authorizedDownload": false
+  },
+  {
+    "id": 2,
+    "title": "Stereoact & Kerstin Ott – Die immer lacht",
+    "videoId": "Bkj3IVIO2Os",
+    "shareUrl": "https://youtu.be/Bkj3IVIO2Os",
+    "authorizedDownload": false
+  },
+  {
+    "id": 3,
+    "title": "Alvaro Soler – Sofia",
+    "videoId": "qaZ0oAh4evU",
+    "shareUrl": "https://youtu.be/qaZ0oAh4evU",
+    "authorizedDownload": false
+  },
+  {
+    "id": 4,
+    "title": "Purple Disco Machine – Hypnotized",
+    "videoId": "UbYQErtM9Zk",
+    "shareUrl": "https://youtu.be/UbYQErtM9Zk",
+    "authorizedDownload": false
+  },
+  {
+    "id": 5,
+    "title": "Avicii – Wake Me Up",
+    "videoId": "IcrbM1l_BoI",
+    "shareUrl": "https://youtu.be/IcrbM1l_BoI",
+    "authorizedDownload": false
+  }
+]
