@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "home-improvement",
+      "title": "Home Improvement",
+      "artist": "Josh Woodward",
+      "license": "CC BY 3.0 US",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/",
+      "source": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_Here_Today_-_10_-_Home_Improvement.ogg",
+      "object": "hyper-x1-test/vocal-50744007827.mp3",
+      "bitrate": 320
+    }
+  ]
+}
