@@ -9,11 +9,14 @@ IDS=['RJqoB25PKcU','cVzNlhXGNg4','d5TEafLZIP0']
 MAX_BYTES=100_000_000
 
 def call(url,headers,data=None):
-    if not url.startswith('https://') or not urllib.parse.urlsplit(url).hostname.endswith('.backblazeb2.com'):
+    p=urllib.parse.urlsplit(url)
+    if p.scheme!='https' or p.username or p.password or p.port not in (None,443) or not p.hostname or not p.hostname.endswith(('.backblazeb2.com','.backblaze.com')):
         raise RuntimeError('Invalid B2 host')
     req=urllib.request.Request(url,headers=headers,data=data)
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self,*args,**kwargs): return None
     try:
-        with urllib.request.urlopen(req,timeout=45) as r: return json.load(r)
+        with urllib.request.build_opener(NoRedirect()).open(req,timeout=45) as r: return json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError('B2 HTTP '+str(e.code)) from None
 
