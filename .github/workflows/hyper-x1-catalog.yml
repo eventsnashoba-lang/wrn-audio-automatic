@@ -1,0 +1,29 @@
+name: Hyper X1 automatic test catalog
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['publish_test_catalog.py','.github/workflows/hyper-x1-catalog.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hyper-x1-catalog-test
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/hyper-converter-x1-test'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install audio tools
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Recover licensed artist files, convert and publish private catalog
+        env:
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+        run: python3 publish_test_catalog.py
