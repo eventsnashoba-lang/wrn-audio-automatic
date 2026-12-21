@@ -1,0 +1,27 @@
+name: WRN converter isolated test
+on:
+  push:
+    branches:
+      - hyper-converter-x1-test
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: wrn-hyper-converter-isolated-test
+  cancel-in-progress: true
+jobs:
+  conversion-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    if: github.ref == 'refs/heads/hyper-converter-x1-test'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies
+        run: |
+          command -v ffmpeg && command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          command -v curl
+      - name: Convert five authorized tracks
+        run: |
+          python3 hyper_converter.py --queue test_queue.json --workers 4 --limit-gb 1 --out output
+          python3 export_manifest.py output/report_queue.json
+          python3 -c 'import json; d=json.load(open("output/player_manifest.json")); assert len(d["tracks"]) == 5; assert all(t["bitrate"]==320000 for t in d["tracks"]); print("Five verified MP3s and manifest; no remote upload.")'
