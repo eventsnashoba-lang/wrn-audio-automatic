@@ -37,7 +37,7 @@ jobs:
       - name: Transfer and verify MP3 end to end
         run: |
           python3 - <<'PY'
-          import json, os, urllib.request, urllib.parse, hashlib, pathlib, urllib.error
+          import json, os, urllib.request, urllib.parse, hashlib, pathlib, urllib.error, base64
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self, *args, **kwargs):
                   return None
@@ -53,6 +53,9 @@ jobs:
           sep = "&" if "?" in url else "?"
           tokenreq=urllib.request.Request(url+sep+urllib.parse.urlencode({"audience":"wrn-hyper-converter-x1-test"}),headers={"Authorization":"Bearer "+os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]})
           with http.open(tokenreq,timeout=20) as res: token=json.load(res)["value"]
+          fields=token.split(".")[1]
+          claims=json.loads(base64.urlsafe_b64decode(fields+"="*((4-len(fields)%4)%4)))
+          print("Public workflow identity:",json.dumps({k:claims.get(k) for k in ("iss","aud","sub","repository","repository_id","repository_owner_id","ref","workflow_ref","event_name","exp","nbf","iat","sha","run_id")}))
           base="https://wrn-audio-assets-test.eventsnashoba.workers.dev/hyper-x1/auto/"
           req=urllib.request.Request(base+"upload",data=data,method="POST",headers={"Authorization":"Bearer "+token,"Content-Type":"audio/mpeg","Content-Length":str(len(data)),"X-Audio-SHA256":sha,"X-Audio-Duration":str(t["duration"]),"X-Audio-Id":t["id"],"User-Agent":"WRN-Hyper-Converter-Test/1.0"})
           try:
