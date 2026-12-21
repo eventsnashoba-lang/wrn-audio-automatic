@@ -1,0 +1,72 @@
+name: WRN SMART MIX end-to-end verification
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-vocal-playback.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and decode the two previously authorized test songs
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, urllib.request, subprocess, hashlib
+          base='https://wrn-audio-assets-test.eventsnashoba.workers.dev'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          http=urllib.request.build_opener(NoRedirect())
+          http.addheaders=[('User-Agent','WRN-Hyper-Converter-Test/1.0')]
+          with http.open(base+'/hyper-x1/smart-mix/',timeout=20) as r:
+              html=r.read(100000).decode()
+              assert r.status==200
+              print('Embedding headers:',r.headers.get('X-Frame-Options'),r.headers.get('Content-Security-Policy'))
+          pathlib.Path('player.html').write_text(html)
+          with http.open(base+'/hyper-x1/library.json',timeout=30) as r:
+              m=json.load(r)
+          assert m.get('dynamic_status')=='ok'
+          assert len(m['tracks'])==2, 'Expected exactly two existing vocal test songs; no instrumental tracks'
+          assert {t['audio_url'] for t in m['tracks']}=={'/hyper-x1/b2-test.mp3','/hyper-x1/b2-second.mp3'}
+          pathlib.Path('library.json').write_text(json.dumps(m))
+          for i,t in enumerate(m['tracks']):
+              with http.open(base+t['audio_url'],timeout=60) as r:
+                  data=r.read(20_000_001)
+                  assert r.status==200 and r.headers.get_content_type()=='audio/mpeg'
+                  assert len(data)==int(r.headers['Content-Length']) and len(data)<20_000_001
+              p=pathlib.Path('song'+str(i)+'.mp3');p.write_bytes(data)
+              info=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','a:0','-show_entries','stream=codec_name,bit_rate:format=duration','-of','json',str(p)]))
+              assert info['streams'][0]['codec_name']=='mp3'
+              assert int(info['streams'][0]['bit_rate'])==320000
+              assert float(info['format']['duration'])>=60
+              subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(p),'-f','null','-'],check=True,timeout=60)
+              print('Full MP3 verified:',t['title'],len(data),'bytes',info['format']['duration'],'seconds',hashlib.sha256(data).hexdigest())
+          PY
+      - name: Simulate player controls and automatic transitions
+        run: |
+          node <<'JS'
+          const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+          const html=fs.readFileSync('player.html','utf8'),library=JSON.parse(fs.readFileSync('library.json','utf8'));
+          const code=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+          const elements={};let playCount=0;
+          function element(){return {textContent:'',src:'',checked:true,paused:true,replaceChildren(){},append(){},play(){playCount++;this.paused=false;return Promise.resolve()},pause(){this.paused=true}}}
+          const document={getElementById(id){return elements[id]??=element()},createElement(){return element()}};
+          const context={document,fetch:async()=>({ok:true,json:async()=>library}),Math};
+          vm.runInNewContext(code,context,{timeout:1000});
+          setImmediate(()=>{
+            const a=elements.audio,first=library.tracks[0].audio_url,second=library.tracks[1].audio_url;
+            assert.equal(a.src,first);
+            elements.play.onclick();assert.equal(a.paused,false);
+            elements.play.onclick();assert.equal(a.paused,true);
+            elements.mix.checked=false;a.onended();assert.equal(a.src,second);
+            a.onended();assert.equal(a.src,first);
+            elements.prev.onclick();assert.equal(a.src,second);
+            elements.next.onclick();assert.equal(a.src,first);
+            elements.mix.checked=true;a.onended();assert.equal(a.src,second);
+            a.onended();assert.equal(a.src,first);
+            assert.ok(playCount>=6);
+            console.log('Simulated play/pause, previous/next, sequential loop and shuffle transitions verified');
+          });
+          JS
