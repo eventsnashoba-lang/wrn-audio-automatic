@@ -27,3 +27,28 @@ jobs:
           B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
           B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
         run: python3 publish_test_catalog.py
+      - name: Verify five tracks from the test player
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, re
+          base='https://wrn-audio-assets-test.eventsnashoba.workers.dev'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          http=urllib.request.build_opener(NoRedirect())
+          http.addheaders=[('User-Agent','WRN-Hyper-Converter-Test/1.0')]
+          with http.open(base+'/hyper-x1/library.json',timeout=30) as r:
+              library=json.load(r)
+          assert library.get('dynamic_status')=='ok', 'Dynamic catalog unavailable'
+          tracks=library['tracks']
+          assert library['added']==3 and len(tracks)==5, 'Unexpected number of tracks'
+          assert len({t['audio_url'] for t in tracks})==5
+          for track in tracks:
+              path=track['audio_url']
+              assert re.fullmatch(r'/hyper-x1/(b2-test\.mp3|b2-second\.mp3|catalog-audio/[A-Za-z0-9_-]{11}\.mp3)',path)
+              with http.open(urllib.request.Request(base+path,headers={'Range':'bytes=0-4095'}),timeout=30) as r:
+                  data=r.read(4096)
+                  assert r.status==206 and r.headers.get_content_type()=='audio/mpeg' and len(data)==4096
+                  assert data[:3]==b'ID3' or (data[0]==255 and data[1]&224==224)
+                  print('Verified MP3:',track['title'],r.headers.get('Content-Range'))
+          print('Five tracks available in dynamic test catalog')
+          PY
