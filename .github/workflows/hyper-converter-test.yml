@@ -54,11 +54,13 @@ jobs:
           tokenreq=urllib.request.Request(url+sep+urllib.parse.urlencode({"audience":"wrn-hyper-converter-x1-test"}),headers={"Authorization":"Bearer "+os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]})
           with http.open(tokenreq,timeout=20) as res: token=json.load(res)["value"]
           base="https://wrn-audio-assets-test.eventsnashoba.workers.dev/hyper-x1/auto/"
-          req=urllib.request.Request(base+"upload",data=data,method="POST",headers={"Authorization":"Bearer "+token,"Content-Type":"audio/mpeg","Content-Length":str(len(data)),"X-Audio-SHA256":sha,"X-Audio-Duration":str(t["duration"]),"X-Audio-Id":t["id"]})
+          req=urllib.request.Request(base+"upload",data=data,method="POST",headers={"Authorization":"Bearer "+token,"Content-Type":"audio/mpeg","Content-Length":str(len(data)),"X-Audio-SHA256":sha,"X-Audio-Duration":str(t["duration"]),"X-Audio-Id":t["id"],"User-Agent":"WRN-Hyper-Converter-Test/1.0"})
           try:
               with http.open(req,timeout=45) as res: receipt=json.load(res)
           except urllib.error.HTTPError as e:
-              print("Upload rejected: HTTP",e.code)
+              print("Upload rejected: HTTP",e.code,"server:",e.headers.get("Server"),"type:",e.headers.get("Content-Type"),"ray:",e.headers.get("CF-Ray"))
+              message=e.read(1500).decode("utf-8","replace").replace(token,"[REDACTED]")
+              print("Response:",message[:800])
               raise SystemExit(1)
           assert receipt["ok"] and receipt["sha256"]==sha and str(receipt["run_id"])==os.environ["GITHUB_RUN_ID"]
           with http.open(base+"manifest.json",timeout=20) as r: online=json.load(r)["tracks"][0]
