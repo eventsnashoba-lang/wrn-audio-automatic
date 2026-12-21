@@ -1,0 +1,22 @@
+name: Hyper X1 Backblaze smoke test
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-b2-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate original test audio and upload
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.B2_HYPER_X1_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_HYPER_X1_APPLICATION_KEY }}
+          AWS_DEFAULT_REGION: eu-central-003
+          AWS_MAX_ATTEMPTS: '1'
+        run: |
+          set -eu
+          ffmpeg -hide_banner -loglevel error -f lavfi -i sine=frequency=440:duration=3 -c:a libmp3lame -b:a 320k /tmp/hyper-x1.mp3
+          aws --endpoint-url https://s3.eu-central-003.backblazeb2.com s3api put-object --bucket wrn-audio-cloud --key hyper-x1-test/smoke-${GITHUB_RUN_ID}.mp3 --body /tmp/hyper-x1.mp3 --content-type audio/mpeg
