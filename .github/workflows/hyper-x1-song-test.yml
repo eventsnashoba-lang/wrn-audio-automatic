@@ -1,0 +1,56 @@
+name: Hyper X1 authorized song test
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-song-test.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Retrieve artist-hosted song and upload
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+          AWS_DEFAULT_REGION: eu-central-003
+          AWS_MAX_ATTEMPTS: '1'
+        run: |
+          set -eu
+          curl --fail --location --max-time 60 --max-filesize 30000000 'https://www.joshwoodward.com/mp3/JoshWoodward-SameBoat.mp3' -o /tmp/source.mp3
+          ffmpeg -hide_banner -loglevel error -i /tmp/source.mp3 -vn -c:a libmp3lame -b:a 320k /tmp/hyper-x1.mp3
+          ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/hyper-x1.mp3 | awk '{if ($1 < 120 || $1 > 600) exit 1}'
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error, base64, hashlib
+          def request(url, headers, data=None):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as e:
+                  print("Backblaze HTTP status:", e.code)
+                  raise SystemExit(1)
+          credentials = os.environ["AWS_ACCESS_KEY_ID"] + ":" + os.environ["AWS_SECRET_ACCESS_KEY"]
+          auth = request("https://api.backblazeb2.com/b2api/v3/b2_authorize_account", {"Authorization": "Basic " + base64.b64encode(credentials.encode()).decode()})
+          storage = auth["apiInfo"]["storageApi"]
+          allowed = storage.get("allowed", storage)
+          bucket = allowed.get("bucketId")
+          if "writeFiles" not in allowed.get("capabilities", []):
+              raise SystemExit("No writeFiles permission")
+          if not bucket:
+              listing = request(storage["apiUrl"] + "/b2api/v3/b2_list_buckets", {"Authorization": auth["authorizationToken"], "Content-Type": "application/json"}, json.dumps({"accountId": auth["accountId"], "bucketName": "wrn-audio-cloud"}).encode())
+              matches = [b for b in listing["buckets"] if b["bucketName"] == "wrn-audio-cloud"]
+              if len(matches) != 1:
+                  raise SystemExit("Target bucket not confirmed")
+              bucket = matches[0]["bucketId"]
+          elif allowed.get("bucketName") != "wrn-audio-cloud":
+              raise SystemExit("Unexpected bucket")
+          upload = request(storage["apiUrl"] + "/b2api/v3/b2_get_upload_url", {"Authorization": auth["authorizationToken"], "Content-Type": "application/json"}, json.dumps({"bucketId": bucket}).encode())
+          data = open("/tmp/hyper-x1.mp3", "rb").read()
+          name = "hyper-x1-test/song-" + os.environ["GITHUB_RUN_ID"] + ".mp3"
+          result = request(upload["uploadUrl"], {"Authorization": upload["authorizationToken"], "X-Bz-File-Name": name, "Content-Type": "audio/mpeg", "X-Bz-Content-Sha1": hashlib.sha1(data).hexdigest()}, data)
+          assert result["fileName"] == name and result["contentLength"] == len(data)
+          print("Verified upload:", name, len(data), "bytes")
+          PY
