@@ -13,6 +13,21 @@ def read(name): return json.loads((ROOT/'hyper-x1'/name).read_text())['tracks']
 def url_ok(value):
     p=urllib.parse.urlsplit(value)
     return p.scheme=='https' and p.hostname and not p.username and not p.password and not p.query and not p.fragment and p.port in (None,443)
+def pending_jobs(approved, existing, limit=5):
+    """Select the next new unique recordings, not just the first five entries."""
+    pending=[]
+    names=set(existing)
+    for t in approved:
+        ident='v-'+hashlib.sha256((str(t['number'])+'|'+t['artist']+'|'+t['title']).encode()).hexdigest()[:20]
+        name=PREFIX+ident+'.mp3'
+        if name in names:
+            continue
+        names.add(name)
+        pending.append((t,ident,name))
+        if len(pending)>=limit:
+            break
+    return pending
+
 def main():
     candidates={x['number']:x for x in read('vocal-candidates.json')}
     tracks=read('approved-vocal-sources.json')
@@ -47,10 +62,9 @@ def main():
     if listing.get('nextFileName'): raise RuntimeError('Test catalog limit exceeded')
     existing={f['fileName']:f for f in listing['files']}
     used=sum(f['contentLength'] for f in existing.values())
-    for t in approved[:5]:
-        ident='v-'+hashlib.sha256((str(t['number'])+'|'+t['artist']+'|'+t['title']).encode()).hexdigest()[:20]
-        name=PREFIX+ident+'.mp3'
-        if name in existing: print('Already present:',t['title']);continue
+    pending=pending_jobs(approved,existing)
+    print('New recordings selected for this batch:',len(pending))
+    for t,ident,name in pending:
         with tempfile.TemporaryDirectory() as d:
             src=pathlib.Path(d)/'source.audio';dst=pathlib.Path(d)/'out.mp3'
             subprocess.run(['curl','--fail','--silent','--show-error','--proto','=https','--max-time','60','--max-filesize','30000000','-o',str(src),t['direct_audio_url']],check=True,timeout=70)
