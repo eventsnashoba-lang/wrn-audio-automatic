@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Generate original test audio and upload
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.B2_HYPER_X1_KEY_ID }}
