@@ -1,0 +1,61 @@
+name: Hyper X1 playback verification
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-playback-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify test player, catalog and MP3 byte ranges
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error, sys, re
+          base = 'https://wrn-audio-assets-test.eventsnashoba.workers.dev'
+          def get(path, headers=None, method='GET'):
+              return urllib.request.urlopen(urllib.request.Request(base+path, headers=headers or {}, method=method), timeout=15)
+          try:
+              with get('/hyper-x1/smart-mix/') as response:
+                  assert response.status == 200 and b'ELARA SMART MIX' in response.read(50000)
+              with get('/hyper-x1/library.json') as response:
+                  catalog = json.load(response)
+              tracks = catalog['tracks']
+              assert tracks
+              print('Catalog:', len(tracks), 'tracks')
+          except Exception as e:
+              print('Catalog/player failure:', type(e).__name__, str(e)[:180])
+              sys.exit(1)
+          failures = 0
+          for track in tracks[:5]:
+              path = track['audio_url']
+              if path not in ('/hyper-x1/b2-test.mp3','/hyper-x1/b2-second.mp3'):
+                  print('Unexpected route; skipped')
+                  failures += 1
+                  continue
+              try:
+                  with get(path, {'Range':'bytes=0-4095'}) as response:
+                      data = response.read(4096)
+                      cr = response.headers.get('Content-Range','')
+                      assert response.status == 206, 'Range not supported'
+                      assert response.headers.get_content_type() == 'audio/mpeg', 'Not audio/mpeg'
+                      assert data[:3] == b'ID3' or (len(data)>1 and data[0]==255 and data[1]&224==224), 'Invalid MP3 signature'
+                      m = re.fullmatch(r'bytes 0-4095/([0-9]+)',cr)
+                      assert m and int(m[1]) > 4096 and len(data)==4096, 'Invalid range'
+                      print(track['title'], 'MP3 range verified, total bytes:', m[1])
+              except urllib.error.HTTPError as e:
+                  try:
+                      diagnostic=json.loads(e.read(2048))
+                      safe={k:diagnostic.get(k) for k in ('stage','status','reason','kind') if k in diagnostic}
+                  except Exception:
+                      safe={}
+                  print(track['title'], 'HTTP', e.code, safe)
+                  failures += 1
+              except Exception as e:
+                  print(track['title'], type(e).__name__, str(e)[:180])
+                  failures += 1
+          sys.exit(bool(failures))
+          PY
