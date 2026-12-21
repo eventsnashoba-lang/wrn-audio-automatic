@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "mode": "vocal-only",
+  "discovery_platforms": [
+    "YouTube",
+    "TikTok"
+  ],
+  "selection": {
+    "full_song": true,
+    "vocals_required": true,
+    "voice": [
+      "female",
+      "male",
+      "mixed"
+    ],
+    "exclude": [
+      "instrumental",
+      "short_clip",
+      "duplicate",
+      "unlicensed_audio",
+      "unverified_download",
+      "Suno"
+    ],
+    "quality": "full studio recording or approved full remix",
+    "energy": "moderate to upbeat; neither too aggressive nor too calm",
+    "batch_review": 5
+  },
+  "youtube": [
+    "Schlager Hits CD",
+    "Deutsche Schlager Hits 2026",
+    "Schlager Party Hits",
+    "Discofox",
+    "German/French/international Pop",
+    "Dance Pop",
+    "Eurodance",
+    "EDM Festival",
+    "Deep House",
+    "Tropical House",
+    "Electro Pop",
+    "Dance Remix",
+    "Latino",
+    "Reggaeton",
+    "Afrobeat",
+    "Reggae Gold",
+    "Reggae Greatest Hits",
+    "Dancehall",
+    "Strictly the Best",
+    "K-Pop",
+    "C-Pop",
+    "J-Pop",
+    "T-Pop",
+    "Bollywood",
+    "Asian Pop",
+    "International Dance Charts",
+    "BRAVO Hits",
+    "The Dome",
+    "Die ultimative Chartshow",
+    "Megahits",
+    "Best of Remix",
+    "Club Sounds",
+    "Future Trance",
+    "Kontor",
+    "Dream Dance",
+    "Sunshine Live",
+    "Après Ski",
+    "Ballermann",
+    "Modern Disco",
+    "80s–2000s vocal remixes"
+  ],
+  "tiktok": [
+    "Viral Hits",
+    "Trending Songs",
+    "Top Songs",
+    "Breakout Songs",
+    "Viral Remixes",
+    "Global Viral Hits",
+    "Viral EDM",
+    "Viral Dance",
+    "Viral Schlager",
+    "Viral Pop",
+    "Viral Afrobeat",
+    "Viral Latino",
+    "Viral Asian Pop"
+  ],
+  "publication": {
+    "require_individually_verified_full_vocal_source": true,
+    "require_download_and_broadcast_rights": true,
+    "mp3_bitrate": 320000,
+    "test_only": true,
+    "nightly_discovery_local_time": "02:00",
+    "no_new_costs": true
+  },
+  "first_validated_titles": [
+    {
+      "artist": "Andrea Berg",
+      "title": "Du hast mich tausendmal belogen"
+    },
+    {
+      "artist": "Stereoact & Kerstin Ott",
+      "title": "Die immer lacht"
+    },
+    {
+      "artist": "Alvaro Soler",
+      "title": "Sofia"
+    },
+    {
+      "artist": "Purple Disco Machine",
+      "title": "Hypnotized"
+    },
+    {
+      "artist": "Avicii",
+      "title": "Wake Me Up"
+    }
+  ],
+  "note": "Validated titles are editorial selections, not proof of permission or possession of audio. No automatic publication without verified rights."
+}
