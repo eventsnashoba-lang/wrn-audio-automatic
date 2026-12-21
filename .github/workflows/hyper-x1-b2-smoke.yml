@@ -21,4 +21,26 @@ jobs:
         run: |
           set -eu
           ffmpeg -hide_banner -loglevel error -f lavfi -i sine=frequency=440:duration=3 -c:a libmp3lame -b:a 320k /tmp/hyper-x1.mp3
-          aws --endpoint-url https://s3.eu-central-003.backblazeb2.com s3api put-object --bucket wrn-audio-cloud --key hyper-x1-test/smoke-${GITHUB_RUN_ID}.mp3 --body /tmp/hyper-x1.mp3 --content-type audio/mpeg
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error, base64, hashlib
+          def request(url, headers, data=None):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as e:
+                  print("Backblaze HTTP status:", e.code)
+                  raise SystemExit(1)
+          credentials = os.environ["AWS_ACCESS_KEY_ID"] + ":" + os.environ["AWS_SECRET_ACCESS_KEY"]
+          auth = request("https://api.backblazeb2.com/b2api/v3/b2_authorize_account", {"Authorization": "Basic " + base64.b64encode(credentials.encode()).decode()})
+          storage = auth["apiInfo"]["storageApi"]
+          allowed = storage.get("allowed", storage)
+          bucket = allowed.get("bucketId")
+          if not bucket or allowed.get("bucketName") != "wrn-audio-cloud":
+              raise SystemExit("Expected restricted bucket not confirmed")
+          upload = request(storage["apiUrl"] + "/b2api/v3/b2_get_upload_url", {"Authorization": auth["authorizationToken"], "Content-Type": "application/json"}, json.dumps({"bucketId": bucket}).encode())
+          data = open("/tmp/hyper-x1.mp3", "rb").read()
+          name = "hyper-x1-test/smoke-" + os.environ["GITHUB_RUN_ID"] + ".mp3"
+          result = request(upload["uploadUrl"], {"Authorization": upload["authorizationToken"], "X-Bz-File-Name": name, "Content-Type": "audio/mpeg", "X-Bz-Content-Sha1": hashlib.sha1(data).hexdigest()}, data)
+          assert result["fileName"] == name and result["contentLength"] == len(data)
+          print("Verified upload:", name, len(data), "bytes")
+          PY
