@@ -11,15 +11,24 @@ concurrency:
   cancel-in-progress: true
 jobs:
   conversion-test:
-    runs-on: ubuntu-latest
-    timeout-minutes: 8
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
     if: github.ref == 'refs/heads/hyper-converter-x1-test'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Dependencies
         run: |
-          command -v ffmpeg && command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           command -v curl
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            archive="$RUNNER_TEMP/ffmpeg-pinned.tar.xz"
+            curl --fail --silent --show-error --location --retry 1 --max-time 300 --proto '=https' --proto-redir '=https' https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-20-12-53/ffmpeg-n8.1.4-43-gfc652537fd-linux64-gpl-8.1.tar.xz -o "$archive"
+            echo "4fc9e0f805c68fcd1b75f1a766d5644d2147721d95bd6c9147619ae8888e49f2  $archive" | sha256sum -c -
+            mkdir -p "$RUNNER_TEMP/ffmpeg-pinned"
+            tar -xJf "$archive" -C "$RUNNER_TEMP/ffmpeg-pinned" --strip-components=1
+            echo "$RUNNER_TEMP/ffmpeg-pinned/bin" >> "$GITHUB_PATH"
+            "$RUNNER_TEMP/ffmpeg-pinned/bin/ffmpeg" -version | head -n 1
+            "$RUNNER_TEMP/ffmpeg-pinned/bin/ffprobe" -version | head -n 1
+          fi
       - name: Convert five authorized tracks
         run: |
           python3 hyper_converter.py --queue test_queue.json --workers 4 --limit-gb 1 --out output
