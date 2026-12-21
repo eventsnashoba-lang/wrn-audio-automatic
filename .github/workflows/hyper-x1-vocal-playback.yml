@@ -68,11 +68,11 @@ jobs:
             assert.equal(a.src,first);
             elements.play.onclick();assert.equal(a.paused,false);
             elements.play.onclick();assert.equal(a.paused,true);
-            elements.mix.checked=false;a.onended();assert.equal(a.src,second);
+            document.getElementById('mix').checked=false;a.onended();assert.equal(a.src,second);
             a.onended();assert.equal(a.src,first);
             elements.prev.onclick();assert.equal(a.src,second);
             elements.next.onclick();assert.equal(a.src,first);
-            elements.mix.checked=true;a.onended();assert.equal(a.src,second);
+            document.getElementById('mix').checked=true;a.onended();assert.equal(a.src,second);
             a.onended();assert.equal(a.src,first);
             assert.ok(playCount>=6);
             console.log('Simulated play/pause, previous/next, sequential loop and shuffle transitions verified');
