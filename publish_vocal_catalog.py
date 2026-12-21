@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""WRN isolated vocal queue: only explicitly verified, complete licensed sources."""
+import hashlib, json, os, pathlib, re, subprocess, tempfile, urllib.parse
+from publish_test_catalog import call
+from hyper_converter import probe, validate, digest
+import base64
+
+PREFIX='hyper-x1-test/vocal-catalog/'
+BUCKET='wrn-audio-cloud'
+CAP=100_000_000
+ROOT=pathlib.Path(__file__).parent
+def read(name): return json.loads((ROOT/'hyper-x1'/name).read_text())['tracks']
+def url_ok(value):
+    p=urllib.parse.urlsplit(value)
+    return p.scheme=='https' and p.hostname and not p.username and not p.password and not p.query and not p.fragment and p.port in (None,443)
+def main():
+    candidates={x['number']:x for x in read('vocal-candidates.json')}
+    tracks=read('approved-vocal-sources.json')
+    approved=[]
+    for t in tracks:
+        c=candidates.get(t.get('number'))
+        if not c or (t.get('title'),t.get('artist'))!=(c['title'],c['artist']): raise ValueError('Candidate mismatch')
+        if not all(t.get(k) is True for k in ('vocal_verified','full_recording_verified','free_download_verified','transcoding_verified','public_radio_streaming_verified','rights_reviewed')): raise ValueError('Missing rights or vocals verification')
+        if not all(isinstance(t.get(k),str) and url_ok(t[k]) for k in ('direct_audio_url','rights_evidence_url','source_page')): raise ValueError('Invalid source or evidence URL')
+        host=urllib.parse.urlsplit(t['direct_audio_url']).hostname.lower()
+        if any(host==d or host.endswith('.'+d) for d in ('youtube.com','youtu.be','googlevideo.com','tiktok.com','tiktokcdn.com','spotify.com','apple.com')): raise ValueError('Streaming platform source forbidden')
+        if not isinstance(t.get('license'),str) or not t['license'].strip() or not 60<=float(t['duration_seconds'])<=900: raise ValueError('Invalid license/duration')
+        approved.append(t)
+    print('Candidates:',len(candidates),'Approved sources:',len(approved))
+    if not approved:
+        print('No approved sources; no download or upload attempted.')
+        return
+    key=os.environ['B2_KEY_ID']+':'+os.environ['B2_APPLICATION_KEY']
+    auth=call('https://api.backblazeb2.com/b2api/v3/b2_authorize_account',{'Authorization':'Basic '+base64.b64encode(key.encode()).decode()})
+    s=auth['apiInfo']['storageApi']; a=s.get('allowed',s)
+    h={'Authorization':auth['authorizationToken'],'Content-Type':'application/json'}
+    def api(name,body):
+        return call(s['apiUrl']+'/b2api/v3/'+name,h,json.dumps(body).encode())
+    bucket=a.get('bucketId')
+    if bucket and a.get('bucketName')!=BUCKET: raise RuntimeError('Wrong bucket')
+    if not bucket:
+        matches=api('b2_list_buckets',{'accountId':auth['accountId'],'bucketName':BUCKET})['buckets']
+        if len(matches)!=1: raise RuntimeError('Wrong bucket')
+        bucket=matches[0]['bucketId']
+    if not {'listFiles','writeFiles'}.issubset(a['capabilities']): raise RuntimeError('Writer must list and write files')
+    listing=api('b2_list_file_names',{'bucketId':bucket,'prefix':PREFIX,'maxFileCount':100})
+    if listing.get('nextFileName'): raise RuntimeError('Test catalog limit exceeded')
+    existing={f['fileName']:f for f in listing['files']}
+    used=sum(f['contentLength'] for f in existing.values())
+    for t in approved[:5]:
+        ident='v-'+hashlib.sha256((str(t['number'])+'|'+t['artist']+'|'+t['title']).encode()).hexdigest()[:20]
+        name=PREFIX+ident+'.mp3'
+        if name in existing: print('Already present:',t['title']);continue
+        with tempfile.TemporaryDirectory() as d:
+            src=pathlib.Path(d)/'source.audio';dst=pathlib.Path(d)/'out.mp3'
+            subprocess.run(['curl','--fail','--silent','--show-error','--proto','=https','--max-time','60','--max-filesize','30000000','-o',str(src),t['direct_audio_url']],check=True,timeout=70)
+            original=probe(src)
+            if abs(original['duration']-float(t['duration_seconds']))>3: raise RuntimeError('Recording duration mismatch')
+            subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',str(src),'-map','0:a:0','-vn','-map_metadata','-1','-c:a','libmp3lame','-b:a','320k','-ac','2','-ar','44100','-metadata','title='+t['title'],'-metadata','artist='+t['artist'],'-metadata','comment='+t['license']+'; '+t['rights_evidence_url']+'; transcoded to 320 kbps',str(dst)],check=True,timeout=120)
+            info=validate(dst,original);data=dst.read_bytes()
+            if used+len(data)>CAP: raise RuntimeError('Vocal test storage cap reached')
+            sha=digest(dst)
+            meta=dict(id=ident,title=t['title'],artist=t['artist'],license=t['license'],license_url=t['rights_evidence_url'],author_page=t['source_page'],duration=info['duration'],bitrate=320000,sha256=sha,modified='Transcoded to 320 kbps',vocal_verified=True,rights_reviewed=True)
+            encoded=urllib.parse.quote(json.dumps(meta,ensure_ascii=True,separators=(',',':')),safe='')
+            if len(encoded)>5000: raise ValueError('Metadata too large')
+            upload=api('b2_get_upload_url',{'bucketId':bucket})
+            receipt=call(upload['uploadUrl'],{'Authorization':upload['authorizationToken'],'X-Bz-File-Name':name,'Content-Type':'audio/mpeg','X-Bz-Content-Sha1':hashlib.sha1(data).hexdigest(),'X-Bz-Info-wrnmeta':encoded},data)
+            assert receipt['fileName']==name and receipt['contentLength']==len(data) and receipt['contentSha1']==hashlib.sha1(data).hexdigest()
+            used+=len(data);existing[name]=receipt
+            print('Published:',t['title'],len(data),'bytes')
+    print('Vocal test storage:',used,'bytes')
+if __name__=='__main__':main()
