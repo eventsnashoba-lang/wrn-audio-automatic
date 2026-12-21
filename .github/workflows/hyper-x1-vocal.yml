@@ -1,0 +1,29 @@
+name: WRN vocal catalog test
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths:
+      - hyper-x1/vocal-candidates.json
+      - hyper-x1/approved-vocal-sources.json
+      - publish_vocal_catalog.py
+      - .github/workflows/hyper-x1-vocal.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hyper-x1-vocal-test
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/hyper-converter-x1-test'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate queue and publish approved vocal files
+        env:
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+        run: |
+          python3 -m py_compile publish_vocal_catalog.py
+          python3 publish_vocal_catalog.py
