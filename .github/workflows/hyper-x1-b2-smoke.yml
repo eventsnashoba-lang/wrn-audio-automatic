@@ -14,8 +14,8 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Generate original test audio and upload
         env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.B2_HYPER_X1_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_HYPER_X1_APPLICATION_KEY }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_APPLICATION_KEY }}
           AWS_DEFAULT_REGION: eu-central-003
           AWS_MAX_ATTEMPTS: '1'
         run: |
@@ -35,8 +35,16 @@ jobs:
           storage = auth["apiInfo"]["storageApi"]
           allowed = storage.get("allowed", storage)
           bucket = allowed.get("bucketId")
-          if not bucket or allowed.get("bucketName") != "wrn-audio-cloud":
-              raise SystemExit("Expected restricted bucket not confirmed")
+          if "writeFiles" not in allowed.get("capabilities", []):
+              raise SystemExit("No writeFiles permission")
+          if not bucket:
+              listing = request(storage["apiUrl"] + "/b2api/v3/b2_list_buckets", {"Authorization": auth["authorizationToken"], "Content-Type": "application/json"}, json.dumps({"accountId": auth["accountId"], "bucketName": "wrn-audio-cloud"}).encode())
+              matches = [b for b in listing["buckets"] if b["bucketName"] == "wrn-audio-cloud"]
+              if len(matches) != 1:
+                  raise SystemExit("Target bucket not confirmed")
+              bucket = matches[0]["bucketId"]
+          elif allowed.get("bucketName") != "wrn-audio-cloud":
+              raise SystemExit("Unexpected bucket")
           upload = request(storage["apiUrl"] + "/b2api/v3/b2_get_upload_url", {"Authorization": auth["authorizationToken"], "Content-Type": "application/json"}, json.dumps({"bucketId": bucket}).encode())
           data = open("/tmp/hyper-x1.mp3", "rb").read()
           name = "hyper-x1-test/smoke-" + os.environ["GITHUB_RUN_ID"] + ".mp3"
