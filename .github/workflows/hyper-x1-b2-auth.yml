@@ -1,0 +1,36 @@
+name: B2 isolated authentication comparison
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-b2-auth.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Compare credentials without printing secrets
+        env:
+          OLD_ID: ${{ secrets.B2_KEY_ID }}
+          OLD_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+          NEW_ID: ${{ secrets.B2_HYPER_X1_KEY_ID }}
+          NEW_KEY: ${{ secrets.B2_HYPER_X1_APPLICATION_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, base64, urllib.request, urllib.error
+          for label in ('OLD','NEW'):
+              key_id, key = os.environ[label+'_ID'].strip(), os.environ[label+'_KEY'].strip()
+              if not key_id or not key:
+                  print(label, 'missing credential')
+                  continue
+              token = base64.b64encode((key_id+':'+key).encode()).decode()
+              req = urllib.request.Request('https://api.backblazeb2.com/b2api/v3/b2_authorize_account', headers={'Authorization':'Basic '+token})
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      print(label, 'HTTP', response.status)
+              except urllib.error.HTTPError as e:
+                  print(label, 'HTTP', e.code)
+              except urllib.error.URLError:
+                  print(label, 'network error')
+          PY
