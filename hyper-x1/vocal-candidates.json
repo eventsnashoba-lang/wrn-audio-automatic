@@ -1,0 +1,677 @@
+{
+  "version": 1,
+  "mode": "vocal-only",
+  "note": "Public music references only; no audio files, no rights granted by discovery, no automatic extraction.",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "I Adore You",
+      "artist": "HUGEL, Topic, Arash & Daecolm",
+      "genre": "Afro house",
+      "discovery": "youtube",
+      "youtube_id": "KiIc54yyktw",
+      "reference": "https://www.youtube.com/watch?v=KiIc54yyktw",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 2,
+      "title": "Makeba",
+      "artist": "Jain",
+      "genre": "Pop",
+      "discovery": "tiktok",
+      "youtube_id": null,
+      "reference": "https://www.aufeminin.com/actualite-musicale/jain-devoile-le-clip-absolument-genial-de-makeba-s2069860.html",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 3,
+      "title": "Du hast mich tausendmal belogen (Rekord Mix 2026)",
+      "artist": "Andrea Berg",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": null,
+      "reference": "https://music.apple.com/us/album/du-hast-mich-tausendmal-belogen-rekord-mix-2026-single/6781299973",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 4,
+      "title": "Endless Summer",
+      "artist": "Alan Walker & Zak Abel",
+      "genre": "Dance pop",
+      "discovery": "tiktok",
+      "youtube_id": "No4Ku3NGQOU",
+      "reference": "https://www.youtube.com/watch?v=No4Ku3NGQOU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 5,
+      "title": "El Perdón",
+      "artist": "Nicky Jam & Enrique Iglesias",
+      "genre": "Latin pop",
+      "discovery": "youtube",
+      "youtube_id": null,
+      "reference": "https://www.sonymusic.es/lanzamientos/nicky-jam-enrique-iglesias-estrenan-el-video-de-el-perdon-la-cancion-numero-1-en-espana/",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 6,
+      "title": "If We Ever Broke Up",
+      "artist": "Mae Stephens",
+      "genre": "Pop",
+      "discovery": "tiktok",
+      "youtube_id": null,
+      "reference": "https://www.universal-music.co.jp/mae-stephens/news/2023-04-07-2/",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 7,
+      "title": "Sweat (A La La La La Long)",
+      "artist": "Inner Circle",
+      "genre": "Reggae",
+      "discovery": "youtube",
+      "youtube_id": null,
+      "reference": "https://sflcn.com/inner-circle-sweat-a-la-la-la-la-long/",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 8,
+      "title": "Si Antes Te Hubiera Conocido",
+      "artist": "KAROL G",
+      "genre": "Merengue",
+      "discovery": "tiktok",
+      "youtube_id": "MgsdDfdGdHc",
+      "reference": "https://www.youtube.com/watch?v=MgsdDfdGdHc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 9,
+      "title": "Jhoome Jo Pathaan",
+      "artist": "Vishal-Shekhar, Arijit Singh & Sukriti Kakar",
+      "genre": "Bollywood",
+      "discovery": "youtube",
+      "youtube_id": "YxWlaYCA8MU",
+      "reference": "https://www.youtube.com/watch?v=YxWlaYCA8MU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 10,
+      "title": "Cupid (Twin Version)",
+      "artist": "FIFTY FIFTY",
+      "genre": "K-pop",
+      "discovery": "tiktok",
+      "youtube_id": null,
+      "reference": "https://open.spotify.com/intl-tr/track/5pMPNxZz50iup8cXchRHxm",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 11,
+      "title": "Rude",
+      "artist": "MAGIC!",
+      "genre": "Reggae pop",
+      "discovery": "youtube",
+      "youtube_id": null,
+      "reference": "https://www.thebandmagic.com/videos/v/rude",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 12,
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "genre": "Pop",
+      "discovery": "tiktok",
+      "youtube_id": null,
+      "reference": "https://www.universalmusic.ca/2024/04/12/sabrina-carpenter-espresso-new-single-official-video-out-now/",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 13,
+      "title": "The Nights",
+      "artist": "Avicii",
+      "genre": "EDM",
+      "discovery": "youtube",
+      "youtube_id": null,
+      "reference": "https://www.universal-music.de/avicii/videos/the-nights-356203",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 14,
+      "title": "Perfect Night",
+      "artist": "LE SSERAFIM",
+      "genre": "K-pop",
+      "discovery": "tiktok",
+      "youtube_id": null,
+      "reference": "https://www.billboard-japan.com/d%20news/detail/131299/2",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 15,
+      "title": "Regenbogenfarben",
+      "artist": "Kerstin Ott & Helene Fischer",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": null,
+      "reference": "https://open.spotify.com/album/3fMQJsjzCNPNH4mJcCULvC",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 16,
+      "title": "Spider",
+      "artist": "GIMS & DYSTINCT",
+      "genre": "Afro pop",
+      "discovery": "tiktok",
+      "youtube_id": "aUjAD7g2JWA",
+      "reference": "https://www.youtube.com/watch?v=aUjAD7g2JWA",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 17,
+      "title": "Şımarık",
+      "artist": "Tarkan",
+      "genre": "Pop turque",
+      "discovery": "youtube",
+      "youtube_id": "cpp69ghR1IM",
+      "reference": "https://www.youtube.com/watch?v=cpp69ghR1IM",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 18,
+      "title": "Rush",
+      "artist": "Ayra Starr",
+      "genre": "Afrobeats",
+      "discovery": "tiktok",
+      "youtube_id": "crtQSTYWtqE",
+      "reference": "https://www.youtube.com/watch?v=crtQSTYWtqE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 19,
+      "title": "Kirari",
+      "artist": "Fujii Kaze",
+      "genre": "J-pop",
+      "discovery": "youtube",
+      "youtube_id": "TcLLpZBWsck",
+      "reference": "https://www.youtube.com/watch?v=TcLLpZBWsck",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 20,
+      "title": "Pedro",
+      "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
+      "genre": "Dance",
+      "discovery": "tiktok",
+      "youtube_id": null,
+      "reference": "https://jaxomyxagatinoromeroxraffaellacarra.lnk.to/Pedro",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 21,
+      "title": "Hypnotized",
+      "artist": "Purple Disco Machine & Sophie and the Giants",
+      "genre": "Nu disco / dance pop",
+      "discovery": "youtube",
+      "youtube_id": "uMme1L7bvj4",
+      "reference": "https://www.youtube.com/watch?v=uMme1L7bvj4",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 23,
+      "title": "Calm Down",
+      "artist": "Rema",
+      "genre": "Afropop",
+      "discovery": "youtube",
+      "youtube_id": "Fm4WiX6i1FE",
+      "reference": "https://www.youtube.com/watch?v=Fm4WiX6i1FE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 24,
+      "title": "(It Goes Like) Nanana",
+      "artist": "Peggy Gou",
+      "genre": "House mélodique",
+      "discovery": "youtube",
+      "youtube_id": "P1jK0yKj5jI",
+      "reference": "https://www.youtube.com/watch?v=P1jK0yKj5jI",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 25,
+      "title": "Alors on danse (Radio Edit)",
+      "artist": "Stromae",
+      "genre": "Dance pop / electro",
+      "discovery": "youtube",
+      "youtube_id": "gUbeQ7eb3nc",
+      "reference": "https://www.youtube.com/watch?v=gUbeQ7eb3nc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 26,
+      "title": "Never Going Home",
+      "artist": "Kungs",
+      "genre": "Dance pop / house",
+      "discovery": "youtube",
+      "youtube_id": "b52HCuCSMPo",
+      "reference": "https://www.youtube.com/watch?v=b52HCuCSMPo",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 27,
+      "title": "Water",
+      "artist": "Tyla",
+      "genre": "Afropop / amapiano",
+      "discovery": "youtube",
+      "youtube_id": "Z_4uvlzSlgE",
+      "reference": "https://www.youtube.com/watch?v=Z_4uvlzSlgE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 28,
+      "title": "Sofia",
+      "artist": "Álvaro Soler",
+      "genre": "Latin pop",
+      "discovery": "youtube",
+      "youtube_id": "kqN_-OAGa28",
+      "reference": "https://www.youtube.com/watch?v=kqN_-OAGa28",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 29,
+      "title": "UP",
+      "artist": "INNA",
+      "genre": "Dance pop",
+      "discovery": "youtube",
+      "youtube_id": "y7hgJ0DaleY",
+      "reference": "https://www.youtube.com/watch?v=y7hgJ0DaleY",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 30,
+      "title": "Where Are You Now",
+      "artist": "Lost Frequencies & Calum Scott",
+      "genre": "Melodic house",
+      "discovery": "youtube",
+      "youtube_id": "-23UKjwu_10",
+      "reference": "https://www.youtube.com/watch?v=-23UKjwu_10",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 31,
+      "title": "Overdrive",
+      "artist": "Ofenbach & Norma Jean Martine",
+      "genre": "Dance pop",
+      "discovery": "youtube",
+      "youtube_id": "BkoE4m9gA_M",
+      "reference": "https://www.youtube.com/watch?v=BkoE4m9gA_M",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 193,
+      "title": "Hey! Baby",
+      "artist": "Bruce Channel",
+      "genre": "Oldies / Eis am Stiel",
+      "discovery": "youtube",
+      "youtube_id": "knwhV_uUNb0",
+      "reference": "https://www.youtube.com/watch?v=knwhV_uUNb0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 194,
+      "title": "Hey Paula",
+      "artist": "Paul & Paula",
+      "genre": "Oldies / love",
+      "discovery": "youtube",
+      "youtube_id": "AasCYEPsvFc",
+      "reference": "https://www.youtube.com/watch?v=AasCYEPsvFc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 226,
+      "title": "Hachikō",
+      "artist": "Fujii Kaze",
+      "genre": "J-pop / dance",
+      "discovery": "youtube",
+      "youtube_id": "i-b6IrfPsss",
+      "reference": "https://www.youtube.com/watch?v=i-b6IrfPsss",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 227,
+      "title": "Super Star",
+      "artist": "S.H.E",
+      "genre": "Mandopop / pop rock",
+      "discovery": "youtube",
+      "youtube_id": "ShgAspeDRds",
+      "reference": "https://www.youtube.com/watch?v=ShgAspeDRds",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 228,
+      "title": "Pantropiko",
+      "artist": "BINI",
+      "genre": "OPM / tropical pop",
+      "discovery": "youtube",
+      "youtube_id": "L4KvD79RwbM",
+      "reference": "https://www.youtube.com/watch?v=L4KvD79RwbM",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 229,
+      "title": "One More Time",
+      "artist": "Kylie Minogue",
+      "genre": "Dance pop / disco",
+      "discovery": "youtube",
+      "youtube_id": "CyL0_jJ_XMc",
+      "reference": "https://www.youtube.com/watch?v=CyL0_jJ_XMc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 230,
+      "title": "Oh! Carol",
+      "artist": "Neil Sedaka",
+      "genre": "Oldies / pop rock'n'roll",
+      "discovery": "youtube",
+      "youtube_id": "c4lLcMW0KsU",
+      "reference": "https://www.youtube.com/watch?v=c4lLcMW0KsU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 231,
+      "title": "โต๊ะริม (Melt)",
+      "artist": "NONT TANONT",
+      "genre": "T-pop / love",
+      "discovery": "youtube",
+      "youtube_id": "79ucr8WTBIY",
+      "reference": "https://www.youtube.com/watch?v=79ucr8WTBIY",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 232,
+      "title": "Crush",
+      "artist": "Yuna feat. Usher",
+      "genre": "Pop R&B / love",
+      "discovery": "youtube",
+      "youtube_id": "zEN5ssnldUw",
+      "reference": "https://www.youtube.com/watch?v=zEN5ssnldUw",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 233,
+      "title": "Pandangan Pertama",
+      "artist": "RAN",
+      "genre": "Pop indonésienne / groove",
+      "discovery": "youtube",
+      "youtube_id": "DeWlw6jn-qw",
+      "reference": "https://www.youtube.com/watch?v=DeWlw6jn-qw",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 234,
+      "title": "The Feels",
+      "artist": "TWICE",
+      "genre": "K-pop / disco dance",
+      "discovery": "youtube",
+      "youtube_id": "pQBntSH-qFA",
+      "reference": "https://www.youtube.com/watch?v=pQBntSH-qFA",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 235,
+      "title": "Relight My Fire (Single Version)",
+      "artist": "Dan Hartman",
+      "genre": "Disco / oldies",
+      "discovery": "youtube",
+      "youtube_id": "zxNTvVkTQ1M",
+      "reference": "https://www.youtube.com/watch?v=zxNTvVkTQ1M",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 236,
+      "title": "Plastic Love",
+      "artist": "Mariya Takeuchi",
+      "genre": "City Pop",
+      "discovery": "youtube",
+      "youtube_id": "u6y5NSiRPOw",
+      "reference": "https://www.youtube.com/watch?v=u6y5NSiRPOw",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 237,
+      "title": "海闊天空 (Boundless Oceans, Vast Skies)",
+      "artist": "Beyond",
+      "genre": "Cantopop / rock",
+      "discovery": "youtube",
+      "youtube_id": "-zTOPqlfOec",
+      "reference": "https://www.youtube.com/watch?v=-zTOPqlfOec",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 238,
+      "title": "Chaleya",
+      "artist": "Arijit Singh & Shilpa Rao",
+      "genre": "Bollywood / dance love",
+      "discovery": "youtube",
+      "youtube_id": "V_jp5_VAzXk",
+      "reference": "https://www.youtube.com/watch?v=V_jp5_VAzXk",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 239,
+      "title": "Warum hast Du nicht nein gesagt",
+      "artist": "Roland Kaiser & Maite Kelly",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "0MVy0VQfxUU",
+      "reference": "https://www.youtube.com/watch?v=0MVy0VQfxUU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 240,
+      "title": "Long Tall Sally",
+      "artist": "Little Richard",
+      "genre": "Oldies / Eis am Stiel",
+      "discovery": "youtube",
+      "youtube_id": "p_kTSQ40V1k",
+      "reference": "https://www.youtube.com/watch?v=p_kTSQ40V1k",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 241,
+      "title": "hate that i made you love me",
+      "artist": "Ariana Grande",
+      "genre": "Pop",
+      "discovery": "tiktok",
+      "youtube_id": "7CUz7Ec7cWc",
+      "reference": "https://www.youtube.com/watch?v=7CUz7Ec7cWc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 242,
+      "title": "Hãy Trao Cho Anh",
+      "artist": "Sơn Tùng M-TP feat. Snoop Dogg",
+      "genre": "V-Pop / tropical dance",
+      "discovery": "youtube",
+      "youtube_id": "emMR03tG2CE",
+      "reference": "https://www.youtube.com/watch?v=emMR03tG2CE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 243,
+      "title": "Torero",
+      "artist": "Chayanne",
+      "genre": "Latin dance pop",
+      "discovery": "youtube",
+      "youtube_id": "dZwxgfKsG0Y",
+      "reference": "https://www.youtube.com/watch?v=dZwxgfKsG0Y",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 244,
+      "title": "Sunny",
+      "artist": "Boney M.",
+      "genre": "Disco",
+      "discovery": "youtube",
+      "youtube_id": "aNKGUaWb0kE",
+      "reference": "https://www.youtube.com/watch?v=aNKGUaWb0kE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 245,
+      "title": "Dopamine",
+      "artist": "Purple Disco Machine feat. Eyelar",
+      "genre": "Nu disco / EDM",
+      "discovery": "youtube",
+      "youtube_id": "i4YlQ2J3tMk",
+      "reference": "https://www.youtube.com/watch?v=i4YlQ2J3tMk",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 246,
+      "title": "江南 (River South)",
+      "artist": "JJ Lin",
+      "genre": "Mandopop",
+      "discovery": "youtube",
+      "youtube_id": "QUNcX9Z3Mqo",
+      "reference": "https://www.youtube.com/watch?v=QUNcX9Z3Mqo",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 247,
+      "title": "Bukan Cinta Biasa",
+      "artist": "Siti Nurhaliza",
+      "genre": "Pop malaisienne / love",
+      "discovery": "youtube",
+      "youtube_id": "9WLCiqddu5M",
+      "reference": "https://www.youtube.com/watch?v=9WLCiqddu5M",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 248,
+      "title": "1000 und 1 Nacht (Zoom!) (Remastered 2011)",
+      "artist": "Klaus Lage",
+      "genre": "Pop rock allemand",
+      "discovery": "youtube",
+      "youtube_id": "s-Sqe30hn4U",
+      "reference": "https://www.youtube.com/watch?v=s-Sqe30hn4U",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 249,
+      "title": "Angel",
+      "artist": "Shaggy feat. Rayvon",
+      "genre": "Reggae pop",
+      "discovery": "youtube",
+      "youtube_id": "_APQB2-Um-I",
+      "reference": "https://www.youtube.com/watch?v=_APQB2-Um-I",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 250,
+      "title": "Buga (Lo Lo Lo)",
+      "artist": "Kizz Daniel & Tekno",
+      "genre": "Afrobeats",
+      "discovery": "youtube",
+      "youtube_id": "naUp-yR0QjQ",
+      "reference": "https://www.youtube.com/watch?v=naUp-yR0QjQ",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 251,
+      "title": "カタオモイ (Kataomoi)",
+      "artist": "Aimer",
+      "genre": "J-Pop / love",
+      "discovery": "youtube",
+      "youtube_id": "GcXurBc6vao",
+      "reference": "https://www.youtube.com/watch?v=GcXurBc6vao",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 252,
+      "title": "Satu Bulan",
+      "artist": "Bernadya",
+      "genre": "Pop indonésienne / love",
+      "discovery": "youtube",
+      "youtube_id": "z-XHpftdXEE",
+      "reference": "https://www.youtube.com/watch?v=z-XHpftdXEE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 253,
+      "title": "Ah W Noss",
+      "artist": "Nancy Ajram",
+      "genre": "Pop orientale",
+      "discovery": "youtube",
+      "youtube_id": "Qncea8NtFAE",
+      "reference": "https://www.youtube.com/watch?v=Qncea8NtFAE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 254,
+      "title": "Risk It All",
+      "artist": "Bruno Mars",
+      "genre": "Pop / love",
+      "discovery": "tiktok",
+      "youtube_id": "BF2_ipR1OI0",
+      "reference": "https://www.youtube.com/watch?v=BF2_ipR1OI0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 255,
+      "title": "十年 (Ten Years)",
+      "artist": "Eason Chan",
+      "genre": "Mandopop",
+      "discovery": "youtube",
+      "youtube_id": "vBFc6PTO_9w",
+      "reference": "https://www.youtube.com/watch?v=vBFc6PTO_9w",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 256,
+      "title": "IS IT",
+      "artist": "Tyla",
+      "genre": "Amapiano / pop",
+      "discovery": "youtube",
+      "youtube_id": "Ng76SFK8Vnc",
+      "reference": "https://www.youtube.com/watch?v=Ng76SFK8Vnc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 257,
+      "title": "quédate",
+      "artist": "Beéle",
+      "genre": "Latino / afro-pop",
+      "discovery": "youtube",
+      "youtube_id": "jxQHd9Y2JWU",
+      "reference": "https://www.youtube.com/watch?v=jxQHd9Y2JWU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 258,
+      "title": "Nakupenda",
+      "artist": "Chike feat. Ric Hassani",
+      "genre": "Afropop / love",
+      "discovery": "youtube",
+      "youtube_id": "z7H7Z8U-aUE",
+      "reference": "https://www.youtube.com/watch?v=z7H7Z8U-aUE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 259,
+      "title": "Khayalon Se Aage",
+      "artist": "Vishal Mishra, María José Llergo & Vernat",
+      "genre": "Fusion indo-espagnole / love",
+      "discovery": "youtube",
+      "youtube_id": "CREVR7p6nWk",
+      "reference": "https://www.youtube.com/watch?v=CREVR7p6nWk",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 260,
+      "title": "SWIM",
+      "artist": "BTS",
+      "genre": "K-Pop",
+      "discovery": "youtube",
+      "youtube_id": "qZTVU04UOO4",
+      "reference": "https://www.youtube.com/watch?v=qZTVU04UOO4",
+      "audio_status": "awaiting_verified_authorized_source"
+    }
+  ]
+}
