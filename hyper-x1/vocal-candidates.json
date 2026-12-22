@@ -49,8 +49,8 @@
       "artist": "Nicky Jam & Enrique Iglesias",
       "genre": "Latin pop",
       "discovery": "youtube",
-      "youtube_id": null,
-      "reference": "https://www.sonymusic.es/lanzamientos/nicky-jam-enrique-iglesias-estrenan-el-video-de-el-perdon-la-cancion-numero-1-en-espana/",
+      "youtube_id": "zs6aDvOTlMo",
+      "reference": "https://www.youtube.com/watch?v=zs6aDvOTlMo",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -59,8 +59,8 @@
       "artist": "Mae Stephens",
       "genre": "Pop",
       "discovery": "tiktok",
-      "youtube_id": null,
-      "reference": "https://www.universal-music.co.jp/mae-stephens/news/2023-04-07-2/",
+      "youtube_id": "4tXrPj2JJ_c",
+      "reference": "https://www.youtube.com/watch?v=4tXrPj2JJ_c",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -69,8 +69,8 @@
       "artist": "Inner Circle",
       "genre": "Reggae",
       "discovery": "youtube",
-      "youtube_id": null,
-      "reference": "https://sflcn.com/inner-circle-sweat-a-la-la-la-la-long/",
+      "youtube_id": "AdIer7rKyq0",
+      "reference": "https://www.youtube.com/watch?v=AdIer7rKyq0",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -99,8 +99,8 @@
       "artist": "FIFTY FIFTY",
       "genre": "K-pop",
       "discovery": "tiktok",
-      "youtube_id": null,
-      "reference": "https://open.spotify.com/intl-tr/track/5pMPNxZz50iup8cXchRHxm",
+      "youtube_id": "OFDTqxlgWOw",
+      "reference": "https://www.youtube.com/watch?v=OFDTqxlgWOw",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -109,8 +109,8 @@
       "artist": "MAGIC!",
       "genre": "Reggae pop",
       "discovery": "youtube",
-      "youtube_id": null,
-      "reference": "https://www.thebandmagic.com/videos/v/rude",
+      "youtube_id": "3WzamI8QD2s",
+      "reference": "https://www.youtube.com/watch?v=3WzamI8QD2s",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -119,8 +119,8 @@
       "artist": "Sabrina Carpenter",
       "genre": "Pop",
       "discovery": "tiktok",
-      "youtube_id": null,
-      "reference": "https://www.universalmusic.ca/2024/04/12/sabrina-carpenter-espresso-new-single-official-video-out-now/",
+      "youtube_id": "kIft-LUHHVA",
+      "reference": "https://www.youtube.com/watch?v=kIft-LUHHVA",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -129,8 +129,8 @@
       "artist": "Avicii",
       "genre": "EDM",
       "discovery": "youtube",
-      "youtube_id": null,
-      "reference": "https://www.universal-music.de/avicii/videos/the-nights-356203",
+      "youtube_id": "W4C-NEWrnSQ",
+      "reference": "https://www.youtube.com/watch?v=W4C-NEWrnSQ",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -139,8 +139,8 @@
       "artist": "LE SSERAFIM",
       "genre": "K-pop",
       "discovery": "tiktok",
-      "youtube_id": null,
-      "reference": "https://www.billboard-japan.com/d%20news/detail/131299/2",
+      "youtube_id": "Gqfq_8jPw8Q",
+      "reference": "https://www.youtube.com/watch?v=Gqfq_8jPw8Q",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -149,8 +149,8 @@
       "artist": "Kerstin Ott & Helene Fischer",
       "genre": "Schlager",
       "discovery": "youtube",
-      "youtube_id": null,
-      "reference": "https://open.spotify.com/album/3fMQJsjzCNPNH4mJcCULvC",
+      "youtube_id": "GxdjY3-zDmY",
+      "reference": "https://www.youtube.com/watch?v=GxdjY3-zDmY",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -199,8 +199,8 @@
       "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
       "genre": "Dance",
       "discovery": "tiktok",
-      "youtube_id": null,
-      "reference": "https://jaxomyxagatinoromeroxraffaellacarra.lnk.to/Pedro",
+      "youtube_id": "5WXs6hzsuZs",
+      "reference": "https://www.youtube.com/watch?v=5WXs6hzsuZs",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -301,6 +301,116 @@
       "discovery": "youtube",
       "youtube_id": "BkoE4m9gA_M",
       "reference": "https://www.youtube.com/watch?v=BkoE4m9gA_M",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 32,
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "genre": "Dance pop",
+      "discovery": "youtube",
+      "youtube_id": "Oegx79NrvVs",
+      "reference": "https://www.youtube.com/watch?v=Oegx79NrvVs",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 33,
+      "title": "Jerusalema",
+      "artist": "Master KG feat. Nomcebo Zikode",
+      "genre": "Afro house",
+      "discovery": "youtube",
+      "youtube_id": "sHatfoYEQo0",
+      "reference": "https://www.youtube.com/watch?v=sHatfoYEQo0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 34,
+      "title": "Love Tonight (Original)",
+      "artist": "Shouse",
+      "genre": "House vocale",
+      "discovery": "youtube",
+      "youtube_id": "WVjK8fjmzkc",
+      "reference": "https://www.youtube.com/watch?v=WVjK8fjmzkc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 35,
+      "title": "Shakira: Bzrp Music Sessions, Vol. 53/66",
+      "artist": "Shakira & Bizarrap",
+      "genre": "Latin pop",
+      "discovery": "youtube",
+      "youtube_id": "HK_XI1MPKW0",
+      "reference": "https://www.youtube.com/watch?v=HK_XI1MPKW0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 36,
+      "title": "Stereo Love",
+      "artist": "Edward Maya & Vika Jigulina",
+      "genre": "House vocale",
+      "discovery": "youtube",
+      "youtube_id": "W80rrFI9b_A",
+      "reference": "https://www.youtube.com/watch?v=W80rrFI9b_A",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 37,
+      "title": "Come",
+      "artist": "Jain",
+      "genre": "Pop",
+      "discovery": "youtube",
+      "youtube_id": "JLi3LBCEzN4",
+      "reference": "https://www.youtube.com/watch?v=JLi3LBCEzN4",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 38,
+      "title": "Close Your Eyes",
+      "artist": "KSHMR & Tungevaag",
+      "genre": "EDM vocal",
+      "discovery": "youtube",
+      "youtube_id": "nd3NojPk1rQ",
+      "reference": "https://www.youtube.com/watch?v=nd3NojPk1rQ",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 39,
+      "title": "APT.",
+      "artist": "ROSÉ & Bruno Mars",
+      "genre": "K-pop / pop",
+      "discovery": "youtube",
+      "youtube_id": "DiTd771WumE",
+      "reference": "https://www.youtube.com/watch?v=DiTd771WumE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 40,
+      "title": "Ego (Radio Edit)",
+      "artist": "Willy William",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "youtube_id": "IIW2Gch1wec",
+      "reference": "https://www.youtube.com/watch?v=IIW2Gch1wec",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 190,
+      "title": "Mr. Lonely",
+      "artist": "Bobby Vinton",
+      "genre": "Oldies / love",
+      "discovery": "youtube",
+      "youtube_id": "ASEK1UPX1VU",
+      "reference": "https://www.youtube.com/watch?v=ASEK1UPX1VU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 191,
+      "title": "Sealed With A Kiss",
+      "artist": "Brian Hyland",
+      "genre": "Oldies / love",
+      "discovery": "youtube",
+      "youtube_id": "qsvTtp-n_a0",
+      "reference": "https://www.youtube.com/watch?v=qsvTtp-n_a0",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -671,6 +781,206 @@
       "discovery": "youtube",
       "youtube_id": "qZTVU04UOO4",
       "reference": "https://www.youtube.com/watch?v=qZTVU04UOO4",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 261,
+      "title": "日不落 (Sun Will Never Set)",
+      "artist": "Jolin Tsai",
+      "genre": "Mandopop / dance",
+      "discovery": "youtube",
+      "youtube_id": "qiIBo1teoq0",
+      "reference": "https://www.youtube.com/watch?v=qiIBo1teoq0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 262,
+      "title": "夜の踊り子 (Yoru no Odoriko)",
+      "artist": "Sakanaction",
+      "genre": "J-pop / dance rock",
+      "discovery": "tiktok",
+      "youtube_id": "F8e2ohz1Jwg",
+      "reference": "https://www.youtube.com/watch?v=F8e2ohz1Jwg",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 263,
+      "title": "Atemlos durch die Nacht",
+      "artist": "Helene Fischer",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "ZIjv7CVLFxA",
+      "reference": "https://www.youtube.com/watch?v=ZIjv7CVLFxA",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 264,
+      "title": "MORENA",
+      "artist": "Luan Santana",
+      "genre": "Sertanejo pop",
+      "discovery": "tiktok",
+      "youtube_id": "tLQyvOgr5KQ",
+      "reference": "https://www.youtube.com/watch?v=tLQyvOgr5KQ",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 265,
+      "title": "七里香 (Orange Jasmine)",
+      "artist": "Jay Chou",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "U8E3j6y__BA",
+      "reference": "https://www.youtube.com/watch?v=U8E3j6y__BA",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 266,
+      "title": "好きすぎて滅！ (Suki Sugite Metsu!)",
+      "artist": "M!LK",
+      "genre": "J-pop",
+      "discovery": "tiktok",
+      "youtube_id": "14cxcH1eiPc",
+      "reference": "https://www.youtube.com/watch?v=14cxcH1eiPc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 267,
+      "title": "Stupid Cupid",
+      "artist": "Connie Francis",
+      "genre": "Oldies / pop",
+      "discovery": "youtube",
+      "youtube_id": "Y3edk9xfoUI",
+      "reference": "https://www.youtube.com/watch?v=Y3edk9xfoUI",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 268,
+      "title": "Lush Life",
+      "artist": "Zara Larsson",
+      "genre": "Dance pop",
+      "discovery": "tiktok",
+      "youtube_id": "RG-D4bcg54s",
+      "reference": "https://www.youtube.com/watch?v=RG-D4bcg54s",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 269,
+      "title": "甜蜜蜜 (Tian Mi Mi)",
+      "artist": "Teresa Teng",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "RPrGpS5aMfc",
+      "reference": "https://www.youtube.com/watch?v=RPrGpS5aMfc",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 270,
+      "title": "Stecu Stecu",
+      "artist": "Faris Adam",
+      "genre": "Pop / dance indonésienne",
+      "discovery": "tiktok",
+      "youtube_id": "NUx9pSR1a4o",
+      "reference": "https://www.youtube.com/watch?v=NUx9pSR1a4o",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 271,
+      "title": "Tala",
+      "artist": "Sarah Geronimo",
+      "genre": "OPM / dance",
+      "discovery": "youtube",
+      "youtube_id": "h9MxmEQ-B-Q",
+      "reference": "https://www.youtube.com/watch?v=h9MxmEQ-B-Q",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 272,
+      "title": "Tabola Bale",
+      "artist": "Silet Open Up, Jacson Seran, Juan Reza & Diva Aurel",
+      "genre": "Dance pop indonésienne",
+      "discovery": "tiktok",
+      "youtube_id": "wvKy2vNReiw",
+      "reference": "https://www.youtube.com/watch?v=wvKy2vNReiw",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 273,
+      "title": "Your Love (9PM)",
+      "artist": "ATB, Topic & A7S",
+      "genre": "EDM mélodique vocal",
+      "discovery": "youtube",
+      "youtube_id": "gPxjpWi97wg",
+      "reference": "https://www.youtube.com/watch?v=gPxjpWi97wg",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 274,
+      "title": "พี่ชอบหนูที่สุดเลย (I Like You The Most)",
+      "artist": "PONCHET feat. VARINZ",
+      "genre": "T-pop",
+      "discovery": "tiktok",
+      "youtube_id": "wlR6wjs-a_Q",
+      "reference": "https://www.youtube.com/watch?v=wlR6wjs-a_Q",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 275,
+      "title": "Automatic",
+      "artist": "Hikaru Utada",
+      "genre": "J-pop / R&B",
+      "discovery": "youtube",
+      "youtube_id": "rJM0U6vTovM",
+      "reference": "https://www.youtube.com/watch?v=rJM0U6vTovM",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 276,
+      "title": "Me Chamando de Paixão (Sonsual)",
+      "artist": "Jorge Ben Jor",
+      "genre": "Samba / pop",
+      "discovery": "tiktok",
+      "youtube_id": "5MlIZo29lTs",
+      "reference": "https://www.youtube.com/watch?v=5MlIZo29lTs",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 277,
+      "title": "Ghungroo (From WAR)",
+      "artist": "Vishal-Shekhar, Arijit Singh & Shilpa Rao",
+      "genre": "Bollywood / dance",
+      "discovery": "youtube",
+      "youtube_id": "7SHohKbEKog",
+      "reference": "https://www.youtube.com/watch?v=7SHohKbEKog",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 278,
+      "title": "Copines",
+      "artist": "Aya Nakamura",
+      "genre": "Afropop",
+      "discovery": "tiktok",
+      "youtube_id": "aykb9pGfTR4",
+      "reference": "https://www.youtube.com/watch?v=aykb9pGfTR4",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 279,
+      "title": "You Can Get It If You Really Want",
+      "artist": "Jimmy Cliff",
+      "genre": "Reggae",
+      "discovery": "youtube",
+      "youtube_id": "Jg7qsW8qboE",
+      "reference": "https://www.youtube.com/watch?v=Jg7qsW8qboE",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 280,
+      "title": "Kasih Aba Aba",
+      "artist": "Naykilla, Tenxi & Jemsii",
+      "genre": "Pop / dangdut",
+      "discovery": "tiktok",
+      "youtube_id": "Z1FyY4sM7ok",
+      "reference": "https://www.youtube.com/watch?v=Z1FyY4sM7ok",
       "audio_status": "awaiting_verified_authorized_source"
     }
   ]
