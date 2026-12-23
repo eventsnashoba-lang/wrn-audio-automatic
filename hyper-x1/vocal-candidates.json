@@ -21,7 +21,14 @@
       "discovery": "tiktok",
       "youtube_id": "ryG4CSQ_aJE",
       "reference": "https://www.youtube.com/watch?v=ryG4CSQ_aJE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2023-in-deutschland?lang=de-DE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 3,
@@ -31,7 +38,14 @@
       "discovery": "youtube",
       "youtube_id": "ukbpb2Dufuo",
       "reference": "https://www.youtube.com/watch?v=ukbpb2Dufuo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ukbpb2Dufuo",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 4,
@@ -41,7 +55,14 @@
       "discovery": "tiktok",
       "youtube_id": "No4Ku3NGQOU",
       "reference": "https://www.youtube.com/watch?v=No4Ku3NGQOU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2023-in-deutschland?lang=de-DE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 5,
@@ -51,7 +72,14 @@
       "discovery": "youtube",
       "youtube_id": "zs6aDvOTlMo",
       "reference": "https://www.youtube.com/watch?v=zs6aDvOTlMo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ybm205q7Pd4",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 6,
@@ -61,7 +89,14 @@
       "discovery": "tiktok",
       "youtube_id": "4tXrPj2JJ_c",
       "reference": "https://www.youtube.com/watch?v=4tXrPj2JJ_c",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/malaysia-year-on-tiktok?lang=en-MY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 7,
@@ -71,7 +106,14 @@
       "discovery": "youtube",
       "youtube_id": "AdIer7rKyq0",
       "reference": "https://www.youtube.com/watch?v=AdIer7rKyq0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AdIer7rKyq0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 8,
@@ -81,7 +123,14 @@
       "discovery": "tiktok",
       "youtube_id": "MgsdDfdGdHc",
       "reference": "https://www.youtube.com/watch?v=MgsdDfdGdHc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/karol-g-tiktok-premiere-live?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 9,
@@ -101,7 +150,14 @@
       "discovery": "tiktok",
       "youtube_id": "OFDTqxlgWOw",
       "reference": "https://www.youtube.com/watch?v=OFDTqxlgWOw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/malaysia-year-on-tiktok?lang=en-MY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 11,
@@ -111,7 +167,14 @@
       "discovery": "youtube",
       "youtube_id": "3WzamI8QD2s",
       "reference": "https://www.youtube.com/watch?v=3WzamI8QD2s",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xjqQfVY0yAc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 12,
@@ -121,7 +184,14 @@
       "discovery": "tiktok",
       "youtube_id": "kIft-LUHHVA",
       "reference": "https://www.youtube.com/watch?v=kIft-LUHHVA",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktoks-songs-of-the-summer?lang=en-GB",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 13,
@@ -131,7 +201,14 @@
       "discovery": "youtube",
       "youtube_id": "W4C-NEWrnSQ",
       "reference": "https://www.youtube.com/watch?v=W4C-NEWrnSQ",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XmIgg9De9hY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 14,
@@ -141,7 +218,14 @@
       "discovery": "tiktok",
       "youtube_id": "Gqfq_8jPw8Q",
       "reference": "https://www.youtube.com/watch?v=Gqfq_8jPw8Q",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/year-on-tiktok-2023-au?lang=en-AU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 15,
@@ -151,7 +235,14 @@
       "discovery": "youtube",
       "youtube_id": "GxdjY3-zDmY",
       "reference": "https://www.youtube.com/watch?v=GxdjY3-zDmY",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GxdjY3-zDmY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 16,
@@ -161,7 +252,19 @@
       "discovery": "tiktok",
       "youtube_id": "aUjAD7g2JWA",
       "reference": "https://www.youtube.com/watch?v=aUjAD7g2JWA",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/2024-surtiktok-musique?lang=fr",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=GIMS%20%26%20DYSTINCT%20Spider",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 17,
@@ -171,7 +274,19 @@
       "discovery": "youtube",
       "youtube_id": "cpp69ghR1IM",
       "reference": "https://www.youtube.com/watch?v=cpp69ghR1IM",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Tarkan%20%C5%9E%C4%B1mar%C4%B1k",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=JJPlzNajdUs",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 18,
@@ -181,7 +296,19 @@
       "discovery": "tiktok",
       "youtube_id": "crtQSTYWtqE",
       "reference": "https://www.youtube.com/watch?v=crtQSTYWtqE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/first-billboard-campaign-to-celebrate-top-creators?lang=en-ZA",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Ayra%20Starr%20Rush",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 19,
@@ -191,7 +318,19 @@
       "discovery": "youtube",
       "youtube_id": "TcLLpZBWsck",
       "reference": "https://www.youtube.com/watch?v=TcLLpZBWsck",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=IFCDLIKSArs",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Fujii%20Kaze%20Kirari",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 20,
@@ -201,7 +340,19 @@
       "discovery": "tiktok",
       "youtube_id": "5WXs6hzsuZs",
       "reference": "https://www.youtube.com/watch?v=5WXs6hzsuZs",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/2024-surtiktok-musique?lang=fr",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Jaxomy%2C%20Agatino%20Romero%20%26%20Raffaella%20Carr%C3%A0%20Pedro",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 21,
@@ -211,7 +362,14 @@
       "discovery": "youtube",
       "youtube_id": "uMme1L7bvj4",
       "reference": "https://www.youtube.com/watch?v=uMme1L7bvj4",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UbYQErtM9Zk",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 23,
@@ -221,7 +379,14 @@
       "discovery": "youtube",
       "youtube_id": "Fm4WiX6i1FE",
       "reference": "https://www.youtube.com/watch?v=Fm4WiX6i1FE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Fm4WiX6i1FE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 24,
@@ -231,7 +396,14 @@
       "discovery": "youtube",
       "youtube_id": "P1jK0yKj5jI",
       "reference": "https://www.youtube.com/watch?v=P1jK0yKj5jI",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=P1jK0yKj5jI",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 25,
@@ -241,7 +413,14 @@
       "discovery": "youtube",
       "youtube_id": "gUbeQ7eb3nc",
       "reference": "https://www.youtube.com/watch?v=gUbeQ7eb3nc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gUbeQ7eb3nc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 26,
@@ -251,7 +430,14 @@
       "discovery": "youtube",
       "youtube_id": "b52HCuCSMPo",
       "reference": "https://www.youtube.com/watch?v=b52HCuCSMPo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=b52HCuCSMPo",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 27,
@@ -261,7 +447,14 @@
       "discovery": "youtube",
       "youtube_id": "Z_4uvlzSlgE",
       "reference": "https://www.youtube.com/watch?v=Z_4uvlzSlgE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Z_4uvlzSlgE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 28,
@@ -281,7 +474,14 @@
       "discovery": "youtube",
       "youtube_id": "y7hgJ0DaleY",
       "reference": "https://www.youtube.com/watch?v=y7hgJ0DaleY",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=y7hgJ0DaleY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 30,
@@ -291,7 +491,14 @@
       "discovery": "youtube",
       "youtube_id": "-23UKjwu_10",
       "reference": "https://www.youtube.com/watch?v=-23UKjwu_10",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-23UKjwu_10",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 31,
@@ -301,7 +508,14 @@
       "discovery": "youtube",
       "youtube_id": "BkoE4m9gA_M",
       "reference": "https://www.youtube.com/watch?v=BkoE4m9gA_M",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BkoE4m9gA_M",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 32,
@@ -311,7 +525,14 @@
       "discovery": "youtube",
       "youtube_id": "Oegx79NrvVs",
       "reference": "https://www.youtube.com/watch?v=Oegx79NrvVs",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Oegx79NrvVs",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 33,
@@ -321,7 +542,14 @@
       "discovery": "youtube",
       "youtube_id": "sHatfoYEQo0",
       "reference": "https://www.youtube.com/watch?v=sHatfoYEQo0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sHatfoYEQo0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 34,
@@ -331,7 +559,14 @@
       "discovery": "youtube",
       "youtube_id": "WVjK8fjmzkc",
       "reference": "https://www.youtube.com/watch?v=WVjK8fjmzkc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WVjK8fjmzkc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 35,
@@ -341,7 +576,14 @@
       "discovery": "youtube",
       "youtube_id": "HK_XI1MPKW0",
       "reference": "https://www.youtube.com/watch?v=HK_XI1MPKW0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HK_XI1MPKW0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 36,
@@ -351,7 +593,14 @@
       "discovery": "youtube",
       "youtube_id": "W80rrFI9b_A",
       "reference": "https://www.youtube.com/watch?v=W80rrFI9b_A",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=W80rrFI9b_A",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 37,
@@ -361,7 +610,14 @@
       "discovery": "youtube",
       "youtube_id": "JLi3LBCEzN4",
       "reference": "https://www.youtube.com/watch?v=JLi3LBCEzN4",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=JLi3LBCEzN4",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 38,
@@ -371,7 +627,14 @@
       "discovery": "youtube",
       "youtube_id": "nd3NojPk1rQ",
       "reference": "https://www.youtube.com/watch?v=nd3NojPk1rQ",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nd3NojPk1rQ",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 39,
@@ -381,7 +644,14 @@
       "discovery": "youtube",
       "youtube_id": "DiTd771WumE",
       "reference": "https://www.youtube.com/watch?v=DiTd771WumE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DiTd771WumE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 40,
@@ -391,7 +661,14 @@
       "discovery": "youtube",
       "youtube_id": "IIW2Gch1wec",
       "reference": "https://www.youtube.com/watch?v=IIW2Gch1wec",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=IIW2Gch1wec",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 151,
@@ -401,7 +678,14 @@
       "discovery": "youtube",
       "youtube_id": "8ySJJMu8ReY",
       "reference": "https://www.youtube.com/watch?v=8ySJJMu8ReY",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8ySJJMu8ReY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 153,
@@ -411,7 +695,14 @@
       "discovery": "youtube",
       "youtube_id": "Mh1vqE1PMgQ",
       "reference": "https://www.youtube.com/watch?v=Mh1vqE1PMgQ",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Mh1vqE1PMgQ",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 155,
@@ -421,7 +712,14 @@
       "discovery": "youtube",
       "youtube_id": "T6tsAnwphwY",
       "reference": "https://www.youtube.com/watch?v=T6tsAnwphwY",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=T6tsAnwphwY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 156,
@@ -431,7 +729,14 @@
       "discovery": "youtube",
       "youtube_id": "NaGTsORRFsM",
       "reference": "https://www.youtube.com/watch?v=NaGTsORRFsM",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NaGTsORRFsM",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 158,
@@ -441,7 +746,14 @@
       "discovery": "youtube",
       "youtube_id": "xi-qdhQUxIg",
       "reference": "https://www.youtube.com/watch?v=xi-qdhQUxIg",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xi-qdhQUxIg",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 159,
@@ -451,7 +763,14 @@
       "discovery": "youtube",
       "youtube_id": "uMaoBvGPEvI",
       "reference": "https://www.youtube.com/watch?v=uMaoBvGPEvI",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uMaoBvGPEvI",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 160,
@@ -461,7 +780,14 @@
       "discovery": "youtube",
       "youtube_id": "gciOR7VysJo",
       "reference": "https://www.youtube.com/watch?v=gciOR7VysJo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gciOR7VysJo",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 161,
@@ -471,7 +797,14 @@
       "discovery": "youtube",
       "youtube_id": "TELmP5uvAbs",
       "reference": "https://www.youtube.com/watch?v=TELmP5uvAbs",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TELmP5uvAbs",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 162,
@@ -481,7 +814,14 @@
       "discovery": "youtube",
       "youtube_id": "HF_nIjQOIaU",
       "reference": "https://www.youtube.com/watch?v=HF_nIjQOIaU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HF_nIjQOIaU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 163,
@@ -491,7 +831,14 @@
       "discovery": "youtube",
       "youtube_id": "8TsZmNrFMKM",
       "reference": "https://www.youtube.com/watch?v=8TsZmNrFMKM",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8TsZmNrFMKM",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 164,
@@ -501,7 +848,14 @@
       "discovery": "youtube",
       "youtube_id": "UfYNxhZEsaU",
       "reference": "https://www.youtube.com/watch?v=UfYNxhZEsaU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UfYNxhZEsaU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 190,
@@ -511,7 +865,14 @@
       "discovery": "youtube",
       "youtube_id": "ASEK1UPX1VU",
       "reference": "https://www.youtube.com/watch?v=ASEK1UPX1VU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ASEK1UPX1VU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 191,
@@ -521,7 +882,14 @@
       "discovery": "youtube",
       "youtube_id": "qsvTtp-n_a0",
       "reference": "https://www.youtube.com/watch?v=qsvTtp-n_a0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qsvTtp-n_a0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 192,
@@ -531,7 +899,14 @@
       "discovery": "youtube",
       "youtube_id": "NrUQENdWVRk",
       "reference": "https://www.youtube.com/watch?v=NrUQENdWVRk",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NrUQENdWVRk",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 193,
@@ -541,7 +916,14 @@
       "discovery": "youtube",
       "youtube_id": "knwhV_uUNb0",
       "reference": "https://www.youtube.com/watch?v=knwhV_uUNb0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=knwhV_uUNb0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 194,
@@ -551,7 +933,14 @@
       "discovery": "youtube",
       "youtube_id": "AasCYEPsvFc",
       "reference": "https://www.youtube.com/watch?v=AasCYEPsvFc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AasCYEPsvFc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 226,
@@ -561,7 +950,14 @@
       "discovery": "youtube",
       "youtube_id": "i-b6IrfPsss",
       "reference": "https://www.youtube.com/watch?v=i-b6IrfPsss",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=i-b6IrfPsss",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 227,
@@ -571,7 +967,14 @@
       "discovery": "youtube",
       "youtube_id": "ShgAspeDRds",
       "reference": "https://www.youtube.com/watch?v=ShgAspeDRds",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ShgAspeDRds",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 228,
@@ -581,7 +984,14 @@
       "discovery": "youtube",
       "youtube_id": "L4KvD79RwbM",
       "reference": "https://www.youtube.com/watch?v=L4KvD79RwbM",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=L4KvD79RwbM",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 229,
@@ -591,7 +1001,14 @@
       "discovery": "youtube",
       "youtube_id": "CyL0_jJ_XMc",
       "reference": "https://www.youtube.com/watch?v=CyL0_jJ_XMc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=CyL0_jJ_XMc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 230,
@@ -601,7 +1018,14 @@
       "discovery": "youtube",
       "youtube_id": "c4lLcMW0KsU",
       "reference": "https://www.youtube.com/watch?v=c4lLcMW0KsU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=c4lLcMW0KsU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 231,
@@ -611,7 +1035,14 @@
       "discovery": "youtube",
       "youtube_id": "79ucr8WTBIY",
       "reference": "https://www.youtube.com/watch?v=79ucr8WTBIY",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=79ucr8WTBIY",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 232,
@@ -621,7 +1052,14 @@
       "discovery": "youtube",
       "youtube_id": "zEN5ssnldUw",
       "reference": "https://www.youtube.com/watch?v=zEN5ssnldUw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zEN5ssnldUw",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 233,
@@ -631,7 +1069,14 @@
       "discovery": "youtube",
       "youtube_id": "DeWlw6jn-qw",
       "reference": "https://www.youtube.com/watch?v=DeWlw6jn-qw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DeWlw6jn-qw",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 234,
@@ -641,7 +1086,14 @@
       "discovery": "youtube",
       "youtube_id": "pQBntSH-qFA",
       "reference": "https://www.youtube.com/watch?v=pQBntSH-qFA",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=f5_wn8mexmM",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 235,
@@ -651,7 +1103,14 @@
       "discovery": "youtube",
       "youtube_id": "zxNTvVkTQ1M",
       "reference": "https://www.youtube.com/watch?v=zxNTvVkTQ1M",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zxNTvVkTQ1M",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 236,
@@ -661,7 +1120,14 @@
       "discovery": "youtube",
       "youtube_id": "u6y5NSiRPOw",
       "reference": "https://www.youtube.com/watch?v=u6y5NSiRPOw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=u6y5NSiRPOw",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 237,
@@ -671,7 +1137,14 @@
       "discovery": "youtube",
       "youtube_id": "-zTOPqlfOec",
       "reference": "https://www.youtube.com/watch?v=-zTOPqlfOec",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-zTOPqlfOec",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 238,
@@ -681,7 +1154,14 @@
       "discovery": "youtube",
       "youtube_id": "V_jp5_VAzXk",
       "reference": "https://www.youtube.com/watch?v=V_jp5_VAzXk",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=V_jp5_VAzXk",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 239,
@@ -691,7 +1171,14 @@
       "discovery": "youtube",
       "youtube_id": "0MVy0VQfxUU",
       "reference": "https://www.youtube.com/watch?v=0MVy0VQfxUU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0MVy0VQfxUU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 240,
@@ -701,7 +1188,14 @@
       "discovery": "youtube",
       "youtube_id": "p_kTSQ40V1k",
       "reference": "https://www.youtube.com/watch?v=p_kTSQ40V1k",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=p_kTSQ40V1k",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 241,
@@ -711,7 +1205,14 @@
       "discovery": "tiktok",
       "youtube_id": "7CUz7Ec7cWc",
       "reference": "https://www.youtube.com/watch?v=7CUz7Ec7cWc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 242,
@@ -721,7 +1222,14 @@
       "discovery": "youtube",
       "youtube_id": "emMR03tG2CE",
       "reference": "https://www.youtube.com/watch?v=emMR03tG2CE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=emMR03tG2CE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 243,
@@ -731,7 +1239,14 @@
       "discovery": "youtube",
       "youtube_id": "dZwxgfKsG0Y",
       "reference": "https://www.youtube.com/watch?v=dZwxgfKsG0Y",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dZwxgfKsG0Y",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 244,
@@ -741,7 +1256,14 @@
       "discovery": "youtube",
       "youtube_id": "aNKGUaWb0kE",
       "reference": "https://www.youtube.com/watch?v=aNKGUaWb0kE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aNKGUaWb0kE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 245,
@@ -751,7 +1273,14 @@
       "discovery": "youtube",
       "youtube_id": "i4YlQ2J3tMk",
       "reference": "https://www.youtube.com/watch?v=i4YlQ2J3tMk",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=i4YlQ2J3tMk",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 246,
@@ -761,7 +1290,14 @@
       "discovery": "youtube",
       "youtube_id": "QUNcX9Z3Mqo",
       "reference": "https://www.youtube.com/watch?v=QUNcX9Z3Mqo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QUNcX9Z3Mqo",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 247,
@@ -771,7 +1307,14 @@
       "discovery": "youtube",
       "youtube_id": "9WLCiqddu5M",
       "reference": "https://www.youtube.com/watch?v=9WLCiqddu5M",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9WLCiqddu5M",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 248,
@@ -781,7 +1324,14 @@
       "discovery": "youtube",
       "youtube_id": "s-Sqe30hn4U",
       "reference": "https://www.youtube.com/watch?v=s-Sqe30hn4U",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=s-Sqe30hn4U",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 249,
@@ -791,7 +1341,14 @@
       "discovery": "youtube",
       "youtube_id": "_APQB2-Um-I",
       "reference": "https://www.youtube.com/watch?v=_APQB2-Um-I",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_APQB2-Um-I",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 250,
@@ -801,7 +1358,14 @@
       "discovery": "youtube",
       "youtube_id": "naUp-yR0QjQ",
       "reference": "https://www.youtube.com/watch?v=naUp-yR0QjQ",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=naUp-yR0QjQ",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 251,
@@ -811,7 +1375,14 @@
       "discovery": "youtube",
       "youtube_id": "GcXurBc6vao",
       "reference": "https://www.youtube.com/watch?v=GcXurBc6vao",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GcXurBc6vao",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 252,
@@ -821,7 +1392,14 @@
       "discovery": "youtube",
       "youtube_id": "z-XHpftdXEE",
       "reference": "https://www.youtube.com/watch?v=z-XHpftdXEE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=z-XHpftdXEE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 253,
@@ -831,7 +1409,14 @@
       "discovery": "youtube",
       "youtube_id": "Qncea8NtFAE",
       "reference": "https://www.youtube.com/watch?v=Qncea8NtFAE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Qncea8NtFAE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 254,
@@ -841,7 +1426,14 @@
       "discovery": "tiktok",
       "youtube_id": "BF2_ipR1OI0",
       "reference": "https://www.youtube.com/watch?v=BF2_ipR1OI0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 255,
@@ -851,7 +1443,14 @@
       "discovery": "youtube",
       "youtube_id": "vBFc6PTO_9w",
       "reference": "https://www.youtube.com/watch?v=vBFc6PTO_9w",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vBFc6PTO_9w",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 256,
@@ -861,7 +1460,14 @@
       "discovery": "youtube",
       "youtube_id": "Ng76SFK8Vnc",
       "reference": "https://www.youtube.com/watch?v=Ng76SFK8Vnc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ng76SFK8Vnc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 257,
@@ -871,7 +1477,14 @@
       "discovery": "youtube",
       "youtube_id": "jxQHd9Y2JWU",
       "reference": "https://www.youtube.com/watch?v=jxQHd9Y2JWU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=jxQHd9Y2JWU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 258,
@@ -881,7 +1494,14 @@
       "discovery": "youtube",
       "youtube_id": "z7H7Z8U-aUE",
       "reference": "https://www.youtube.com/watch?v=z7H7Z8U-aUE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=z7H7Z8U-aUE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 259,
@@ -891,7 +1511,14 @@
       "discovery": "youtube",
       "youtube_id": "CREVR7p6nWk",
       "reference": "https://www.youtube.com/watch?v=CREVR7p6nWk",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=CREVR7p6nWk",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 260,
@@ -901,7 +1528,14 @@
       "discovery": "youtube",
       "youtube_id": "qZTVU04UOO4",
       "reference": "https://www.youtube.com/watch?v=qZTVU04UOO4",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qZTVU04UOO4",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 261,
@@ -911,7 +1545,14 @@
       "discovery": "youtube",
       "youtube_id": "qiIBo1teoq0",
       "reference": "https://www.youtube.com/watch?v=qiIBo1teoq0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qiIBo1teoq0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 262,
@@ -921,7 +1562,14 @@
       "discovery": "tiktok",
       "youtube_id": "F8e2ohz1Jwg",
       "reference": "https://www.youtube.com/watch?v=F8e2ohz1Jwg",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 263,
@@ -931,7 +1579,14 @@
       "discovery": "youtube",
       "youtube_id": "ZIjv7CVLFxA",
       "reference": "https://www.youtube.com/watch?v=ZIjv7CVLFxA",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=haECT-SerHk",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 264,
@@ -941,7 +1596,14 @@
       "discovery": "tiktok",
       "youtube_id": "tLQyvOgr5KQ",
       "reference": "https://www.youtube.com/watch?v=tLQyvOgr5KQ",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 265,
@@ -951,7 +1613,14 @@
       "discovery": "youtube",
       "youtube_id": "U8E3j6y__BA",
       "reference": "https://www.youtube.com/watch?v=U8E3j6y__BA",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=U8E3j6y__BA",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 266,
@@ -961,7 +1630,14 @@
       "discovery": "tiktok",
       "youtube_id": "14cxcH1eiPc",
       "reference": "https://www.youtube.com/watch?v=14cxcH1eiPc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 267,
@@ -971,7 +1647,14 @@
       "discovery": "youtube",
       "youtube_id": "Y3edk9xfoUI",
       "reference": "https://www.youtube.com/watch?v=Y3edk9xfoUI",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y3edk9xfoUI",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 268,
@@ -981,7 +1664,14 @@
       "discovery": "tiktok",
       "youtube_id": "RG-D4bcg54s",
       "reference": "https://www.youtube.com/watch?v=RG-D4bcg54s",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 269,
@@ -991,7 +1681,14 @@
       "discovery": "youtube",
       "youtube_id": "RPrGpS5aMfc",
       "reference": "https://www.youtube.com/watch?v=RPrGpS5aMfc",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RPrGpS5aMfc",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 270,
@@ -1001,7 +1698,14 @@
       "discovery": "tiktok",
       "youtube_id": "NUx9pSR1a4o",
       "reference": "https://www.youtube.com/watch?v=NUx9pSR1a4o",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-rilis-daftar-songs-of-the-summer-2025?lang=id-ID",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 271,
@@ -1011,7 +1715,14 @@
       "discovery": "youtube",
       "youtube_id": "h9MxmEQ-B-Q",
       "reference": "https://www.youtube.com/watch?v=h9MxmEQ-B-Q",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=h9MxmEQ-B-Q",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 272,
@@ -1021,7 +1732,14 @@
       "discovery": "tiktok",
       "youtube_id": "wvKy2vNReiw",
       "reference": "https://www.youtube.com/watch?v=wvKy2vNReiw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-rilis-daftar-songs-of-the-summer-2025?lang=id-ID",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 273,
@@ -1031,7 +1749,14 @@
       "discovery": "youtube",
       "youtube_id": "gPxjpWi97wg",
       "reference": "https://www.youtube.com/watch?v=gPxjpWi97wg",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gPxjpWi97wg",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 274,
@@ -1041,7 +1766,14 @@
       "discovery": "tiktok",
       "youtube_id": "wlR6wjs-a_Q",
       "reference": "https://www.youtube.com/watch?v=wlR6wjs-a_Q",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-south-east-asia-tiktok-songwriters-of-the-year-2025-ponchet-varinz?from_seo_redirect=1&lang=th-TH",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 275,
@@ -1051,7 +1783,14 @@
       "discovery": "youtube",
       "youtube_id": "rJM0U6vTovM",
       "reference": "https://www.youtube.com/watch?v=rJM0U6vTovM",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rJM0U6vTovM",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 276,
@@ -1061,7 +1800,14 @@
       "discovery": "tiktok",
       "youtube_id": "5MlIZo29lTs",
       "reference": "https://www.youtube.com/watch?v=5MlIZo29lTs",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 277,
@@ -1071,7 +1817,14 @@
       "discovery": "youtube",
       "youtube_id": "7SHohKbEKog",
       "reference": "https://www.youtube.com/watch?v=7SHohKbEKog",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7SHohKbEKog",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 278,
@@ -1081,7 +1834,14 @@
       "discovery": "tiktok",
       "youtube_id": "aykb9pGfTR4",
       "reference": "https://www.youtube.com/watch?v=aykb9pGfTR4",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-virale-momente-songs?lang=de-DE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 279,
@@ -1091,7 +1851,14 @@
       "discovery": "youtube",
       "youtube_id": "Jg7qsW8qboE",
       "reference": "https://www.youtube.com/watch?v=Jg7qsW8qboE",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Jg7qsW8qboE",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 280,
@@ -1101,7 +1868,14 @@
       "discovery": "tiktok",
       "youtube_id": "Z1FyY4sM7ok",
       "reference": "https://www.youtube.com/watch?v=Z1FyY4sM7ok",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-rilis-daftar-songs-of-the-summer-2025?lang=id-ID",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 281,
@@ -1111,7 +1885,14 @@
       "discovery": "youtube",
       "youtube_id": "vJ1SMy6a9vo",
       "reference": "https://www.youtube.com/watch?v=vJ1SMy6a9vo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vJ1SMy6a9vo",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 282,
@@ -1121,7 +1902,14 @@
       "discovery": "tiktok",
       "youtube_id": "OmEPFmyKO74",
       "reference": "https://www.youtube.com/watch?v=OmEPFmyKO74",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2026?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 283,
@@ -1131,7 +1919,14 @@
       "discovery": "youtube",
       "youtube_id": "cSqlwNjq77c",
       "reference": "https://www.youtube.com/watch?v=cSqlwNjq77c",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cSqlwNjq77c",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 284,
@@ -1141,7 +1936,14 @@
       "discovery": "tiktok",
       "youtube_id": "nSCqFvQesb0",
       "reference": "https://www.youtube.com/watch?v=nSCqFvQesb0",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 285,
@@ -1151,7 +1953,14 @@
       "discovery": "youtube",
       "youtube_id": "OSCuOsaOE48",
       "reference": "https://www.youtube.com/watch?v=OSCuOsaOE48",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OSCuOsaOE48",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 286,
@@ -1161,7 +1970,14 @@
       "discovery": "tiktok",
       "youtube_id": "sHXBNWvR748",
       "reference": "https://www.youtube.com/watch?v=sHXBNWvR748",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 287,
@@ -1171,7 +1987,14 @@
       "discovery": "youtube",
       "youtube_id": "BRir0qs538Q",
       "reference": "https://www.youtube.com/watch?v=BRir0qs538Q",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BRir0qs538Q",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 288,
@@ -1181,7 +2004,14 @@
       "discovery": "tiktok",
       "youtube_id": "DO_aopUeFnw",
       "reference": "https://www.youtube.com/watch?v=DO_aopUeFnw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 289,
@@ -1191,7 +2021,14 @@
       "discovery": "youtube",
       "youtube_id": "87XeG7Dxxto",
       "reference": "https://www.youtube.com/watch?v=87XeG7Dxxto",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=87XeG7Dxxto",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 290,
@@ -1201,7 +2038,14 @@
       "discovery": "tiktok",
       "youtube_id": "sjtyqmA-pH4",
       "reference": "https://www.youtube.com/watch?v=sjtyqmA-pH4",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 291,
@@ -1211,7 +2055,14 @@
       "discovery": "youtube",
       "youtube_id": "Tm9E1Le69Ko",
       "reference": "https://www.youtube.com/watch?v=Tm9E1Le69Ko",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Tm9E1Le69Ko",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 292,
@@ -1221,7 +2072,14 @@
       "discovery": "tiktok",
       "youtube_id": "K0pKc935Y98",
       "reference": "https://www.youtube.com/watch?v=K0pKc935Y98",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktoks-global-and-us-song-of-the-summer-2026-katy-perrys-the-one-that-got-away?lang=en",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 293,
@@ -1231,7 +2089,14 @@
       "discovery": "youtube",
       "youtube_id": "QBDem6bffyo",
       "reference": "https://www.youtube.com/watch?v=QBDem6bffyo",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QBDem6bffyo",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 294,
@@ -1241,7 +2106,14 @@
       "discovery": "tiktok",
       "youtube_id": "_2aQpcrU4DQ",
       "reference": "https://www.youtube.com/watch?v=_2aQpcrU4DQ",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktoks-global-and-us-song-of-the-summer-2026-katy-perrys-the-one-that-got-away?lang=en",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 295,
@@ -1251,7 +2123,14 @@
       "discovery": "youtube",
       "youtube_id": "j1h0rPYKces",
       "reference": "https://www.youtube.com/watch?v=j1h0rPYKces",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=j1h0rPYKces",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 296,
@@ -1261,7 +2140,14 @@
       "discovery": "tiktok",
       "youtube_id": "V9EUmduEtwU",
       "reference": "https://www.youtube.com/watch?v=V9EUmduEtwU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 297,
@@ -1271,7 +2157,14 @@
       "discovery": "youtube",
       "youtube_id": "WqGs_5Jw3pU",
       "reference": "https://www.youtube.com/watch?v=WqGs_5Jw3pU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WqGs_5Jw3pU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 298,
@@ -1281,7 +2174,14 @@
       "discovery": "tiktok",
       "youtube_id": "T4G5uTd72EM",
       "reference": "https://www.youtube.com/watch?v=T4G5uTd72EM",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/topcreatorawards?lang=en-ZA",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 299,
@@ -1291,7 +2191,14 @@
       "discovery": "youtube",
       "youtube_id": "UuADYIYRmA8",
       "reference": "https://www.youtube.com/watch?v=UuADYIYRmA8",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UuADYIYRmA8",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 300,
@@ -1301,7 +2208,1758 @@
       "discovery": "tiktok",
       "youtube_id": "QD3CQlFGTRU",
       "reference": "https://www.youtube.com/watch?v=QD3CQlFGTRU",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-reveals-the-songs-of-the-summer-2025/?lang=en",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 301,
+      "title": "Better Off Alone",
+      "artist": "Alice Deejay",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Alice%20Deejay%20Better%20Off%20Alone",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Alice%20Deejay%20Better%20Off%20Alone",
+          "kind": "discovery_reference_only"
+        }
+      ],
       "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 302,
+      "title": "Sofia",
+      "artist": "Alvaro Soler",
+      "genre": "latin pop",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=qaZ0oAh4evU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qaZ0oAh4evU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "qaZ0oAh4evU"
+    },
+    {
+      "number": 303,
+      "title": "Feuervogel",
+      "artist": "Andrea Berg",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Andrea%20Berg%20Feuervogel",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Andrea%20Berg%20Feuervogel",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 304,
+      "title": "Cravo e Canela",
+      "artist": "Anitta & Vitin",
+      "genre": "Brazilian pop/reggae",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 305,
+      "title": "Vuelve",
+      "artist": "Anuel AA",
+      "genre": "latin trap",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=3juuih0WdH8",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3juuih0WdH8",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "3juuih0WdH8"
+    },
+    {
+      "number": 306,
+      "title": "9 PM (Till I Come)",
+      "artist": "ATB",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=ATB%209%20PM%20(Till%20I%20Come)",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=ATB%209%20PM%20(Till%20I%20Come)",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 307,
+      "title": "Von hier bis zur Unendlichkeit",
+      "artist": "Bernhard Brink",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Bernhard%20Brink%20Von%20hier%20bis%20zur%20Unendlichkeit",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Bernhard%20Brink%20Von%20hier%20bis%20zur%20Unendlichkeit",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 308,
+      "title": "Everytime We Touch",
+      "artist": "Cascada",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Cascada%20Everytime%20We%20Touch",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Cascada%20Everytime%20We%20Touch",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 309,
+      "title": "ISAKA (6AM)",
+      "artist": "CIZA, Jazzworx & Thukuthela",
+      "genre": "amapiano",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/summer-2025-songs-dominating-tiktok-in-nigeria-and-south-africa?lang=en-ZA",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/summer-2025-songs-dominating-tiktok-in-nigeria-and-south-africa?lang=en-ZA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 310,
+      "title": "REDRED",
+      "artist": "CORTIS",
+      "genre": "K-pop",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 311,
+      "title": "Elevation",
+      "artist": "Damtaro",
+      "genre": "dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=ko_NwrlLypI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ko_NwrlLypI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "ko_NwrlLypI"
+    },
+    {
+      "number": 312,
+      "title": "Raindance",
+      "artist": "Dave & Tems",
+      "genre": "Afro / Pop",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 313,
+      "title": "With You",
+      "artist": "Davido & Omah Lay",
+      "genre": "afropop",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/summer-2025-songs-dominating-tiktok-in-nigeria-and-south-africa?lang=en-ZA",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/summer-2025-songs-dominating-tiktok-in-nigeria-and-south-africa?lang=en-ZA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 314,
+      "title": "Listen to Your Heart",
+      "artist": "DHT feat. Edmée",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=DHT%20feat.%20Edm%C3%A9e%20Listen%20to%20Your%20Heart",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=DHT%20feat.%20Edm%C3%A9e%20Listen%20to%20Your%20Heart",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 315,
+      "title": "Tropic Love",
+      "artist": "Diviners feat. Contacreast",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=u6RJv7f__Mg",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=u6RJv7f__Mg",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "u6RJv7f__Mg"
+    },
+    {
+      "number": 316,
+      "title": "Savannah",
+      "artist": "Diviners feat. Philly K",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=u1I9ITfzqFs",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=u1I9ITfzqFs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "u1I9ITfzqFs"
+    },
+    {
+      "number": 317,
+      "title": "I MISS YOU",
+      "artist": "DJ TYNA",
+      "genre": "dance / tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=ZysXSlG6fOE",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZysXSlG6fOE",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "ZysXSlG6fOE"
+    },
+    {
+      "number": 318,
+      "title": "Weekend",
+      "artist": "DJ Herzbeat feat. Sarah",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=DJ%20Herzbeat%20feat.%20Sarah%20Weekend",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=DJ%20Herzbeat%20feat.%20Sarah%20Weekend",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 319,
+      "title": "Maybe",
+      "artist": "DJ Herzbeat feat. Sonia Liebing",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=DJ%20Herzbeat%20feat.%20Sonia%20Liebing%20Maybe",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=DJ%20Herzbeat%20feat.%20Sonia%20Liebing%20Maybe",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 320,
+      "title": "Heaven",
+      "artist": "DJ Sammy",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=DJ%20Sammy%20Heaven",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=DJ%20Sammy%20Heaven",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 321,
+      "title": "Darling",
+      "artist": "Fantasy",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Fantasy%20Darling",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Fantasy%20Darling",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 322,
+      "title": "Dance With Me",
+      "artist": "Galezard Project & MR. RHYTHM",
+      "genre": "eurodance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=weqN93mPfaM",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=weqN93mPfaM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "weqN93mPfaM"
+    },
+    {
+      "number": 323,
+      "title": "Moonlight Shadow",
+      "artist": "Groove Coverage",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Groove%20Coverage%20Moonlight%20Shadow",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Groove%20Coverage%20Moonlight%20Shadow",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 324,
+      "title": "Mit keinem Andern",
+      "artist": "Helene Fischer",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Helene%20Fischer%20Mit%20keinem%20Andern",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Helene%20Fischer%20Mit%20keinem%20Andern",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 325,
+      "title": "I Adore You",
+      "artist": "HUGEL x Topic x Arash feat. Daecolm",
+      "genre": "afro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=DPfoVTwzIoQ",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DPfoVTwzIoQ",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "DPfoVTwzIoQ"
+    },
+    {
+      "number": 326,
+      "title": "Castles in the Sky",
+      "artist": "Ian Van Dahl",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Ian%20Van%20Dahl%20Castles%20in%20the%20Sky",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Ian%20Van%20Dahl%20Castles%20in%20the%20Sky",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 327,
+      "title": "Peão Todo Tatuado",
+      "artist": "Jeninho & Mariana Fagundes",
+      "genre": "sertanejo pop",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 328,
+      "title": "Turn The Lights Off (AFROJACK Remix)",
+      "artist": "Justė, Jaxstyle, Jon",
+      "genre": "EDM",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=Jh_ZSq6z45M",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Jh_ZSq6z45M",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "Jh_ZSq6z45M"
+    },
+    {
+      "number": 329,
+      "title": "PINKY UP",
+      "artist": "KATSEYE",
+      "genre": "Pop Dance",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 330,
+      "title": "Blue Ska",
+      "artist": "Kevin MacLeod",
+      "genre": "ska / reggae",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=TZS0NGGXXMY",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TZS0NGGXXMY",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "TZS0NGGXXMY"
+    },
+    {
+      "number": 331,
+      "title": "Cipher",
+      "artist": "Kevin MacLeod",
+      "genre": "electronica",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=XRdRGzd-Mcw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XRdRGzd-Mcw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "XRdRGzd-Mcw"
+    },
+    {
+      "number": 332,
+      "title": "Danger Storm",
+      "artist": "Kevin MacLeod",
+      "genre": "electronica",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=JBQxObhjHfc",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=JBQxObhjHfc",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "JBQxObhjHfc"
+    },
+    {
+      "number": 333,
+      "title": "EDM Detection Mode",
+      "artist": "Kevin MacLeod",
+      "genre": "EDM",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=laHl-aFZUJI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=laHl-aFZUJI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "laHl-aFZUJI"
+    },
+    {
+      "number": 334,
+      "title": "Electrodoodle",
+      "artist": "Kevin MacLeod",
+      "genre": "Electronica",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=Vh8z1Hiu9tM",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Vh8z1Hiu9tM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "Vh8z1Hiu9tM"
+    },
+    {
+      "number": 335,
+      "title": "Exit the Premises",
+      "artist": "Kevin MacLeod",
+      "genre": "dance électronique",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=Xz1cj5btIho",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Xz1cj5btIho",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "Xz1cj5btIho"
+    },
+    {
+      "number": 336,
+      "title": "The Lift",
+      "artist": "Kevin MacLeod",
+      "genre": "EDM mélodique",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=HNyT5c_awhM",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HNyT5c_awhM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "HNyT5c_awhM"
+    },
+    {
+      "number": 337,
+      "title": "Clap Your Hands",
+      "artist": "Kungs",
+      "genre": "dance pop",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=ZckaCTKFBXU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZckaCTKFBXU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "ZckaCTKFBXU"
+    },
+    {
+      "number": 338,
+      "title": "Something",
+      "artist": "Lasgo",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Lasgo%20Something",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Lasgo%20Something",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 339,
+      "title": "dusk",
+      "artist": "latakz",
+      "genre": "house mélodique",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=U-F4pJFmRBw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=U-F4pJFmRBw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "U-F4pJFmRBw"
+    },
+    {
+      "number": 340,
+      "title": "Closer",
+      "artist": "LiQWYD",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=SCws4PEL7CU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SCws4PEL7CU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "SCws4PEL7CU"
+    },
+    {
+      "number": 341,
+      "title": "Back To You",
+      "artist": "Luke Bergs & AgusAlvarez",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=mKODgKYF-54",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=mKODgKYF-54",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "mKODgKYF-54"
+    },
+    {
+      "number": 342,
+      "title": "Fading Horizon",
+      "artist": "Mehul Choudhary",
+      "genre": "EDM mélodique",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=LkInWUywQFs",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LkInWUywQFs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "LkInWUywQFs"
+    },
+    {
+      "number": 343,
+      "title": "Paris",
+      "artist": "Michelle",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Michelle%20Paris",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Michelle%20Paris",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 344,
+      "title": "Walk on Water",
+      "artist": "Milk Inc.",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Milk%20Inc.%20Walk%20on%20Water",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Milk%20Inc.%20Walk%20on%20Water",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 345,
+      "title": "London (feat. Tinie Tempah)",
+      "artist": "MORTEN & David Guetta",
+      "genre": "EDM",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=WKq0D91y38I",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WKq0D91y38I",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "WKq0D91y38I"
+    },
+    {
+      "number": 346,
+      "title": "HAMBA NAMI",
+      "artist": "MR_B_HYPE",
+      "genre": "afro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=vu2ZZ419jTU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vu2ZZ419jTU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "vu2ZZ419jTU"
+    },
+    {
+      "number": 347,
+      "title": "VUMANI",
+      "artist": "MR_B_HYPE",
+      "genre": "afro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=zbCXU2zYnEM",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zbCXU2zYnEM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "zbCXU2zYnEM"
+    },
+    {
+      "number": 348,
+      "title": "YAWA",
+      "artist": "MR_B_HYPE",
+      "genre": "afro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=LQf6rqV-ZD0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LQf6rqV-ZD0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "LQf6rqV-ZD0"
+    },
+    {
+      "number": 349,
+      "title": "Tutekao",
+      "artist": "Peyruis",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=EFftZI2Gcp8",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EFftZI2Gcp8",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "EFftZI2Gcp8"
+    },
+    {
+      "number": 350,
+      "title": "Stateside + Zara Larsson",
+      "artist": "PinkPantheress & Zara Larsson",
+      "genre": "Pop Dance",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 351,
+      "title": "Sakura Breeze",
+      "artist": "Roa",
+      "genre": "pop tropicale",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=Mp-OE05OP8c",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Mp-OE05OP8c",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "Mp-OE05OP8c"
+    },
+    {
+      "number": 352,
+      "title": "Costa Rica",
+      "artist": "Scandinavianz & AXM",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=Vpl5tIdDn-4",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Vpl5tIdDn-4",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "Vpl5tIdDn-4"
+    },
+    {
+      "number": 353,
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy",
+      "genre": "Latino / Afro",
+      "discovery": "tiktok",
+      "reference": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 354,
+      "title": "Azure Sky",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 355,
+      "title": "Colourful",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 356,
+      "title": "Coral Reef",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 357,
+      "title": "Crystal Water",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 358,
+      "title": "Flowers",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 359,
+      "title": "Hold On",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 360,
+      "title": "Midnight",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 361,
+      "title": "Never Alone",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 362,
+      "title": "Never Ending",
+      "artist": "Spiring",
+      "genre": "deep house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=_EOi6v1qVGI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_EOi6v1qVGI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "_EOi6v1qVGI"
+    },
+    {
+      "number": 363,
+      "title": "Sea Coastline",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 364,
+      "title": "Sunset Groove",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 365,
+      "title": "Wake Up",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 366,
+      "title": "Walk On The Beach",
+      "artist": "Spiring",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCGWp5o-VX3-0KCSHtssG2sw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 367,
+      "title": "Er gehört zu mir",
+      "artist": "Stereoact feat. Marianne Rosenberg",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Stereoact%20feat.%20Marianne%20Rosenberg%20Er%20geh%C3%B6rt%20zu%20mir",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Stereoact%20feat.%20Marianne%20Rosenberg%20Er%20geh%C3%B6rt%20zu%20mir",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 368,
+      "title": "Turn the Tide",
+      "artist": "Sylver",
+      "genre": "Dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Sylver%20Turn%20the%20Tide",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Sylver%20Turn%20the%20Tide",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 369,
+      "title": "Anthem at the Tables",
+      "artist": "TeknoAXE",
+      "genre": "electro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=7EjCKT-O9d8",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7EjCKT-O9d8",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "7EjCKT-O9d8"
+    },
+    {
+      "number": 370,
+      "title": "Beautiful Witch",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=XIlvjXYfUyc",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XIlvjXYfUyc",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "XIlvjXYfUyc"
+    },
+    {
+      "number": 371,
+      "title": "Beyond the Fear",
+      "artist": "TeknoAXE",
+      "genre": "electro dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=lMEA9IbhJh0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lMEA9IbhJh0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "lMEA9IbhJh0"
+    },
+    {
+      "number": 372,
+      "title": "Bubble G Funk Electro 2",
+      "artist": "TeknoAXE",
+      "genre": "electro funk",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=Uiycx_Y99Rw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Uiycx_Y99Rw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "Uiycx_Y99Rw"
+    },
+    {
+      "number": 373,
+      "title": "Bubble Gum Drop",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=-T8S4Siu4JQ",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-T8S4Siu4JQ",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "-T8S4Siu4JQ"
+    },
+    {
+      "number": 374,
+      "title": "Dance With the Giants",
+      "artist": "TeknoAXE",
+      "genre": "synthwave",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=M2-Gl_deyak",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=M2-Gl_deyak",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "M2-Gl_deyak"
+    },
+    {
+      "number": 375,
+      "title": "Dead Cat Baunc3",
+      "artist": "TeknoAXE",
+      "genre": "electro dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=agtU9NtciZU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=agtU9NtciZU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "agtU9NtciZU"
+    },
+    {
+      "number": 376,
+      "title": "Direction Introspection",
+      "artist": "TeknoAXE",
+      "genre": "chill electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=yQ9wwocyWOA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yQ9wwocyWOA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "yQ9wwocyWOA"
+    },
+    {
+      "number": 377,
+      "title": "Electro is not Dead",
+      "artist": "TeknoAXE",
+      "genre": "electro techno",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=bF-GS3VxRKg",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bF-GS3VxRKg",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "bF-GS3VxRKg"
+    },
+    {
+      "number": 378,
+      "title": "Future Frog",
+      "artist": "TeknoAXE",
+      "genre": "electro dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=HM3ZxQCg3To",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HM3ZxQCg3To",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "HM3ZxQCg3To"
+    },
+    {
+      "number": 379,
+      "title": "Groovy Hubris",
+      "artist": "TeknoAXE",
+      "genre": "Electro House",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=lRpVi0wMZm0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lRpVi0wMZm0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "lRpVi0wMZm0"
+    },
+    {
+      "number": 380,
+      "title": "Hover Pit",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=zkKY7cEsDx4",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zkKY7cEsDx4",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "zkKY7cEsDx4"
+    },
+    {
+      "number": 381,
+      "title": "Lost in the Funk",
+      "artist": "TeknoAXE",
+      "genre": "funky house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=wBTuXCNfyIA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wBTuXCNfyIA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "wBTuXCNfyIA"
+    },
+    {
+      "number": 382,
+      "title": "Mary's Lamb",
+      "artist": "TeknoAXE",
+      "genre": "electroswing",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=cQhNOl7Gt8Y",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cQhNOl7Gt8Y",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "cQhNOl7Gt8Y"
+    },
+    {
+      "number": 383,
+      "title": "Midnight Stomp",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=lHLS3OCd14g",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lHLS3OCd14g",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "lHLS3OCd14g"
+    },
+    {
+      "number": 384,
+      "title": "New Groove",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=AA_quPOh4AU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AA_quPOh4AU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "AA_quPOh4AU"
+    },
+    {
+      "number": 385,
+      "title": "New Type Menace",
+      "artist": "TeknoAXE",
+      "genre": "electroswing",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=THbZSPhSuto",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=THbZSPhSuto",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "THbZSPhSuto"
+    },
+    {
+      "number": 386,
+      "title": "Red October 3",
+      "artist": "TeknoAXE",
+      "genre": "breakbeat",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=tfEc3f1IyQA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tfEc3f1IyQA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "tfEc3f1IyQA"
+    },
+    {
+      "number": 387,
+      "title": "Resonance",
+      "artist": "TeknoAXE",
+      "genre": "chill house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=6YvOjWGWxXk",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6YvOjWGWxXk",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "6YvOjWGWxXk"
+    },
+    {
+      "number": 388,
+      "title": "Simple Stomp",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=9hEbNYp5hDk",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9hEbNYp5hDk",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "9hEbNYp5hDk"
+    },
+    {
+      "number": 389,
+      "title": "Submarine Dance",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=19YSBrl-jZ0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=19YSBrl-jZ0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "19YSBrl-jZ0"
+    },
+    {
+      "number": 390,
+      "title": "Technopop 7b",
+      "artist": "TeknoAXE",
+      "genre": "Electro House",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=ja9nTdQpA7s",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ja9nTdQpA7s",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "ja9nTdQpA7s"
+    },
+    {
+      "number": 391,
+      "title": "Technopop 8a",
+      "artist": "TeknoAXE",
+      "genre": "electro pop",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=hmR0QghR2ZU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hmR0QghR2ZU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "hmR0QghR2ZU"
+    },
+    {
+      "number": 392,
+      "title": "Thunder on the Floor",
+      "artist": "TeknoAXE",
+      "genre": "electro dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=dtk2gPb6WHA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dtk2gPb6WHA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "dtk2gPb6WHA"
+    },
+    {
+      "number": 393,
+      "title": "Waypoint Electro",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=zU7EYoHfKHo",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zU7EYoHfKHo",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "zU7EYoHfKHo"
+    },
+    {
+      "number": 394,
+      "title": "Weekday Analogue",
+      "artist": "TeknoAXE",
+      "genre": "electro dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=cuDQ4Nwte9A",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cuDQ4Nwte9A",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "cuDQ4Nwte9A"
+    },
+    {
+      "number": 395,
+      "title": "When the Music Goes Around",
+      "artist": "TeknoAXE",
+      "genre": "electroswing",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=tnOIs7H6O3g",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tnOIs7H6O3g",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "tnOIs7H6O3g"
+    },
+    {
+      "number": 396,
+      "title": "Winter Ice Stomp",
+      "artist": "TeknoAXE",
+      "genre": "electro",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=0t_wC9qWF80",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0t_wC9qWF80",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "0t_wC9qWF80"
+    },
+    {
+      "number": 397,
+      "title": "Yet Another Analog Dance Track",
+      "artist": "TeknoAXE",
+      "genre": "electro dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=N4nwug55RRk",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=N4nwug55RRk",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "N4nwug55RRk"
+    },
+    {
+      "number": 398,
+      "title": "Zen Electro",
+      "artist": "TeknoAXE",
+      "genre": "electro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=LHFVFKRo_qg",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LHFVFKRo_qg",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "LHFVFKRo_qg"
+    },
+    {
+      "number": 399,
+      "title": "Zen the Year Away",
+      "artist": "TeknoAXE",
+      "genre": "electro house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=z_FO1CxHcKQ",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=z_FO1CxHcKQ",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "z_FO1CxHcKQ"
+    },
+    {
+      "number": 400,
+      "title": "Bounce Generation (NOBILEE X TBR 2026 Remix)",
+      "artist": "TJR & VINAI",
+      "genre": "EDM",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=aevDBNHf5zs",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aevDBNHf5zs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "aevDBNHf5zs"
+    },
+    {
+      "number": 401,
+      "title": "Balearic Love",
+      "artist": "tubebackr",
+      "genre": "tropical house",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=-kEFWcvXsZA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-kEFWcvXsZA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "-kEFWcvXsZA"
+    },
+    {
+      "number": 402,
+      "title": "Für dich",
+      "artist": "Vanessa Mai",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Vanessa%20Mai%20F%C3%BCr%20dich",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Vanessa%20Mai%20F%C3%BCr%20dich",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 403,
+      "title": "Ich hör auf mein Herz",
+      "artist": "Vanessa Mai",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/results?search_query=Vanessa%20Mai%20Ich%20h%C3%B6r%20auf%20mein%20Herz",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=Vanessa%20Mai%20Ich%20h%C3%B6r%20auf%20mein%20Herz",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 404,
+      "title": "Jhoome Jo Pathaan",
+      "artist": "Vishal and Sheykhar, Arijit Singh & Sukriti Kakar",
+      "genre": "Bollywood dance",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=AU9AdGIdWZs",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AU9AdGIdWZs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "AU9AdGIdWZs"
+    },
+    {
+      "number": 405,
+      "title": "Wake Up (feat. ROMY DYA)",
+      "artist": "Wataboi",
+      "genre": "reggae",
+      "discovery": "youtube",
+      "reference": "https://www.youtube.com/watch?v=EChOp4h8VU0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EChOp4h8VU0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source",
+      "youtube_id": "EChOp4h8VU0"
     }
   ]
 }
