@@ -4015,6 +4015,96 @@
       "reference": "https://www.youtube.com/watch?v=Ql-C_nanRGc",
       "audio_status": "awaiting_verified_authorized_source",
       "test_only": true
+    },
+    {
+      "number": 411,
+      "title": "I AM",
+      "artist": "IVE",
+      "genre": "K-Pop",
+      "year": 2023,
+      "discovery": "youtube",
+      "youtube_id": "MqcFHCNXiok",
+      "reference": "https://www.youtube.com/watch?v=MqcFHCNXiok",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MqcFHCNXiok",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 412,
+      "title": "踊り子 (Odoriko)",
+      "artist": "Vaundy",
+      "genre": "J-Pop",
+      "year": 2021,
+      "discovery": "youtube",
+      "youtube_id": "CnlMTBwsBHs",
+      "reference": "https://www.youtube.com/watch?v=CnlMTBwsBHs",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=CnlMTBwsBHs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 413,
+      "title": "Shinunoga E-Wa",
+      "artist": "Fujii Kaze",
+      "genre": "J-Pop / pop soul",
+      "year": 2020,
+      "discovery": "youtube",
+      "youtube_id": "3zh9Wb1KuW8",
+      "reference": "https://www.youtube.com/watch?v=3zh9Wb1KuW8",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3zh9Wb1KuW8",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 414,
+      "title": "NIGHT DANCER",
+      "artist": "imase",
+      "genre": "J-Pop / dance pop",
+      "year": 2022,
+      "discovery": "youtube",
+      "youtube_id": "QbHBfxAOucI",
+      "reference": "https://www.youtube.com/watch?v=QbHBfxAOucI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QbHBfxAOucI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 415,
+      "title": "怪獣の花唄 (Kaiju no Hanauta)",
+      "artist": "Vaundy",
+      "genre": "J-Pop / pop rock",
+      "year": 2020,
+      "discovery": "youtube",
+      "youtube_id": "kNDbaYEp0tU",
+      "reference": "https://www.youtube.com/watch?v=kNDbaYEp0tU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kNDbaYEp0tU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
     }
   ]
 }
