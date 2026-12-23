@@ -3960,6 +3960,61 @@
       ],
       "audio_status": "awaiting_verified_authorized_source",
       "youtube_id": "EChOp4h8VU0"
+    },
+    {
+      "number": 406,
+      "title": "Shot Down",
+      "artist": "Josh Woodward",
+      "genre": "Pop / folk vocal",
+      "discovery": "youtube",
+      "youtube_id": "vBn1oy9OdrY",
+      "reference": "https://www.youtube.com/watch?v=vBn1oy9OdrY",
+      "audio_status": "awaiting_verified_authorized_source",
+      "test_only": true
+    },
+    {
+      "number": 407,
+      "title": "I'm Letting Go",
+      "artist": "Josh Woodward",
+      "genre": "Pop / folk vocal",
+      "discovery": "youtube",
+      "youtube_id": "BPTwMSEwECQ",
+      "reference": "https://www.youtube.com/watch?v=BPTwMSEwECQ",
+      "audio_status": "awaiting_verified_authorized_source",
+      "test_only": true
+    },
+    {
+      "number": 408,
+      "title": "Crazy Glue",
+      "artist": "Josh Woodward",
+      "genre": "Pop / folk vocal",
+      "discovery": "youtube",
+      "youtube_id": "7U4ENu5xdgE",
+      "reference": "https://www.youtube.com/watch?v=7U4ENu5xdgE",
+      "audio_status": "awaiting_verified_authorized_source",
+      "test_only": true
+    },
+    {
+      "number": 409,
+      "title": "Gemini",
+      "artist": "Josh Woodward",
+      "genre": "Pop / folk vocal",
+      "discovery": "youtube",
+      "youtube_id": "qEj9lyVIzyM",
+      "reference": "https://www.youtube.com/watch?v=qEj9lyVIzyM",
+      "audio_status": "awaiting_verified_authorized_source",
+      "test_only": true
+    },
+    {
+      "number": 410,
+      "title": "Invisible Light",
+      "artist": "Josh Woodward",
+      "genre": "Pop / folk vocal",
+      "discovery": "youtube",
+      "youtube_id": "Ql-C_nanRGc",
+      "reference": "https://www.youtube.com/watch?v=Ql-C_nanRGc",
+      "audio_status": "awaiting_verified_authorized_source",
+      "test_only": true
     }
   ]
 }
