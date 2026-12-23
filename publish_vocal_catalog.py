@@ -93,9 +93,20 @@ def main():
         if len(matches)!=1: raise RuntimeError('Wrong bucket')
         bucket=matches[0]['bucketId']
     if not {'listFiles','writeFiles'}.issubset(a['capabilities']): raise RuntimeError('Writer must list and write files')
-    listing=api('b2_list_file_names',{'bucketId':bucket,'prefix':PREFIX,'maxFileCount':100})
-    if listing.get('nextFileName'): raise RuntimeError('Test catalog limit exceeded')
-    existing={f['fileName']:f for f in listing['files']}
+    existing={}
+    cursor=None; seen_cursors=set()
+    for _ in range(25):
+        params={'bucketId':bucket,'prefix':PREFIX,'maxFileCount':1000}
+        if cursor: params['startFileName']=cursor
+        listing=api('b2_list_file_names',params)
+        for f in listing['files']:
+            if not f['fileName'].startswith(PREFIX): raise RuntimeError('Wrong catalog prefix')
+            existing[f['fileName']]=f
+        cursor=listing.get('nextFileName')
+        if not cursor: break
+        if not isinstance(cursor,str) or not cursor.startswith(PREFIX) or cursor in seen_cursors: raise RuntimeError('Invalid catalog cursor')
+        seen_cursors.add(cursor)
+    else: raise RuntimeError('Catalog pagination safety limit')
     used=sum(f['contentLength'] for f in existing.values())
     pending=pending_jobs(approved,existing)
     print('New recordings selected for this batch:',len(pending))
