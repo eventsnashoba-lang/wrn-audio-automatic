@@ -1,0 +1,72 @@
+name: WRN read-only catalog diagnostic
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-catalog-diagnostic.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+      - name: Compare public catalog and private test storage without writing
+        env:
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, base64, re
+          from publish_test_catalog import call
+          base='https://wrn-audio-assets-test.eventsnashoba.workers.dev'
+          prefix='hyper-x1-test/vocal-catalog/'
+          try:
+              with urllib.request.urlopen(base+'/hyper-x1/library.json',timeout=20) as r:
+                  m=json.load(r)
+              print('PUBLIC dynamic_status:',m.get('dynamic_status'),'added:',m.get('added'),'tracks:',len(m.get('tracks',[])))
+              for t in m.get('tracks',[]): print('PUBLIC track:',t.get('title'),t.get('audio_url'))
+          except Exception as e: print('PUBLIC request error:',type(e).__name__,getattr(e,'code',None))
+          key=os.environ['B2_KEY_ID']+':'+os.environ['B2_APPLICATION_KEY']
+          try:
+              auth=call('https://api.backblazeb2.com/b2api/v3/b2_authorize_account',{'Authorization':'Basic '+base64.b64encode(key.encode()).decode()})
+              s=auth['apiInfo']['storageApi']; a=s.get('allowed',s)
+              h={'Authorization':auth['authorizationToken'],'Content-Type':'application/json'}
+              def api(name,body): return call(s['apiUrl']+'/b2api/v3/'+name,h,json.dumps(body).encode())
+              bucket=a.get('bucketId')
+              if bucket and a.get('bucketName')!='wrn-audio-cloud': raise RuntimeError('Wrong bucket')
+              if not bucket: bucket=api('b2_list_buckets',{'accountId':auth['accountId'],'bucketName':'wrn-audio-cloud'})['buckets'][0]['bucketId']
+              listing=api('b2_list_file_names',{'bucketId':bucket,'prefix':prefix,'maxFileCount':100})
+              print('B2 files:',len(listing['files']),'has next page:',bool(listing.get('nextFileName')))
+              for f in listing['files']:
+                  id=f['fileName'][len(prefix):-4]
+                  errors=[]
+                  if not re.fullmatch(r'v-[a-f0-9]{20}',id) or f['fileName']!=prefix+id+'.mp3': errors.append('filename')
+                  if f.get('contentType')!='audio/mpeg': errors.append('contentType')
+                  raw=f.get('fileInfo',{}).get('wrnmeta','')
+                  try:
+                      try: m=json.loads(raw)
+                      except Exception: m=json.loads(urllib.parse.unquote(raw))
+                      for k,v in [('id',id),('vocal_verified',True),('rights_reviewed',True),('bitrate',320000)]:
+                          if m.get(k)!=v: errors.append(k)
+                      for k in ('title','artist','license'):
+                          if not isinstance(m.get(k),str): errors.append(k)
+                      for k in ('author_page','license_url'):
+                          u=urllib.parse.urlsplit(m.get(k,''))
+                          if u.scheme!='https' or not u.hostname or u.username or u.password or u.query or u.fragment: errors.append(k)
+                      print('B2 metadata:',id,m.get('title'),'rejected by:',errors)
+                  except Exception as e: print('B2 metadata parse error:',id,type(e).__name__)
+                  try:
+                      req=urllib.request.Request(base+'/hyper-x1/catalog-audio/'+id+'.mp3',headers={'Range':'bytes=0-4095'})
+                      with urllib.request.urlopen(req,timeout=15) as r:
+                          print('PUBLIC audio:',id,r.status,r.headers.get_content_type(),len(r.read(4096)))
+                  except Exception as e:
+                      print('PUBLIC audio error:',id,type(e).__name__,getattr(e,'code',None))
+                      if hasattr(e,'read'):
+                          try:
+                              d=json.loads(e.read(1024))
+                              print('PUBLIC safe diagnostic:',{k:d[k] for k in ('stage','status') if k in d})
+                          except Exception: pass
+          except Exception as e: print('B2 diagnostic error:',type(e).__name__,getattr(e,'code',None)); raise SystemExit(1)
+          PY
