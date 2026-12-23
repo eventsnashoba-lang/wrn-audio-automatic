@@ -1,0 +1,1681 @@
+{
+  "version": 1,
+  "mode": "review_only_no_audio_authorization",
+  "note": "Never infer rights from search results. The only publication authority is approved-vocal-sources.json. Preserve candidate numbers; references may include instrumentals and duplicates pending review.",
+  "tracks": [
+    {
+      "number": 1,
+      "artist": "HUGEL, Topic, Arash & Daecolm",
+      "title": "I Adore You",
+      "query": "HUGEL, Topic, Arash & Daecolm I Adore You official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 2,
+      "artist": "Jain",
+      "title": "Makeba",
+      "query": "Jain Makeba official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 3,
+      "artist": "Andrea Berg",
+      "title": "Du hast mich tausendmal belogen (Rekord Mix 2026)",
+      "query": "Andrea Berg Du hast mich tausendmal belogen (Rekord Mix 2026) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 4,
+      "artist": "Alan Walker & Zak Abel",
+      "title": "Endless Summer",
+      "query": "Alan Walker & Zak Abel Endless Summer official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 5,
+      "artist": "Nicky Jam & Enrique Iglesias",
+      "title": "El Perdón",
+      "query": "Nicky Jam & Enrique Iglesias El Perdón official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 6,
+      "artist": "Mae Stephens",
+      "title": "If We Ever Broke Up",
+      "query": "Mae Stephens If We Ever Broke Up official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 7,
+      "artist": "Inner Circle",
+      "title": "Sweat (A La La La La Long)",
+      "query": "Inner Circle Sweat (A La La La La Long) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 8,
+      "artist": "KAROL G",
+      "title": "Si Antes Te Hubiera Conocido",
+      "query": "KAROL G Si Antes Te Hubiera Conocido official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 9,
+      "artist": "Vishal-Shekhar, Arijit Singh & Sukriti Kakar",
+      "title": "Jhoome Jo Pathaan",
+      "query": "Vishal-Shekhar, Arijit Singh & Sukriti Kakar Jhoome Jo Pathaan official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 10,
+      "artist": "FIFTY FIFTY",
+      "title": "Cupid (Twin Version)",
+      "query": "FIFTY FIFTY Cupid (Twin Version) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 11,
+      "artist": "MAGIC!",
+      "title": "Rude",
+      "query": "MAGIC! Rude official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 12,
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso",
+      "query": "Sabrina Carpenter Espresso official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 13,
+      "artist": "Avicii",
+      "title": "The Nights",
+      "query": "Avicii The Nights official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 14,
+      "artist": "LE SSERAFIM",
+      "title": "Perfect Night",
+      "query": "LE SSERAFIM Perfect Night official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 15,
+      "artist": "Kerstin Ott & Helene Fischer",
+      "title": "Regenbogenfarben",
+      "query": "Kerstin Ott & Helene Fischer Regenbogenfarben official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 16,
+      "artist": "GIMS & DYSTINCT",
+      "title": "Spider",
+      "query": "GIMS & DYSTINCT Spider official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 17,
+      "artist": "Tarkan",
+      "title": "Şımarık",
+      "query": "Tarkan Şımarık official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 18,
+      "artist": "Ayra Starr",
+      "title": "Rush",
+      "query": "Ayra Starr Rush official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 19,
+      "artist": "Fujii Kaze",
+      "title": "Kirari",
+      "query": "Fujii Kaze Kirari official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 20,
+      "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
+      "title": "Pedro",
+      "query": "Jaxomy, Agatino Romero & Raffaella Carrà Pedro official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 21,
+      "artist": "Purple Disco Machine & Sophie and the Giants",
+      "title": "Hypnotized",
+      "query": "Purple Disco Machine & Sophie and the Giants Hypnotized official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 23,
+      "artist": "Rema",
+      "title": "Calm Down",
+      "query": "Rema Calm Down official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 24,
+      "artist": "Peggy Gou",
+      "title": "(It Goes Like) Nanana",
+      "query": "Peggy Gou (It Goes Like) Nanana official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 25,
+      "artist": "Stromae",
+      "title": "Alors on danse (Radio Edit)",
+      "query": "Stromae Alors on danse (Radio Edit) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 26,
+      "artist": "Kungs",
+      "title": "Never Going Home",
+      "query": "Kungs Never Going Home official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 27,
+      "artist": "Tyla",
+      "title": "Water",
+      "query": "Tyla Water official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 28,
+      "artist": "Álvaro Soler",
+      "title": "Sofia",
+      "query": "Álvaro Soler Sofia official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 29,
+      "artist": "INNA",
+      "title": "UP",
+      "query": "INNA UP official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 30,
+      "artist": "Lost Frequencies & Calum Scott",
+      "title": "Where Are You Now",
+      "query": "Lost Frequencies & Calum Scott Where Are You Now official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 31,
+      "artist": "Ofenbach & Norma Jean Martine",
+      "title": "Overdrive",
+      "query": "Ofenbach & Norma Jean Martine Overdrive official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 32,
+      "artist": "Minelli",
+      "title": "Rampampam",
+      "query": "Minelli Rampampam official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 33,
+      "artist": "Master KG feat. Nomcebo Zikode",
+      "title": "Jerusalema",
+      "query": "Master KG feat. Nomcebo Zikode Jerusalema official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 34,
+      "artist": "Shouse",
+      "title": "Love Tonight (Original)",
+      "query": "Shouse Love Tonight (Original) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 35,
+      "artist": "Shakira & Bizarrap",
+      "title": "Shakira: Bzrp Music Sessions, Vol. 53/66",
+      "query": "Shakira & Bizarrap Shakira: Bzrp Music Sessions, Vol. 53/66 official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 36,
+      "artist": "Edward Maya & Vika Jigulina",
+      "title": "Stereo Love",
+      "query": "Edward Maya & Vika Jigulina Stereo Love official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 37,
+      "artist": "Jain",
+      "title": "Come",
+      "query": "Jain Come official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 38,
+      "artist": "KSHMR & Tungevaag",
+      "title": "Close Your Eyes",
+      "query": "KSHMR & Tungevaag Close Your Eyes official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 39,
+      "artist": "ROSÉ & Bruno Mars",
+      "title": "APT.",
+      "query": "ROSÉ & Bruno Mars APT. official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 40,
+      "artist": "Willy William",
+      "title": "Ego (Radio Edit)",
+      "query": "Willy William Ego (Radio Edit) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 151,
+      "artist": "Helene Fischer",
+      "title": "Herzbeben",
+      "query": "Helene Fischer Herzbeben official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 153,
+      "artist": "Maite Kelly",
+      "title": "Sieben Leben für dich",
+      "query": "Maite Kelly Sieben Leben für dich official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 155,
+      "artist": "Stereoact feat. Kerstin Ott",
+      "title": "Die immer lacht (Radio 2016 Mix)",
+      "query": "Stereoact feat. Kerstin Ott Die immer lacht (Radio 2016 Mix) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 156,
+      "artist": "Beatrice Egli",
+      "title": "Volles Risiko",
+      "query": "Beatrice Egli Volles Risiko official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 158,
+      "artist": "Giovanni Zarrella feat. Pietro Lombardi",
+      "title": "Senza te (Ohne dich)",
+      "query": "Giovanni Zarrella feat. Pietro Lombardi Senza te (Ohne dich) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 159,
+      "artist": "DJ Ötzi & Nik P.",
+      "title": "Ein Stern (der deinen Namen trägt) (Radio Mix)",
+      "query": "DJ Ötzi & Nik P. Ein Stern (der deinen Namen trägt) (Radio Mix) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 160,
+      "artist": "Anna-Maria Zimmermann",
+      "title": "100.000 leuchtende Sterne (Remastered 2020)",
+      "query": "Anna-Maria Zimmermann 100.000 leuchtende Sterne (Remastered 2020) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 161,
+      "artist": "Vanessa Mai",
+      "title": "Regenbogen",
+      "query": "Vanessa Mai Regenbogen official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 162,
+      "artist": "Michelle",
+      "title": "Wer Liebe lebt (Single Version)",
+      "query": "Michelle Wer Liebe lebt (Single Version) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 163,
+      "artist": "Matthias Reim",
+      "title": "Meteor (Single Edit)",
+      "query": "Matthias Reim Meteor (Single Edit) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 164,
+      "artist": "Wolkenfrei feat. Vanessa Mai",
+      "title": "Wolke 7",
+      "query": "Wolkenfrei feat. Vanessa Mai Wolke 7 official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 190,
+      "artist": "Bobby Vinton",
+      "title": "Mr. Lonely",
+      "query": "Bobby Vinton Mr. Lonely official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 191,
+      "artist": "Brian Hyland",
+      "title": "Sealed With A Kiss",
+      "query": "Brian Hyland Sealed With A Kiss official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 192,
+      "artist": "Paul Anka",
+      "title": "You Are My Destiny (Remastered)",
+      "query": "Paul Anka You Are My Destiny (Remastered) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 193,
+      "artist": "Bruce Channel",
+      "title": "Hey! Baby",
+      "query": "Bruce Channel Hey! Baby official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 194,
+      "artist": "Paul & Paula",
+      "title": "Hey Paula",
+      "query": "Paul & Paula Hey Paula official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 226,
+      "artist": "Fujii Kaze",
+      "title": "Hachikō",
+      "query": "Fujii Kaze Hachikō official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 227,
+      "artist": "S.H.E",
+      "title": "Super Star",
+      "query": "S.H.E Super Star official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 228,
+      "artist": "BINI",
+      "title": "Pantropiko",
+      "query": "BINI Pantropiko official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 229,
+      "artist": "Kylie Minogue",
+      "title": "One More Time",
+      "query": "Kylie Minogue One More Time official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 230,
+      "artist": "Neil Sedaka",
+      "title": "Oh! Carol",
+      "query": "Neil Sedaka Oh! Carol official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 231,
+      "artist": "NONT TANONT",
+      "title": "โต๊ะริม (Melt)",
+      "query": "NONT TANONT โต๊ะริม (Melt) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 232,
+      "artist": "Yuna feat. Usher",
+      "title": "Crush",
+      "query": "Yuna feat. Usher Crush official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 233,
+      "artist": "RAN",
+      "title": "Pandangan Pertama",
+      "query": "RAN Pandangan Pertama official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 234,
+      "artist": "TWICE",
+      "title": "The Feels",
+      "query": "TWICE The Feels official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 235,
+      "artist": "Dan Hartman",
+      "title": "Relight My Fire (Single Version)",
+      "query": "Dan Hartman Relight My Fire (Single Version) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 236,
+      "artist": "Mariya Takeuchi",
+      "title": "Plastic Love",
+      "query": "Mariya Takeuchi Plastic Love official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 237,
+      "artist": "Beyond",
+      "title": "海闊天空 (Boundless Oceans, Vast Skies)",
+      "query": "Beyond 海闊天空 (Boundless Oceans, Vast Skies) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 238,
+      "artist": "Arijit Singh & Shilpa Rao",
+      "title": "Chaleya",
+      "query": "Arijit Singh & Shilpa Rao Chaleya official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 239,
+      "artist": "Roland Kaiser & Maite Kelly",
+      "title": "Warum hast Du nicht nein gesagt",
+      "query": "Roland Kaiser & Maite Kelly Warum hast Du nicht nein gesagt official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 240,
+      "artist": "Little Richard",
+      "title": "Long Tall Sally",
+      "query": "Little Richard Long Tall Sally official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 241,
+      "artist": "Ariana Grande",
+      "title": "hate that i made you love me",
+      "query": "Ariana Grande hate that i made you love me official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 242,
+      "artist": "Sơn Tùng M-TP feat. Snoop Dogg",
+      "title": "Hãy Trao Cho Anh",
+      "query": "Sơn Tùng M-TP feat. Snoop Dogg Hãy Trao Cho Anh official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 243,
+      "artist": "Chayanne",
+      "title": "Torero",
+      "query": "Chayanne Torero official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 244,
+      "artist": "Boney M.",
+      "title": "Sunny",
+      "query": "Boney M. Sunny official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 245,
+      "artist": "Purple Disco Machine feat. Eyelar",
+      "title": "Dopamine",
+      "query": "Purple Disco Machine feat. Eyelar Dopamine official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 246,
+      "artist": "JJ Lin",
+      "title": "江南 (River South)",
+      "query": "JJ Lin 江南 (River South) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 247,
+      "artist": "Siti Nurhaliza",
+      "title": "Bukan Cinta Biasa",
+      "query": "Siti Nurhaliza Bukan Cinta Biasa official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 248,
+      "artist": "Klaus Lage",
+      "title": "1000 und 1 Nacht (Zoom!) (Remastered 2011)",
+      "query": "Klaus Lage 1000 und 1 Nacht (Zoom!) (Remastered 2011) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 249,
+      "artist": "Shaggy feat. Rayvon",
+      "title": "Angel",
+      "query": "Shaggy feat. Rayvon Angel official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 250,
+      "artist": "Kizz Daniel & Tekno",
+      "title": "Buga (Lo Lo Lo)",
+      "query": "Kizz Daniel & Tekno Buga (Lo Lo Lo) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 251,
+      "artist": "Aimer",
+      "title": "カタオモイ (Kataomoi)",
+      "query": "Aimer カタオモイ (Kataomoi) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 252,
+      "artist": "Bernadya",
+      "title": "Satu Bulan",
+      "query": "Bernadya Satu Bulan official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 253,
+      "artist": "Nancy Ajram",
+      "title": "Ah W Noss",
+      "query": "Nancy Ajram Ah W Noss official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 254,
+      "artist": "Bruno Mars",
+      "title": "Risk It All",
+      "query": "Bruno Mars Risk It All official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 255,
+      "artist": "Eason Chan",
+      "title": "十年 (Ten Years)",
+      "query": "Eason Chan 十年 (Ten Years) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 256,
+      "artist": "Tyla",
+      "title": "IS IT",
+      "query": "Tyla IS IT official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 257,
+      "artist": "Beéle",
+      "title": "quédate",
+      "query": "Beéle quédate official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 258,
+      "artist": "Chike feat. Ric Hassani",
+      "title": "Nakupenda",
+      "query": "Chike feat. Ric Hassani Nakupenda official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 259,
+      "artist": "Vishal Mishra, María José Llergo & Vernat",
+      "title": "Khayalon Se Aage",
+      "query": "Vishal Mishra, María José Llergo & Vernat Khayalon Se Aage official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 260,
+      "artist": "BTS",
+      "title": "SWIM",
+      "query": "BTS SWIM official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 261,
+      "artist": "Jolin Tsai",
+      "title": "日不落 (Sun Will Never Set)",
+      "query": "Jolin Tsai 日不落 (Sun Will Never Set) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 262,
+      "artist": "Sakanaction",
+      "title": "夜の踊り子 (Yoru no Odoriko)",
+      "query": "Sakanaction 夜の踊り子 (Yoru no Odoriko) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 263,
+      "artist": "Helene Fischer",
+      "title": "Atemlos durch die Nacht",
+      "query": "Helene Fischer Atemlos durch die Nacht official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 264,
+      "artist": "Luan Santana",
+      "title": "MORENA",
+      "query": "Luan Santana MORENA official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 265,
+      "artist": "Jay Chou",
+      "title": "七里香 (Orange Jasmine)",
+      "query": "Jay Chou 七里香 (Orange Jasmine) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 266,
+      "artist": "M!LK",
+      "title": "好きすぎて滅！ (Suki Sugite Metsu!)",
+      "query": "M!LK 好きすぎて滅！ (Suki Sugite Metsu!) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 267,
+      "artist": "Connie Francis",
+      "title": "Stupid Cupid",
+      "query": "Connie Francis Stupid Cupid official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 268,
+      "artist": "Zara Larsson",
+      "title": "Lush Life",
+      "query": "Zara Larsson Lush Life official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 269,
+      "artist": "Teresa Teng",
+      "title": "甜蜜蜜 (Tian Mi Mi)",
+      "query": "Teresa Teng 甜蜜蜜 (Tian Mi Mi) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 270,
+      "artist": "Faris Adam",
+      "title": "Stecu Stecu",
+      "query": "Faris Adam Stecu Stecu official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 271,
+      "artist": "Sarah Geronimo",
+      "title": "Tala",
+      "query": "Sarah Geronimo Tala official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 272,
+      "artist": "Silet Open Up, Jacson Seran, Juan Reza & Diva Aurel",
+      "title": "Tabola Bale",
+      "query": "Silet Open Up, Jacson Seran, Juan Reza & Diva Aurel Tabola Bale official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 273,
+      "artist": "ATB, Topic & A7S",
+      "title": "Your Love (9PM)",
+      "query": "ATB, Topic & A7S Your Love (9PM) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 274,
+      "artist": "PONCHET feat. VARINZ",
+      "title": "พี่ชอบหนูที่สุดเลย (I Like You The Most)",
+      "query": "PONCHET feat. VARINZ พี่ชอบหนูที่สุดเลย (I Like You The Most) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 275,
+      "artist": "Hikaru Utada",
+      "title": "Automatic",
+      "query": "Hikaru Utada Automatic official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 276,
+      "artist": "Jorge Ben Jor",
+      "title": "Me Chamando de Paixão (Sonsual)",
+      "query": "Jorge Ben Jor Me Chamando de Paixão (Sonsual) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 277,
+      "artist": "Vishal-Shekhar, Arijit Singh & Shilpa Rao",
+      "title": "Ghungroo (From WAR)",
+      "query": "Vishal-Shekhar, Arijit Singh & Shilpa Rao Ghungroo (From WAR) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 278,
+      "artist": "Aya Nakamura",
+      "title": "Copines",
+      "query": "Aya Nakamura Copines official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 279,
+      "artist": "Jimmy Cliff",
+      "title": "You Can Get It If You Really Want",
+      "query": "Jimmy Cliff You Can Get It If You Really Want official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 280,
+      "artist": "Naykilla, Tenxi & Jemsii",
+      "title": "Kasih Aba Aba",
+      "query": "Naykilla, Tenxi & Jemsii Kasih Aba Aba official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 281,
+      "artist": "Eason Chan",
+      "title": "K歌之王 (King of Karaoke, Cantonese)",
+      "query": "Eason Chan K歌之王 (King of Karaoke, Cantonese) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 282,
+      "artist": "iKON",
+      "title": "LOVE SCENARIO",
+      "query": "iKON LOVE SCENARIO official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 283,
+      "artist": "Jay Chou",
+      "title": "告白氣球 (Love Confession)",
+      "query": "Jay Chou 告白氣球 (Love Confession) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 284,
+      "artist": "Kyary Pamyu Pamyu",
+      "title": "キミに100パーセント (Kimini 100 Percent)",
+      "query": "Kyary Pamyu Pamyu キミに100パーセント (Kimini 100 Percent) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 285,
+      "artist": "Michael Wong",
+      "title": "童話 (Fairy Tale)",
+      "query": "Michael Wong 童話 (Fairy Tale) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 286,
+      "artist": "YUI",
+      "title": "SUMMER SONG",
+      "query": "YUI SUMMER SONG official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 287,
+      "artist": "JJ Lin",
+      "title": "修煉愛情 (Practice Love)",
+      "query": "JJ Lin 修煉愛情 (Practice Love) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 288,
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Lilac (ライラック)",
+      "query": "Mrs. GREEN APPLE Lilac (ライラック) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 289,
+      "artist": "MIN feat. Mr A",
+      "title": "Có Em Chờ",
+      "query": "MIN feat. Mr A Có Em Chờ official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 290,
+      "artist": "YENA",
+      "title": "Catch Catch",
+      "query": "YENA Catch Catch official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 291,
+      "artist": "Rossa",
+      "title": "Tegar",
+      "query": "Rossa Tegar official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 292,
+      "artist": "Katy Perry",
+      "title": "The One That Got Away",
+      "query": "Katy Perry The One That Got Away official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 293,
+      "artist": "The Ronettes",
+      "title": "Be My Baby",
+      "query": "The Ronettes Be My Baby official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 294,
+      "artist": "Lenny Kravitz",
+      "title": "It Ain't Over 'Til It's Over",
+      "query": "Lenny Kravitz It Ain't Over 'Til It's Over official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 295,
+      "artist": "Robin Schulz feat. Francesco Yates",
+      "title": "Sugar",
+      "query": "Robin Schulz feat. Francesco Yates Sugar official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 296,
+      "artist": "Marina Sena",
+      "title": "Lua Cheia",
+      "query": "Marina Sena Lua Cheia official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 297,
+      "artist": "UB40",
+      "title": "Kingston Town",
+      "query": "UB40 Kingston Town official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 298,
+      "artist": "Asake",
+      "title": "Lonely At The Top",
+      "query": "Asake Lonely At The Top official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 299,
+      "artist": "Amr Diab",
+      "title": "Tamally Maak",
+      "query": "Amr Diab Tamally Maak official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 300,
+      "artist": "Jess Glynne",
+      "title": "Hold My Hand",
+      "query": "Jess Glynne Hold My Hand official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 301,
+      "artist": "Alice Deejay",
+      "title": "Better Off Alone",
+      "query": "Alice Deejay Better Off Alone official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 302,
+      "artist": "Alvaro Soler",
+      "title": "Sofia",
+      "query": "Alvaro Soler Sofia official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 303,
+      "artist": "Andrea Berg",
+      "title": "Feuervogel",
+      "query": "Andrea Berg Feuervogel official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 304,
+      "artist": "Anitta & Vitin",
+      "title": "Cravo e Canela",
+      "query": "Anitta & Vitin Cravo e Canela official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 305,
+      "artist": "Anuel AA",
+      "title": "Vuelve",
+      "query": "Anuel AA Vuelve official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 306,
+      "artist": "ATB",
+      "title": "9 PM (Till I Come)",
+      "query": "ATB 9 PM (Till I Come) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 307,
+      "artist": "Bernhard Brink",
+      "title": "Von hier bis zur Unendlichkeit",
+      "query": "Bernhard Brink Von hier bis zur Unendlichkeit official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 308,
+      "artist": "Cascada",
+      "title": "Everytime We Touch",
+      "query": "Cascada Everytime We Touch official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 309,
+      "artist": "CIZA, Jazzworx & Thukuthela",
+      "title": "ISAKA (6AM)",
+      "query": "CIZA, Jazzworx & Thukuthela ISAKA (6AM) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 310,
+      "artist": "CORTIS",
+      "title": "REDRED",
+      "query": "CORTIS REDRED official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 311,
+      "artist": "Damtaro",
+      "title": "Elevation",
+      "query": "Damtaro Elevation official free download license standalone radio streaming",
+      "status": "vocals_and_rights_unverified",
+      "evidence": [
+        "https://breakingcopyright.com/de/song/damtaro-elevation"
+      ],
+      "note": "CC BY-SA 3.0 indiqué par le distributeur; présence de chant complet, provenance et fichier direct à vérifier.",
+      "reviewed_on": "2026-12-24"
+    },
+    {
+      "number": 312,
+      "artist": "Dave & Tems",
+      "title": "Raindance",
+      "query": "Dave & Tems Raindance official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 313,
+      "artist": "Davido & Omah Lay",
+      "title": "With You",
+      "query": "Davido & Omah Lay With You official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 314,
+      "artist": "DHT feat. Edmée",
+      "title": "Listen to Your Heart",
+      "query": "DHT feat. Edmée Listen to Your Heart official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 315,
+      "artist": "Diviners feat. Contacreast",
+      "title": "Tropic Love",
+      "query": "Diviners feat. Contacreast Tropic Love official free download license standalone radio streaming",
+      "status": "permission_required",
+      "evidence": [
+        "https://ncs.io/help",
+        "https://ncs.io/artist/diviners"
+      ],
+      "note": "Licence NCS destinée aux contenus de créateurs; diffusion radio autonome non confirmée. Autorisation spécifique à obtenir.",
+      "reviewed_on": "2026-12-24"
+    },
+    {
+      "number": 316,
+      "artist": "Diviners feat. Philly K",
+      "title": "Savannah",
+      "query": "Diviners feat. Philly K Savannah official free download license standalone radio streaming",
+      "status": "permission_required",
+      "evidence": [
+        "https://ncs.io/savannah?trk=organization_guest_main-feed-card-text",
+        "https://ncs.io/help"
+      ],
+      "note": "NCS indique que la distribution autonome n'est pas couverte. Licence radio spécifique à vérifier.",
+      "reviewed_on": "2026-12-24"
+    },
+    {
+      "number": 317,
+      "artist": "DJ TYNA",
+      "title": "I MISS YOU",
+      "query": "DJ TYNA I MISS YOU official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 318,
+      "artist": "DJ Herzbeat feat. Sarah",
+      "title": "Weekend",
+      "query": "DJ Herzbeat feat. Sarah Weekend official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 319,
+      "artist": "DJ Herzbeat feat. Sonia Liebing",
+      "title": "Maybe",
+      "query": "DJ Herzbeat feat. Sonia Liebing Maybe official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 320,
+      "artist": "DJ Sammy",
+      "title": "Heaven",
+      "query": "DJ Sammy Heaven official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 321,
+      "artist": "Fantasy",
+      "title": "Darling",
+      "query": "Fantasy Darling official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 322,
+      "artist": "Galezard Project & MR. RHYTHM",
+      "title": "Dance With Me",
+      "query": "Galezard Project & MR. RHYTHM Dance With Me official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 323,
+      "artist": "Groove Coverage",
+      "title": "Moonlight Shadow",
+      "query": "Groove Coverage Moonlight Shadow official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 324,
+      "artist": "Helene Fischer",
+      "title": "Mit keinem Andern",
+      "query": "Helene Fischer Mit keinem Andern official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 325,
+      "artist": "HUGEL x Topic x Arash feat. Daecolm",
+      "title": "I Adore You",
+      "query": "HUGEL x Topic x Arash feat. Daecolm I Adore You official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 326,
+      "artist": "Ian Van Dahl",
+      "title": "Castles in the Sky",
+      "query": "Ian Van Dahl Castles in the Sky official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 327,
+      "artist": "Jeninho & Mariana Fagundes",
+      "title": "Peão Todo Tatuado",
+      "query": "Jeninho & Mariana Fagundes Peão Todo Tatuado official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 328,
+      "artist": "Justė, Jaxstyle, Jon",
+      "title": "Turn The Lights Off (AFROJACK Remix)",
+      "query": "Justė, Jaxstyle, Jon Turn The Lights Off (AFROJACK Remix) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 329,
+      "artist": "KATSEYE",
+      "title": "PINKY UP",
+      "query": "KATSEYE PINKY UP official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 330,
+      "artist": "Kevin MacLeod",
+      "title": "Blue Ska",
+      "query": "Kevin MacLeod Blue Ska official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 331,
+      "artist": "Kevin MacLeod",
+      "title": "Cipher",
+      "query": "Kevin MacLeod Cipher official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 332,
+      "artist": "Kevin MacLeod",
+      "title": "Danger Storm",
+      "query": "Kevin MacLeod Danger Storm official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 333,
+      "artist": "Kevin MacLeod",
+      "title": "EDM Detection Mode",
+      "query": "Kevin MacLeod EDM Detection Mode official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 334,
+      "artist": "Kevin MacLeod",
+      "title": "Electrodoodle",
+      "query": "Kevin MacLeod Electrodoodle official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 335,
+      "artist": "Kevin MacLeod",
+      "title": "Exit the Premises",
+      "query": "Kevin MacLeod Exit the Premises official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 336,
+      "artist": "Kevin MacLeod",
+      "title": "The Lift",
+      "query": "Kevin MacLeod The Lift official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 337,
+      "artist": "Kungs",
+      "title": "Clap Your Hands",
+      "query": "Kungs Clap Your Hands official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 338,
+      "artist": "Lasgo",
+      "title": "Something",
+      "query": "Lasgo Something official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 339,
+      "artist": "latakz",
+      "title": "dusk",
+      "query": "latakz dusk official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 340,
+      "artist": "LiQWYD",
+      "title": "Closer",
+      "query": "LiQWYD Closer official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 341,
+      "artist": "Luke Bergs & AgusAlvarez",
+      "title": "Back To You",
+      "query": "Luke Bergs & AgusAlvarez Back To You official free download license standalone radio streaming",
+      "status": "permission_required",
+      "evidence": [
+        "https://www.lukebergsmusic.com/how-to-use",
+        "https://www.youtube.com/watch?v=mKODgKYF-54"
+      ],
+      "note": "Conditions de l'artiste et de la vidéo limitent les usages gratuits; autorisation hors YouTube à obtenir, chant non confirmé.",
+      "reviewed_on": "2026-12-24"
+    },
+    {
+      "number": 342,
+      "artist": "Mehul Choudhary",
+      "title": "Fading Horizon",
+      "query": "Mehul Choudhary Fading Horizon official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 343,
+      "artist": "Michelle",
+      "title": "Paris",
+      "query": "Michelle Paris official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 344,
+      "artist": "Milk Inc.",
+      "title": "Walk on Water",
+      "query": "Milk Inc. Walk on Water official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 345,
+      "artist": "MORTEN & David Guetta",
+      "title": "London (feat. Tinie Tempah)",
+      "query": "MORTEN & David Guetta London (feat. Tinie Tempah) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 346,
+      "artist": "MR_B_HYPE",
+      "title": "HAMBA NAMI",
+      "query": "MR_B_HYPE HAMBA NAMI official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 347,
+      "artist": "MR_B_HYPE",
+      "title": "VUMANI",
+      "query": "MR_B_HYPE VUMANI official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 348,
+      "artist": "MR_B_HYPE",
+      "title": "YAWA",
+      "query": "MR_B_HYPE YAWA official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 349,
+      "artist": "Peyruis",
+      "title": "Tutekao",
+      "query": "Peyruis Tutekao official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 350,
+      "artist": "PinkPantheress & Zara Larsson",
+      "title": "Stateside + Zara Larsson",
+      "query": "PinkPantheress & Zara Larsson Stateside + Zara Larsson official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 351,
+      "artist": "Roa",
+      "title": "Sakura Breeze",
+      "query": "Roa Sakura Breeze official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 352,
+      "artist": "Scandinavianz & AXM",
+      "title": "Costa Rica",
+      "query": "Scandinavianz & AXM Costa Rica official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 353,
+      "artist": "Shakira & Burna Boy",
+      "title": "Dai Dai",
+      "query": "Shakira & Burna Boy Dai Dai official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 354,
+      "artist": "Spiring",
+      "title": "Azure Sky",
+      "query": "Spiring Azure Sky official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 355,
+      "artist": "Spiring",
+      "title": "Colourful",
+      "query": "Spiring Colourful official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 356,
+      "artist": "Spiring",
+      "title": "Coral Reef",
+      "query": "Spiring Coral Reef official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 357,
+      "artist": "Spiring",
+      "title": "Crystal Water",
+      "query": "Spiring Crystal Water official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 358,
+      "artist": "Spiring",
+      "title": "Flowers",
+      "query": "Spiring Flowers official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 359,
+      "artist": "Spiring",
+      "title": "Hold On",
+      "query": "Spiring Hold On official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 360,
+      "artist": "Spiring",
+      "title": "Midnight",
+      "query": "Spiring Midnight official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 361,
+      "artist": "Spiring",
+      "title": "Never Alone",
+      "query": "Spiring Never Alone official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 362,
+      "artist": "Spiring",
+      "title": "Never Ending",
+      "query": "Spiring Never Ending official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 363,
+      "artist": "Spiring",
+      "title": "Sea Coastline",
+      "query": "Spiring Sea Coastline official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 364,
+      "artist": "Spiring",
+      "title": "Sunset Groove",
+      "query": "Spiring Sunset Groove official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 365,
+      "artist": "Spiring",
+      "title": "Wake Up",
+      "query": "Spiring Wake Up official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 366,
+      "artist": "Spiring",
+      "title": "Walk On The Beach",
+      "query": "Spiring Walk On The Beach official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 367,
+      "artist": "Stereoact feat. Marianne Rosenberg",
+      "title": "Er gehört zu mir",
+      "query": "Stereoact feat. Marianne Rosenberg Er gehört zu mir official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 368,
+      "artist": "Sylver",
+      "title": "Turn the Tide",
+      "query": "Sylver Turn the Tide official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 369,
+      "artist": "TeknoAXE",
+      "title": "Anthem at the Tables",
+      "query": "TeknoAXE Anthem at the Tables official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 370,
+      "artist": "TeknoAXE",
+      "title": "Beautiful Witch",
+      "query": "TeknoAXE Beautiful Witch official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 371,
+      "artist": "TeknoAXE",
+      "title": "Beyond the Fear",
+      "query": "TeknoAXE Beyond the Fear official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 372,
+      "artist": "TeknoAXE",
+      "title": "Bubble G Funk Electro 2",
+      "query": "TeknoAXE Bubble G Funk Electro 2 official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 373,
+      "artist": "TeknoAXE",
+      "title": "Bubble Gum Drop",
+      "query": "TeknoAXE Bubble Gum Drop official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 374,
+      "artist": "TeknoAXE",
+      "title": "Dance With the Giants",
+      "query": "TeknoAXE Dance With the Giants official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 375,
+      "artist": "TeknoAXE",
+      "title": "Dead Cat Baunc3",
+      "query": "TeknoAXE Dead Cat Baunc3 official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 376,
+      "artist": "TeknoAXE",
+      "title": "Direction Introspection",
+      "query": "TeknoAXE Direction Introspection official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 377,
+      "artist": "TeknoAXE",
+      "title": "Electro is not Dead",
+      "query": "TeknoAXE Electro is not Dead official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 378,
+      "artist": "TeknoAXE",
+      "title": "Future Frog",
+      "query": "TeknoAXE Future Frog official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 379,
+      "artist": "TeknoAXE",
+      "title": "Groovy Hubris",
+      "query": "TeknoAXE Groovy Hubris official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 380,
+      "artist": "TeknoAXE",
+      "title": "Hover Pit",
+      "query": "TeknoAXE Hover Pit official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 381,
+      "artist": "TeknoAXE",
+      "title": "Lost in the Funk",
+      "query": "TeknoAXE Lost in the Funk official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 382,
+      "artist": "TeknoAXE",
+      "title": "Mary's Lamb",
+      "query": "TeknoAXE Mary's Lamb official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 383,
+      "artist": "TeknoAXE",
+      "title": "Midnight Stomp",
+      "query": "TeknoAXE Midnight Stomp official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 384,
+      "artist": "TeknoAXE",
+      "title": "New Groove",
+      "query": "TeknoAXE New Groove official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 385,
+      "artist": "TeknoAXE",
+      "title": "New Type Menace",
+      "query": "TeknoAXE New Type Menace official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 386,
+      "artist": "TeknoAXE",
+      "title": "Red October 3",
+      "query": "TeknoAXE Red October 3 official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 387,
+      "artist": "TeknoAXE",
+      "title": "Resonance",
+      "query": "TeknoAXE Resonance official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 388,
+      "artist": "TeknoAXE",
+      "title": "Simple Stomp",
+      "query": "TeknoAXE Simple Stomp official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 389,
+      "artist": "TeknoAXE",
+      "title": "Submarine Dance",
+      "query": "TeknoAXE Submarine Dance official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 390,
+      "artist": "TeknoAXE",
+      "title": "Technopop 7b",
+      "query": "TeknoAXE Technopop 7b official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 391,
+      "artist": "TeknoAXE",
+      "title": "Technopop 8a",
+      "query": "TeknoAXE Technopop 8a official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 392,
+      "artist": "TeknoAXE",
+      "title": "Thunder on the Floor",
+      "query": "TeknoAXE Thunder on the Floor official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 393,
+      "artist": "TeknoAXE",
+      "title": "Waypoint Electro",
+      "query": "TeknoAXE Waypoint Electro official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 394,
+      "artist": "TeknoAXE",
+      "title": "Weekday Analogue",
+      "query": "TeknoAXE Weekday Analogue official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 395,
+      "artist": "TeknoAXE",
+      "title": "When the Music Goes Around",
+      "query": "TeknoAXE When the Music Goes Around official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 396,
+      "artist": "TeknoAXE",
+      "title": "Winter Ice Stomp",
+      "query": "TeknoAXE Winter Ice Stomp official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 397,
+      "artist": "TeknoAXE",
+      "title": "Yet Another Analog Dance Track",
+      "query": "TeknoAXE Yet Another Analog Dance Track official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 398,
+      "artist": "TeknoAXE",
+      "title": "Zen Electro",
+      "query": "TeknoAXE Zen Electro official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 399,
+      "artist": "TeknoAXE",
+      "title": "Zen the Year Away",
+      "query": "TeknoAXE Zen the Year Away official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 400,
+      "artist": "TJR & VINAI",
+      "title": "Bounce Generation (NOBILEE X TBR 2026 Remix)",
+      "query": "TJR & VINAI Bounce Generation (NOBILEE X TBR 2026 Remix) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 401,
+      "artist": "tubebackr",
+      "title": "Balearic Love",
+      "query": "tubebackr Balearic Love official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 402,
+      "artist": "Vanessa Mai",
+      "title": "Für dich",
+      "query": "Vanessa Mai Für dich official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 403,
+      "artist": "Vanessa Mai",
+      "title": "Ich hör auf mein Herz",
+      "query": "Vanessa Mai Ich hör auf mein Herz official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 404,
+      "artist": "Vishal and Sheykhar, Arijit Singh & Sukriti Kakar",
+      "title": "Jhoome Jo Pathaan",
+      "query": "Vishal and Sheykhar, Arijit Singh & Sukriti Kakar Jhoome Jo Pathaan official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 405,
+      "artist": "Wataboi",
+      "title": "Wake Up (feat. ROMY DYA)",
+      "query": "Wataboi Wake Up (feat. ROMY DYA) official free download license standalone radio streaming",
+      "status": "conflicting_licenses",
+      "evidence": [
+        "https://www.youtube.com/watch?v=EChOp4h8VU0",
+        "https://pixabay.com/music/beats-wataboi-wake-up-ft-romy-dya-1161/"
+      ],
+      "note": "Voix féminine identifiée; CC BY annoncé par Audio Library, mais conditions de redistribution et droits du fichier Pixabay non équivalents. Source directe avec licence radio explicite à vérifier.",
+      "reviewed_on": "2026-12-24"
+    }
+  ]
+}
