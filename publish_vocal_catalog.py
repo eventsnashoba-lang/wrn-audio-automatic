@@ -28,7 +28,7 @@ def pending_jobs(approved, existing, limit=5):
             break
     return pending
 
-def main():
+def approved_sources():
     candidates={x['number']:x for x in read('vocal-candidates.json')}
     tracks=read('approved-vocal-sources.json')
     approved=[]
@@ -42,6 +42,41 @@ def main():
         if not isinstance(t.get('license'),str) or not t['license'].strip() or not 60<=float(t['duration_seconds'])<=900: raise ValueError('Invalid license/duration')
         approved.append(t)
     print('Candidates:',len(candidates),'Approved sources:',len(approved))
+    return approved
+
+def retrieve(t,src,dst):
+    subprocess.run(['curl','--fail','--silent','--show-error','--proto','=https','--max-time','60','--max-filesize','30000000','-o',str(src),t['direct_audio_url']],check=True,timeout=70)
+    original=probe(src)
+    if abs(original['duration']-float(t['duration_seconds']))>3: raise RuntimeError('Recording duration mismatch')
+    subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',str(src),'-map','0:a:0','-vn','-map_metadata','-1','-c:a','libmp3lame','-b:a','320k','-ac','2','-ar','44100','-metadata','title='+t['title'],'-metadata','artist='+t['artist'],'-metadata','comment='+t['license']+'; '+t['rights_evidence_url']+'; transcoded to 320 kbps',str(dst)],check=True,timeout=120)
+    info=validate(dst,original)
+    return info
+
+def retrieve_only(approved):
+    if not approved:
+        print('BLOCKED_NO_APPROVED_AUDIO: no authorized recording to retrieve; no upload.')
+        return
+    failures=0
+    for t,ident,name in pending_jobs(approved,{},limit=5):
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                src=pathlib.Path(d)/'source.audio';dst=pathlib.Path(d)/'out.mp3'
+                info=retrieve(t,src,dst)
+                print('Retrieved and decoded:',t['title'],info['duration'],'seconds',info['bitrate'],'bps',digest(dst))
+        except Exception as exc:
+            failures+=1
+            print('Retrieval failed:',t['title'],type(exc).__name__)
+    if failures: raise RuntimeError('One or more approved recordings could not be retrieved')
+    print('Retrieval-only test complete; no upload.')
+
+def main():
+    import argparse
+    p=argparse.ArgumentParser()
+    p.add_argument('--retrieve-only',action='store_true',help='Test retrieval and decoding independently of Backblaze; temporary files only')
+    args=p.parse_args()
+    approved=approved_sources()
+    if args.retrieve_only:
+        return retrieve_only(approved)
     if not approved:
         print('No approved sources; no download or upload attempted.')
         return
@@ -67,11 +102,7 @@ def main():
     for t,ident,name in pending:
         with tempfile.TemporaryDirectory() as d:
             src=pathlib.Path(d)/'source.audio';dst=pathlib.Path(d)/'out.mp3'
-            subprocess.run(['curl','--fail','--silent','--show-error','--proto','=https','--max-time','60','--max-filesize','30000000','-o',str(src),t['direct_audio_url']],check=True,timeout=70)
-            original=probe(src)
-            if abs(original['duration']-float(t['duration_seconds']))>3: raise RuntimeError('Recording duration mismatch')
-            subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',str(src),'-map','0:a:0','-vn','-map_metadata','-1','-c:a','libmp3lame','-b:a','320k','-ac','2','-ar','44100','-metadata','title='+t['title'],'-metadata','artist='+t['artist'],'-metadata','comment='+t['license']+'; '+t['rights_evidence_url']+'; transcoded to 320 kbps',str(dst)],check=True,timeout=120)
-            info=validate(dst,original);data=dst.read_bytes()
+            info=retrieve(t,src,dst);data=dst.read_bytes()
             if used+len(data)>CAP: raise RuntimeError('Vocal test storage cap reached')
             sha=digest(dst)
             meta=dict(id=ident,title=t['title'],artist=t['artist'],license=t['license'],license_url=t['rights_evidence_url'],author_page=t['source_page'],duration=info['duration'],bitrate=320000,sha256=sha,modified='Transcoded to 320 kbps',vocal_verified=True,rights_reviewed=True)
