@@ -1,0 +1,56 @@
+name: WRN vocal retrieval independent test
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths:
+      - '.github/workflows/hyper-x1-vocal-retrieval.yml'
+      - 'publish_vocal_catalog.py'
+      - 'hyper-x1/approved-vocal-sources.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    if: github.ref == 'refs/heads/hyper-converter-x1-test'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install audio tools if needed
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Verify retrieval and conversion with local synthetic fixture only
+        run: |
+          python3 -m py_compile publish_vocal_catalog.py
+          python3 - <<'PY'
+          import pathlib, tempfile, subprocess, shutil
+          from unittest.mock import patch
+          import publish_vocal_catalog as m
+          real = subprocess.run
+          with tempfile.TemporaryDirectory() as d:
+              p=pathlib.Path(d)
+              fixture=p/'fixture.wav'
+              real(['ffmpeg','-v','error','-f','lavfi','-i','sine=frequency=440:duration=61','-y',str(fixture)],check=True)
+              def local_fixture(args,*a,**kw):
+                  if args[0]=='curl':
+                      shutil.copyfile(fixture,args[args.index('-o')+1])
+                      return subprocess.CompletedProcess(args,0)
+                  return real(args,*a,**kw)
+              t={'title':'Synthetic diagnostic only','artist':'WRN technical fixture','license':'Local test fixture','rights_evidence_url':'https://example.invalid/test','direct_audio_url':'https://example.invalid/test.wav','duration_seconds':61}
+              with patch.object(m.subprocess,'run',side_effect=local_fixture):
+                  info=m.retrieve(t,p/'source.audio',p/'out.mp3')
+                  assert info['codec']=='mp3' and info['bitrate']==320000
+                  assert abs(info['duration']-61)<0.15
+                  try:
+                      m.retrieve(dict(t,duration_seconds=120),p/'source2.audio',p/'out2.mp3')
+                  except RuntimeError as e:
+                      assert 'duration mismatch' in str(e)
+                  else:
+                      raise AssertionError('Duration mismatch was not rejected')
+              print('Technical fixture passed: conversion, decoding and duration rejection. No internet retrieval or upload in fixture.')
+          PY
+      - name: Retrieve up to five approved recordings without Backblaze
+        run: python3 publish_vocal_catalog.py --retrieve-only
