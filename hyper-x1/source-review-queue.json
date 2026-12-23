@@ -8,35 +8,65 @@
       "artist": "HUGEL, Topic, Arash & Daecolm",
       "title": "I Adore You",
       "query": "HUGEL, Topic, Arash & Daecolm I Adore You official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "evidence": [
+        "https://umg.lnk.to/ADOREYOU",
+        "https://music.apple.com/us/album/i-adore-you-feat-daecolm-single/1756335923"
+      ],
+      "note": "Commercial recording identified. No explicit permission for free direct download, transcoding and independent radio streaming found in reviewed sources. Keep rights pending.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 2,
       "artist": "Jain",
       "title": "Makeba",
       "query": "Jain Makeba official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "evidence": [
+        "https://www.qobuz.com/fr-fr/album/zanaka-jain/0886445529944",
+        "https://music.apple.com/us/song/1175094463"
+      ],
+      "note": "Commercial recording identified. No explicit permission for free direct download, transcoding and independent radio streaming found in reviewed sources. Keep rights pending.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 3,
       "artist": "Andrea Berg",
       "title": "Du hast mich tausendmal belogen (Rekord Mix 2026)",
       "query": "Andrea Berg Du hast mich tausendmal belogen (Rekord Mix 2026) official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "evidence": [
+        "https://music.apple.com/us/album/du-hast-mich-tausendmal-belogen-rekord-mix-2026-single/6781299973",
+        "https://www.qobuz.com/be-nl/album/du-hast-mich-tausendmal-belogen-andrea-berg/bd4i1jjr248vj"
+      ],
+      "note": "Commercial recording identified. No explicit permission for free direct download, transcoding and independent radio streaming found in reviewed sources. Keep rights pending.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 4,
       "artist": "Alan Walker & Zak Abel",
       "title": "Endless Summer",
       "query": "Alan Walker & Zak Abel Endless Summer official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "evidence": [
+        "https://www.qobuz.com/fr-fr/album/endless-summer-alan-walker/drc82s740d2ic",
+        "https://audiomack.com/alan-walker/song/endless-summer"
+      ],
+      "note": "Commercial recording identified. No explicit permission for free direct download, transcoding and independent radio streaming found in reviewed sources. Keep rights pending.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 5,
       "artist": "Nicky Jam & Enrique Iglesias",
       "title": "El Perdón",
       "query": "Nicky Jam & Enrique Iglesias El Perdón official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "evidence": [
+        "https://musicbrainz.org/release/736e279d-aa4f-4165-bbbc-554ba7294288",
+        "https://www.beatport.com/track/el-perdn-with-enrique-iglesias/27235681"
+      ],
+      "note": "Commercial recording identified. No explicit permission for free direct download, transcoding and independent radio streaming found in reviewed sources. Keep rights pending.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 6,
@@ -1676,6 +1706,41 @@
       ],
       "note": "Voix féminine identifiée; CC BY annoncé par Audio Library, mais conditions de redistribution et droits du fichier Pixabay non équivalents. Source directe avec licence radio explicite à vérifier.",
       "reviewed_on": "2026-12-24"
+    },
+    {
+      "number": 411,
+      "artist": "IVE",
+      "title": "I AM",
+      "query": "IVE I AM official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 412,
+      "artist": "Vaundy",
+      "title": "踊り子 (Odoriko)",
+      "query": "Vaundy 踊り子 (Odoriko) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 413,
+      "artist": "Fujii Kaze",
+      "title": "Shinunoga E-Wa",
+      "query": "Fujii Kaze Shinunoga E-Wa official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 414,
+      "artist": "imase",
+      "title": "NIGHT DANCER",
+      "query": "imase NIGHT DANCER official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 415,
+      "artist": "Vaundy",
+      "title": "怪獣の花唄 (Kaiju no Hanauta)",
+      "query": "Vaundy 怪獣の花唄 (Kaiju no Hanauta) official free download license standalone radio streaming",
+      "status": "pending_research"
     }
   ]
 }
