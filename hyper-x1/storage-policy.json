@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "test_prefix": "hyper-x1-test/vocal-catalog/",
+  "current_safe_cap_bytes": 100000000,
+  "target_cap_bytes": 3000000000,
+  "provider_spending_caps_verified": false,
+  "account_usage_verified": false,
+  "verification_note": "Do not enable target until owner verifies account-wide storage usage, free allowances and spending caps in Backblaze Caps & Alerts. Prefix limits alone cannot guarantee zero account charges.",
+  "maximum_new_tracks_per_run": 5,
+  "maximum_single_source_bytes": 30000000
+}
