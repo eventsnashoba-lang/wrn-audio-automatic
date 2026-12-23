@@ -22,12 +22,22 @@ jobs:
           from publish_test_catalog import call
           base='https://wrn-audio-assets-test.eventsnashoba.workers.dev'
           prefix='hyper-x1-test/vocal-catalog/'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          http=urllib.request.build_opener(NoRedirect())
+          http.addheaders=[('User-Agent','WRN-Hyper-Converter-Test/1.0')]
           try:
-              with urllib.request.urlopen(base+'/hyper-x1/library.json',timeout=20) as r:
+              with http.open(base+'/hyper-x1/library.json',timeout=20) as r:
                   m=json.load(r)
               print('PUBLIC dynamic_status:',m.get('dynamic_status'),'added:',m.get('added'),'tracks:',len(m.get('tracks',[])))
               for t in m.get('tracks',[]): print('PUBLIC track:',t.get('title'),t.get('audio_url'))
-          except Exception as e: print('PUBLIC request error:',type(e).__name__,getattr(e,'code',None))
+          except Exception as e:
+              print('PUBLIC request error:',type(e).__name__,getattr(e,'code',None))
+              if hasattr(e,'headers'):
+                  print('PUBLIC response headers:',{k:e.headers.get(k) for k in ('Server','Content-Type','CF-Ray')})
+              if hasattr(e,'read'):
+                  body=e.read(2048).decode('utf-8','replace')
+                  print('PUBLIC response type:', 'Cloudflare challenge' if 'challenge' in body.lower() else 'Cloudflare denial' if 'cloudflare' in body.lower() else 'other')
           key=os.environ['B2_KEY_ID']+':'+os.environ['B2_APPLICATION_KEY']
           try:
               auth=call('https://api.backblazeb2.com/b2api/v3/b2_authorize_account',{'Authorization':'Basic '+base64.b64encode(key.encode()).decode()})
@@ -59,7 +69,7 @@ jobs:
                   except Exception as e: print('B2 metadata parse error:',id,type(e).__name__)
                   try:
                       req=urllib.request.Request(base+'/hyper-x1/catalog-audio/'+id+'.mp3',headers={'Range':'bytes=0-4095'})
-                      with urllib.request.urlopen(req,timeout=15) as r:
+                      with http.open(req,timeout=15) as r:
                           print('PUBLIC audio:',id,r.status,r.headers.get_content_type(),len(r.read(4096)))
                   except Exception as e:
                       print('PUBLIC audio error:',id,type(e).__name__,getattr(e,'code',None))
