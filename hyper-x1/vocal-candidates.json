@@ -394,6 +394,116 @@
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
+      "number": 151,
+      "title": "Herzbeben",
+      "artist": "Helene Fischer",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "8ySJJMu8ReY",
+      "reference": "https://www.youtube.com/watch?v=8ySJJMu8ReY",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 153,
+      "title": "Sieben Leben für dich",
+      "artist": "Maite Kelly",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": "Mh1vqE1PMgQ",
+      "reference": "https://www.youtube.com/watch?v=Mh1vqE1PMgQ",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 155,
+      "title": "Die immer lacht (Radio 2016 Mix)",
+      "artist": "Stereoact feat. Kerstin Ott",
+      "genre": "Schlager / dance",
+      "discovery": "youtube",
+      "youtube_id": "T6tsAnwphwY",
+      "reference": "https://www.youtube.com/watch?v=T6tsAnwphwY",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 156,
+      "title": "Volles Risiko",
+      "artist": "Beatrice Egli",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": "NaGTsORRFsM",
+      "reference": "https://www.youtube.com/watch?v=NaGTsORRFsM",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 158,
+      "title": "Senza te (Ohne dich)",
+      "artist": "Giovanni Zarrella feat. Pietro Lombardi",
+      "genre": "Schlager / pop",
+      "discovery": "youtube",
+      "youtube_id": "xi-qdhQUxIg",
+      "reference": "https://www.youtube.com/watch?v=xi-qdhQUxIg",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 159,
+      "title": "Ein Stern (der deinen Namen trägt) (Radio Mix)",
+      "artist": "DJ Ötzi & Nik P.",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "uMaoBvGPEvI",
+      "reference": "https://www.youtube.com/watch?v=uMaoBvGPEvI",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 160,
+      "title": "100.000 leuchtende Sterne (Remastered 2020)",
+      "artist": "Anna-Maria Zimmermann",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": "gciOR7VysJo",
+      "reference": "https://www.youtube.com/watch?v=gciOR7VysJo",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 161,
+      "title": "Regenbogen",
+      "artist": "Vanessa Mai",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": "TELmP5uvAbs",
+      "reference": "https://www.youtube.com/watch?v=TELmP5uvAbs",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 162,
+      "title": "Wer Liebe lebt (Single Version)",
+      "artist": "Michelle",
+      "genre": "Schlager / love",
+      "discovery": "youtube",
+      "youtube_id": "HF_nIjQOIaU",
+      "reference": "https://www.youtube.com/watch?v=HF_nIjQOIaU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 163,
+      "title": "Meteor (Single Edit)",
+      "artist": "Matthias Reim",
+      "genre": "Schlager / pop rock",
+      "discovery": "youtube",
+      "youtube_id": "8TsZmNrFMKM",
+      "reference": "https://www.youtube.com/watch?v=8TsZmNrFMKM",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 164,
+      "title": "Wolke 7",
+      "artist": "Wolkenfrei feat. Vanessa Mai",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "UfYNxhZEsaU",
+      "reference": "https://www.youtube.com/watch?v=UfYNxhZEsaU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
       "number": 190,
       "title": "Mr. Lonely",
       "artist": "Bobby Vinton",
@@ -411,6 +521,16 @@
       "discovery": "youtube",
       "youtube_id": "qsvTtp-n_a0",
       "reference": "https://www.youtube.com/watch?v=qsvTtp-n_a0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 192,
+      "title": "You Are My Destiny (Remastered)",
+      "artist": "Paul Anka",
+      "genre": "Oldies / love",
+      "discovery": "youtube",
+      "youtube_id": "NrUQENdWVRk",
+      "reference": "https://www.youtube.com/watch?v=NrUQENdWVRk",
       "audio_status": "awaiting_verified_authorized_source"
     },
     {
@@ -981,6 +1101,206 @@
       "discovery": "tiktok",
       "youtube_id": "Z1FyY4sM7ok",
       "reference": "https://www.youtube.com/watch?v=Z1FyY4sM7ok",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 281,
+      "title": "K歌之王 (King of Karaoke, Cantonese)",
+      "artist": "Eason Chan",
+      "genre": "Cantopop / love",
+      "discovery": "youtube",
+      "youtube_id": "vJ1SMy6a9vo",
+      "reference": "https://www.youtube.com/watch?v=vJ1SMy6a9vo",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 282,
+      "title": "LOVE SCENARIO",
+      "artist": "iKON",
+      "genre": "K-pop",
+      "discovery": "tiktok",
+      "youtube_id": "OmEPFmyKO74",
+      "reference": "https://www.youtube.com/watch?v=OmEPFmyKO74",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 283,
+      "title": "告白氣球 (Love Confession)",
+      "artist": "Jay Chou",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "cSqlwNjq77c",
+      "reference": "https://www.youtube.com/watch?v=cSqlwNjq77c",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 284,
+      "title": "キミに100パーセント (Kimini 100 Percent)",
+      "artist": "Kyary Pamyu Pamyu",
+      "genre": "J-pop / dance",
+      "discovery": "tiktok",
+      "youtube_id": "nSCqFvQesb0",
+      "reference": "https://www.youtube.com/watch?v=nSCqFvQesb0",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 285,
+      "title": "童話 (Fairy Tale)",
+      "artist": "Michael Wong",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "OSCuOsaOE48",
+      "reference": "https://www.youtube.com/watch?v=OSCuOsaOE48",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 286,
+      "title": "SUMMER SONG",
+      "artist": "YUI",
+      "genre": "J-pop",
+      "discovery": "tiktok",
+      "youtube_id": "sHXBNWvR748",
+      "reference": "https://www.youtube.com/watch?v=sHXBNWvR748",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 287,
+      "title": "修煉愛情 (Practice Love)",
+      "artist": "JJ Lin",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "BRir0qs538Q",
+      "reference": "https://www.youtube.com/watch?v=BRir0qs538Q",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 288,
+      "title": "Lilac (ライラック)",
+      "artist": "Mrs. GREEN APPLE",
+      "genre": "J-pop / pop rock",
+      "discovery": "tiktok",
+      "youtube_id": "DO_aopUeFnw",
+      "reference": "https://www.youtube.com/watch?v=DO_aopUeFnw",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 289,
+      "title": "Có Em Chờ",
+      "artist": "MIN feat. Mr A",
+      "genre": "V-pop / love",
+      "discovery": "youtube",
+      "youtube_id": "87XeG7Dxxto",
+      "reference": "https://www.youtube.com/watch?v=87XeG7Dxxto",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 290,
+      "title": "Catch Catch",
+      "artist": "YENA",
+      "genre": "K-pop / dance",
+      "discovery": "tiktok",
+      "youtube_id": "sjtyqmA-pH4",
+      "reference": "https://www.youtube.com/watch?v=sjtyqmA-pH4",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 291,
+      "title": "Tegar",
+      "artist": "Rossa",
+      "genre": "Pop indonésienne / love",
+      "discovery": "youtube",
+      "youtube_id": "Tm9E1Le69Ko",
+      "reference": "https://www.youtube.com/watch?v=Tm9E1Le69Ko",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 292,
+      "title": "The One That Got Away",
+      "artist": "Katy Perry",
+      "genre": "Pop",
+      "discovery": "tiktok",
+      "youtube_id": "K0pKc935Y98",
+      "reference": "https://www.youtube.com/watch?v=K0pKc935Y98",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 293,
+      "title": "Be My Baby",
+      "artist": "The Ronettes",
+      "genre": "Oldies / pop",
+      "discovery": "youtube",
+      "youtube_id": "QBDem6bffyo",
+      "reference": "https://www.youtube.com/watch?v=QBDem6bffyo",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 294,
+      "title": "It Ain't Over 'Til It's Over",
+      "artist": "Lenny Kravitz",
+      "genre": "Soul / pop",
+      "discovery": "tiktok",
+      "youtube_id": "_2aQpcrU4DQ",
+      "reference": "https://www.youtube.com/watch?v=_2aQpcrU4DQ",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 295,
+      "title": "Sugar",
+      "artist": "Robin Schulz feat. Francesco Yates",
+      "genre": "Dance / house mélodique",
+      "discovery": "youtube",
+      "youtube_id": "j1h0rPYKces",
+      "reference": "https://www.youtube.com/watch?v=j1h0rPYKces",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 296,
+      "title": "Lua Cheia",
+      "artist": "Marina Sena",
+      "genre": "Pop brésilienne",
+      "discovery": "tiktok",
+      "youtube_id": "V9EUmduEtwU",
+      "reference": "https://www.youtube.com/watch?v=V9EUmduEtwU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 297,
+      "title": "Kingston Town",
+      "artist": "UB40",
+      "genre": "Reggae",
+      "discovery": "youtube",
+      "youtube_id": "WqGs_5Jw3pU",
+      "reference": "https://www.youtube.com/watch?v=WqGs_5Jw3pU",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 298,
+      "title": "Lonely At The Top",
+      "artist": "Asake",
+      "genre": "Afrobeats",
+      "discovery": "tiktok",
+      "youtube_id": "T4G5uTd72EM",
+      "reference": "https://www.youtube.com/watch?v=T4G5uTd72EM",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 299,
+      "title": "Tamally Maak",
+      "artist": "Amr Diab",
+      "genre": "Pop orientale / love",
+      "discovery": "youtube",
+      "youtube_id": "UuADYIYRmA8",
+      "reference": "https://www.youtube.com/watch?v=UuADYIYRmA8",
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 300,
+      "title": "Hold My Hand",
+      "artist": "Jess Glynne",
+      "genre": "Dance pop",
+      "discovery": "tiktok",
+      "youtube_id": "QD3CQlFGTRU",
+      "reference": "https://www.youtube.com/watch?v=QD3CQlFGTRU",
       "audio_status": "awaiting_verified_authorized_source"
     }
   ]
