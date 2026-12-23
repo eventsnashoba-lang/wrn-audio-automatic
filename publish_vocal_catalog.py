@@ -7,8 +7,17 @@ import base64
 
 PREFIX='hyper-x1-test/vocal-catalog/'
 BUCKET='wrn-audio-cloud'
-CAP=100_000_000
+SAFE_CAP=100_000_000
+TARGET_CAP=3_000_000_000
 ROOT=pathlib.Path(__file__).parent
+
+def storage_cap():
+    p=json.loads((ROOT/'hyper-x1'/'storage-policy.json').read_text())
+    if p.get('test_prefix')!=PREFIX or p.get('current_safe_cap_bytes')!=SAFE_CAP or p.get('target_cap_bytes')!=TARGET_CAP:
+        raise RuntimeError('Invalid storage policy; publication stopped')
+    if p.get('provider_spending_caps_verified') is True and p.get('account_usage_verified') is True:
+        return TARGET_CAP
+    return SAFE_CAP
 def read(name): return json.loads((ROOT/'hyper-x1'/name).read_text())['tracks']
 def url_ok(value):
     p=urllib.parse.urlsplit(value)
@@ -107,14 +116,33 @@ def main():
         if not isinstance(cursor,str) or not cursor.startswith(PREFIX) or cursor in seen_cursors: raise RuntimeError('Invalid catalog cursor')
         seen_cursors.add(cursor)
     else: raise RuntimeError('Catalog pagination safety limit')
-    used=sum(f['contentLength'] for f in existing.values())
+    # Count retained versions, not just visible current files, before new uploads.
+    cap=storage_cap()
     pending=pending_jobs(approved,existing)
+    used=0; cursor=None; file_id=None; seen=set(); versions=set()
+    for _ in range(25):
+        params={'bucketId':bucket,'prefix':PREFIX,'maxFileCount':1000}
+        if cursor: params['startFileName']=cursor
+        if file_id: params['startFileId']=file_id
+        page=api('b2_list_file_versions',params)
+        for f in page['files']:
+            if not f['fileName'].startswith(PREFIX): raise RuntimeError('Wrong storage prefix')
+            if f['fileId'] in versions: continue
+            versions.add(f['fileId'])
+            used+=int(f.get('contentLength',0))
+        cursor=page.get('nextFileName'); file_id=page.get('nextFileId')
+        if not cursor: break
+        if not cursor.startswith(PREFIX) or (cursor,file_id) in seen: raise RuntimeError('Invalid versions cursor')
+        seen.add((cursor,file_id))
+    else: raise RuntimeError('Storage version pagination safety limit')
+    print('Effective catalog byte cap:',cap,'Retained bytes:',used)
+    if used>cap: raise RuntimeError('Existing storage exceeds safe cap; no upload')
     print('New recordings selected for this batch:',len(pending))
     for t,ident,name in pending:
         with tempfile.TemporaryDirectory() as d:
             src=pathlib.Path(d)/'source.audio';dst=pathlib.Path(d)/'out.mp3'
             info=retrieve(t,src,dst);data=dst.read_bytes()
-            if used+len(data)>CAP: raise RuntimeError('Vocal test storage cap reached')
+            if used+len(data)>cap: raise RuntimeError('Vocal test storage cap reached')
             sha=digest(dst)
             meta=dict(id=ident,title=t['title'],artist=t['artist'],license=t['license'],license_url=t['rights_evidence_url'],author_page=t['source_page'],duration=info['duration'],bitrate=320000,sha256=sha,modified='Transcoded to 320 kbps',vocal_verified=True,rights_reviewed=True)
             encoded=urllib.parse.quote(json.dumps(meta,ensure_ascii=True,separators=(',',':')),safe='')
