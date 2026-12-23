@@ -1,0 +1,62 @@
+name: WRN read-only storage safety audit
+on:
+  push:
+    branches: [hyper-converter-x1-test]
+    paths: ['.github/workflows/hyper-x1-storage-guard-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+      - name: Measure accessible stored versions without changing billing or objects
+        env:
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, base64
+          from publish_test_catalog import call
+          from publish_vocal_catalog import CAP, PREFIX, BUCKET
+          key=os.environ['B2_KEY_ID']+':'+os.environ['B2_APPLICATION_KEY']
+          auth=call('https://api.backblazeb2.com/b2api/v3/b2_authorize_account',{'Authorization':'Basic '+base64.b64encode(key.encode()).decode()})
+          s=auth['apiInfo']['storageApi']; a=s.get('allowed',s)
+          h={'Authorization':auth['authorizationToken'],'Content-Type':'application/json'}
+          def api(name,body):
+              return call(s['apiUrl']+'/b2api/v3/'+name,h,json.dumps(body).encode())
+          bucket=a.get('bucketId')
+          prefix=a.get('namePrefix') or ''
+          print('KEY_SCOPE bucket_restricted:',bool(bucket),'prefix_restricted:',bool(prefix))
+          print('CAPABILITIES listFiles:', 'listFiles' in a['capabilities'],'listBuckets:', 'listBuckets' in a['capabilities'])
+          if bucket and a.get('bucketName')!=BUCKET: raise RuntimeError('Unexpected bucket')
+          if not bucket:
+              buckets=api('b2_list_buckets',{'accountId':auth['accountId'],'bucketName':BUCKET})['buckets']
+              assert len(buckets)==1
+              bucket=buckets[0]['bucketId']
+          if not PREFIX.startswith(prefix): raise RuntimeError('Key does not cover test catalog')
+          def measure(scope):
+              params={'bucketId':bucket,'maxFileCount':1000}
+              if scope: params['prefix']=scope
+              count=total=hidden=0; seen=set()
+              for _ in range(10):
+                  result=api('b2_list_file_versions',params)
+                  for f in result['files']:
+                      if f['action']=='upload':
+                          count+=1;total+=int(f['contentLength'])
+                      elif f['action']=='hide': hidden+=1
+                  n=result.get('nextFileName');i=result.get('nextFileId')
+                  if not n: return count,total,hidden,True
+                  if not i or (n,i) in seen: raise RuntimeError('Invalid pagination')
+                  seen.add((n,i));params.update(startFileName=n,startFileId=i)
+              return count,total,hidden,False
+          print('TEST_VERSION_USAGE count,bytes,hide_markers,complete:',measure(PREFIX))
+          if not prefix: print('BUCKET_VERSION_USAGE count,bytes,hide_markers,complete:',measure(''))
+          else: print('BUCKET_VERSION_USAGE unavailable due to key prefix scope')
+          print('ACTIVE_SOFTWARE_CAP_BYTES:',CAP)
+          print('ACCOUNT_BILLING_CAPS: NOT VERIFIED; console confirmation required')
+          print('ACCOUNT_TOTAL_USAGE: NOT VERIFIED; includes other buckets and unfinished uploads')
+          print('No objects uploaded, deleted, or modified; no billing change.')
+          PY
