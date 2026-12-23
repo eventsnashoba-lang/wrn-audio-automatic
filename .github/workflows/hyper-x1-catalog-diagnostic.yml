@@ -27,6 +27,9 @@ jobs:
           http=urllib.request.build_opener(NoRedirect())
           http.addheaders=[('User-Agent','WRN-Hyper-Converter-Test/1.0')]
           try:
+              with http.open(base+'/hyper-x1/smart-mix-royal/',timeout=20) as response:
+                  html=response.read(150000).decode('utf-8')
+                  print('ROYAL player:',response.status,'automatic refresh:', 'async function refreshCatalog()' in html)
               with http.open(base+'/hyper-x1/library.json',timeout=20) as r:
                   m=json.load(r)
               print('PUBLIC dynamic_status:',m.get('dynamic_status'),'added:',m.get('added'),'tracks:',len(m.get('tracks',[])))
