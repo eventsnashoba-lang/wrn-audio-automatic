@@ -11,7 +11,14 @@
       "discovery": "youtube",
       "youtube_id": "KiIc54yyktw",
       "reference": "https://www.youtube.com/watch?v=KiIc54yyktw",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KiIc54yyktw",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 2,
@@ -26,6 +33,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/songs-of-the-summer-2023-in-deutschland?lang=de-DE",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ryG4CSQ_aJE",
           "kind": "discovery_reference_only"
         }
       ]
@@ -61,6 +73,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/songs-of-the-summer-2023-in-deutschland?lang=de-DE",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=No4Ku3NGQOU",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -78,6 +95,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=ybm205q7Pd4",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zs6aDvOTlMo",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -94,6 +116,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/malaysia-year-on-tiktok?lang=en-MY",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4tXrPj2JJ_c",
           "kind": "discovery_reference_only"
         }
       ]
@@ -129,6 +156,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/karol-g-tiktok-premiere-live?lang=en&preview=true",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MgsdDfdGdHc",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -140,7 +172,14 @@
       "discovery": "youtube",
       "youtube_id": "YxWlaYCA8MU",
       "reference": "https://www.youtube.com/watch?v=YxWlaYCA8MU",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YxWlaYCA8MU",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 10,
@@ -155,6 +194,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/malaysia-year-on-tiktok?lang=en-MY",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OFDTqxlgWOw",
           "kind": "discovery_reference_only"
         }
       ]
@@ -173,6 +217,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=xjqQfVY0yAc",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3WzamI8QD2s",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -189,6 +238,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktoks-songs-of-the-summer?lang=en-GB",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kIft-LUHHVA",
           "kind": "discovery_reference_only"
         }
       ]
@@ -207,6 +261,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=XmIgg9De9hY",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=W4C-NEWrnSQ",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -223,6 +282,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/year-on-tiktok-2023-au?lang=en-AU",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gqfq_8jPw8Q",
           "kind": "discovery_reference_only"
         }
       ]
@@ -263,6 +327,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/results?search_query=GIMS%20%26%20DYSTINCT%20Spider",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aUjAD7g2JWA",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -284,6 +353,11 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=JJPlzNajdUs",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cpp69ghR1IM",
           "kind": "discovery_reference_only"
         }
       ]
@@ -307,6 +381,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/results?search_query=Ayra%20Starr%20Rush",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=crtQSTYWtqE",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -328,6 +407,11 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/results?search_query=Fujii%20Kaze%20Kirari",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TcLLpZBWsck",
           "kind": "discovery_reference_only"
         }
       ]
@@ -351,6 +435,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/results?search_query=Jaxomy%2C%20Agatino%20Romero%20%26%20Raffaella%20Carr%C3%A0%20Pedro",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5WXs6hzsuZs",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -367,6 +456,11 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=UbYQErtM9Zk",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uMme1L7bvj4",
           "kind": "discovery_reference_only"
         }
       ]
@@ -464,7 +558,14 @@
       "discovery": "youtube",
       "youtube_id": "kqN_-OAGa28",
       "reference": "https://www.youtube.com/watch?v=kqN_-OAGa28",
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kqN_-OAGa28",
+          "kind": "discovery_reference_only"
+        }
+      ]
     },
     {
       "number": 29,
@@ -1092,6 +1193,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=f5_wn8mexmM",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pQBntSH-qFA",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1210,6 +1316,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7CUz7Ec7cWc",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1432,6 +1543,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BF2_ipR1OI0",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1568,6 +1684,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=F8e2ohz1Jwg",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1585,6 +1706,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=haECT-SerHk",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZIjv7CVLFxA",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1601,6 +1727,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tLQyvOgr5KQ",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1636,6 +1767,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=14cxcH1eiPc",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1669,6 +1805,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RG-D4bcg54s",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1704,6 +1845,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-rilis-daftar-songs-of-the-summer-2025?lang=id-ID",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NUx9pSR1a4o",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1737,6 +1883,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-rilis-daftar-songs-of-the-summer-2025?lang=id-ID",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wvKy2vNReiw",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1772,6 +1923,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-south-east-asia-tiktok-songwriters-of-the-year-2025-ponchet-varinz?from_seo_redirect=1&lang=th-TH",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wlR6wjs-a_Q",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1805,6 +1961,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5MlIZo29lTs",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1840,6 +2001,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-virale-momente-songs?lang=de-DE",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aykb9pGfTR4",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1873,6 +2039,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-rilis-daftar-songs-of-the-summer-2025?lang=id-ID",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Z1FyY4sM7ok",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1908,6 +2079,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/songs-of-the-summer-2026?lang=ko-KR",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OmEPFmyKO74",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -1941,6 +2117,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nSCqFvQesb0",
           "kind": "discovery_reference_only"
         }
       ]
@@ -1976,6 +2157,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sHXBNWvR748",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -2009,6 +2195,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DO_aopUeFnw",
           "kind": "discovery_reference_only"
         }
       ]
@@ -2044,6 +2235,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026?lang=ko-KR",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sjtyqmA-pH4",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -2077,6 +2273,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktoks-global-and-us-song-of-the-summer-2026-katy-perrys-the-one-that-got-away?lang=en",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=K0pKc935Y98",
           "kind": "discovery_reference_only"
         }
       ]
@@ -2112,6 +2313,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktoks-global-and-us-song-of-the-summer-2026-katy-perrys-the-one-that-got-away?lang=en",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_2aQpcrU4DQ",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -2145,6 +2351,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=V9EUmduEtwU",
           "kind": "discovery_reference_only"
         }
       ]
@@ -2180,6 +2391,11 @@
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/topcreatorawards?lang=en-ZA",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=T4G5uTd72EM",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -2213,6 +2429,11 @@
         {
           "platform": "tiktok",
           "url": "https://newsroom.tiktok.com/tiktok-reveals-the-songs-of-the-summer-2025/?lang=en",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QD3CQlFGTRU",
           "kind": "discovery_reference_only"
         }
       ]
@@ -2704,8 +2925,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "TZS0NGGXXMY"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "TZS0NGGXXMY",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 331,
@@ -2721,8 +2943,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "XRdRGzd-Mcw"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "XRdRGzd-Mcw",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 332,
@@ -2738,8 +2961,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "JBQxObhjHfc"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "JBQxObhjHfc",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 333,
@@ -2789,8 +3013,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "Xz1cj5btIho"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "Xz1cj5btIho",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 336,
@@ -2806,8 +3031,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "HNyT5c_awhM"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "HNyT5c_awhM",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 337,
@@ -3041,7 +3267,8 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "excluded_refused",
+      "excluded_reason": "Refus de Nashoba; aucune publication."
     },
     {
       "number": 351,
@@ -3091,7 +3318,8 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source"
+      "audio_status": "excluded_refused",
+      "excluded_reason": "Refus de Nashoba; aucune publication."
     },
     {
       "number": 354,
@@ -3399,8 +3627,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "Uiycx_Y99Rw"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "Uiycx_Y99Rw",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 373,
@@ -3416,8 +3645,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "-T8S4Siu4JQ"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "-T8S4Siu4JQ",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 374,
@@ -3433,8 +3663,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "M2-Gl_deyak"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "M2-Gl_deyak",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 375,
@@ -3450,8 +3681,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "agtU9NtciZU"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "agtU9NtciZU",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 376,
@@ -3518,8 +3750,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "lRpVi0wMZm0"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "lRpVi0wMZm0",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 380,
@@ -3552,8 +3785,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "wBTuXCNfyIA"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "wBTuXCNfyIA",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 382,
@@ -3688,8 +3922,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "19YSBrl-jZ0"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "19YSBrl-jZ0",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 390,
@@ -3705,8 +3940,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "ja9nTdQpA7s"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "ja9nTdQpA7s",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 391,
@@ -3722,8 +3958,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "hmR0QghR2ZU"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "hmR0QghR2ZU",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 392,
@@ -3773,8 +4010,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "cuDQ4Nwte9A"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "cuDQ4Nwte9A",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 395,
@@ -3824,8 +4062,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "N4nwug55RRk"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "N4nwug55RRk",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 398,
@@ -3841,8 +4080,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "LHFVFKRo_qg"
+      "audio_status": "excluded_instrumental",
+      "youtube_id": "LHFVFKRo_qg",
+      "excluded_reason": "Instrumentale déjà désactivée; ne pas réactiver."
     },
     {
       "number": 399,
@@ -3941,8 +4181,9 @@
           "kind": "discovery_reference_only"
         }
       ],
-      "audio_status": "awaiting_verified_authorized_source",
-      "youtube_id": "AU9AdGIdWZs"
+      "audio_status": "duplicate_reference_historical",
+      "youtube_id": "AU9AdGIdWZs",
+      "duplicate_of_number": 9
     },
     {
       "number": 405,
@@ -4105,6 +4346,296 @@
         }
       ],
       "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 416,
+      "title": "勇氣 (Courage)",
+      "artist": "Fish Leong",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "0IJGFoG3fII",
+      "reference": "https://www.youtube.com/watch?v=0IJGFoG3fII",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0IJGFoG3fII",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 417,
+      "title": "ฉลามชอบงับคุณ",
+      "artist": "BONNADOL feat. IIVY B",
+      "genre": "T-Pop",
+      "discovery": "tiktok",
+      "youtube_id": "GXLcTSuHz9k",
+      "reference": "https://www.youtube.com/watch?v=GXLcTSuHz9k",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GXLcTSuHz9k",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-behind-the-song-thailand?lang=th-TH",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 418,
+      "title": "Cindai",
+      "artist": "Siti Nurhaliza",
+      "genre": "Pop traditionnelle malaisienne",
+      "discovery": "youtube",
+      "youtube_id": "8xvLnEEVyuo",
+      "reference": "https://www.youtube.com/watch?v=8xvLnEEVyuo",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8xvLnEEVyuo",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 419,
+      "title": "MR. TAXI (Japanese Version)",
+      "artist": "Girls' Generation",
+      "genre": "K-Pop / J-Pop electropop",
+      "discovery": "tiktok",
+      "youtube_id": "TXzrF1Znp5g",
+      "reference": "https://www.youtube.com/watch?v=TXzrF1Znp5g",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TXzrF1Znp5g",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songofthesummer-2025?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 420,
+      "title": "紅豆 (Red Bean)",
+      "artist": "Faye Wong",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "5wmfXve11rM",
+      "reference": "https://www.youtube.com/watch?v=5wmfXve11rM",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5wmfXve11rM",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 421,
+      "title": "爆裂愛してる (Bakuretsu Aishiteru)",
+      "artist": "M!LK",
+      "genre": "J-Pop",
+      "discovery": "tiktok",
+      "youtube_id": "20bYUQZOAeQ",
+      "reference": "https://www.youtube.com/watch?v=20bYUQZOAeQ",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=20bYUQZOAeQ",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-in-music?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 422,
+      "title": "Tagpuan",
+      "artist": "Moira Dela Torre",
+      "genre": "OPM / pop love",
+      "discovery": "youtube",
+      "youtube_id": "Gd03pGqzxHA",
+      "reference": "https://www.youtube.com/watch?v=Gd03pGqzxHA",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gd03pGqzxHA",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 423,
+      "title": "Tu Eres Ajena",
+      "artist": "Eddy Herrera",
+      "genre": "Merengue / latino",
+      "discovery": "tiktok",
+      "youtube_id": "Q25UNCIseSk",
+      "reference": "https://www.youtube.com/watch?v=Q25UNCIseSk",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Q25UNCIseSk",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-2026-mx?lang=es-419",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 424,
+      "title": "Radha Kaise Na Jale",
+      "artist": "Asha Bhosle, Udit Narayan, Vaishali Samant & A.R. Rahman",
+      "genre": "Bollywood vocal",
+      "discovery": "youtube",
+      "youtube_id": "cH_9ZwTVnuI",
+      "reference": "https://www.youtube.com/watch?v=cH_9ZwTVnuI",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cH_9ZwTVnuI",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 425,
+      "title": "Pretty Little Baby",
+      "artist": "Connie Francis",
+      "genre": "Oldies / pop",
+      "discovery": "tiktok",
+      "youtube_id": "OsUFgUxm5bY",
+      "reference": "https://www.youtube.com/watch?v=OsUFgUxm5bY",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OsUFgUxm5bY",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-uk-songs-of-the-summer?lang=en-GB",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 426,
+      "title": "Ich liebe das Leben",
+      "artist": "Andrea Berg",
+      "genre": "Schlager",
+      "discovery": "youtube",
+      "youtube_id": "QczYZnsoRAM",
+      "reference": "https://www.youtube.com/watch?v=QczYZnsoRAM",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QczYZnsoRAM",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 427,
+      "title": "Girasoles",
+      "artist": "Rozalén",
+      "genre": "Pop espagnole",
+      "discovery": "tiktok",
+      "youtube_id": "0NkVsQ2wjrQ",
+      "reference": "https://www.youtube.com/watch?v=0NkVsQ2wjrQ",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0NkVsQ2wjrQ",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-2026-mx?lang=es-419",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 428,
+      "title": "Sun Goes Down (Radio Mix)",
+      "artist": "Robin Schulz feat. Jasmine Thompson",
+      "genre": "EDM mélodique / tropical house",
+      "discovery": "youtube",
+      "youtube_id": "h1hgfGT8PH0",
+      "reference": "https://www.youtube.com/watch?v=h1hgfGT8PH0",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=h1hgfGT8PH0",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 429,
+      "title": "Midnight Sun",
+      "artist": "Zara Larsson",
+      "genre": "Dance pop",
+      "discovery": "tiktok",
+      "youtube_id": "sGgMHiRiklo",
+      "reference": "https://www.youtube.com/watch?v=sGgMHiRiklo",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sGgMHiRiklo",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/song-of-summer-france?lang=fr",
+          "kind": "discovery_reference_only"
+        }
+      ]
+    },
+    {
+      "number": 430,
+      "title": "Is This Love",
+      "artist": "Bob Marley & The Wailers",
+      "genre": "Reggae",
+      "discovery": "youtube",
+      "youtube_id": "co2FK0WbXX0",
+      "reference": "https://www.youtube.com/watch?v=co2FK0WbXX0",
+      "audio_status": "awaiting_verified_authorized_source",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=co2FK0WbXX0",
+          "kind": "discovery_reference_only"
+        }
+      ]
     }
   ]
 }
