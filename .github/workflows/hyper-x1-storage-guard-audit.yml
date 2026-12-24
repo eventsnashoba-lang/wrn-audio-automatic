@@ -2,7 +2,7 @@ name: WRN read-only storage safety audit
 on:
   push:
     branches: [hyper-converter-x1-test]
-    paths: ['.github/workflows/hyper-x1-storage-guard-audit.yml']
+    paths: ['.github/workflows/hyper-x1-storage-guard-audit.yml', 'hyper-x1/storage-policy.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -56,7 +56,7 @@ jobs:
           if not prefix: print('BUCKET_VERSION_USAGE count,bytes,hide_markers,complete:',measure(''))
           else: print('BUCKET_VERSION_USAGE unavailable due to key prefix scope')
           print('ACTIVE_SOFTWARE_CAP_BYTES:',storage_cap())
-          print('ACCOUNT_BILLING_CAPS: NOT VERIFIED; console confirmation required')
-          print('ACCOUNT_TOTAL_USAGE: NOT VERIFIED; includes other buckets and unfinished uploads')
+          print('ACCOUNT_BILLING_CAPS: dashboard evidence recorded in storage-policy.json; not queried via API')
+          print('ACCOUNT_TOTAL_USAGE: dashboard snapshot only; audit covers WRN bucket, not other buckets and unfinished uploads')
           print('No objects uploaded, deleted, or modified; no billing change.')
           PY
