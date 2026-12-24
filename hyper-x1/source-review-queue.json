@@ -73,105 +73,191 @@
       "artist": "Mae Stephens",
       "title": "If We Ever Broke Up",
       "query": "Mae Stephens If We Ever Broke Up official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=4tXrPj2JJ_c"
+      ],
+      "note": "Mae Stephens est créditée au chant; licence exclusive Universal Music Operations. La reprise annoncée libre n'est pas l'enregistrement original. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 7,
       "artist": "Inner Circle",
       "title": "Sweat (A La La La La Long)",
       "query": "Inner Circle Sweat (A La La La La Long) official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=AdIer7rKyq0",
+        "https://music.apple.com/us/album/sweat-a-la-la-la-la-long-single/1817494308"
+      ],
+      "note": "Enregistrement vocal commercial d'Inner Circle, Soundbwoy/DubShot; aucune licence radio autonome identifiée. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 8,
       "artist": "KAROL G",
       "title": "Si Antes Te Hubiera Conocido",
       "query": "KAROL G Si Antes Te Hubiera Conocido official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=u9aCMPBN8Go",
+        "https://music.apple.com/us/album/si-antes-te-hubiera-conocido-single/1752031533"
+      ],
+      "note": "Chanson officielle KAROL G, Bichota/Interscope; aucune autorisation de téléchargement gratuit et rediffusion autonome. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 9,
       "artist": "Vishal-Shekhar, Arijit Singh & Sukriti Kakar",
       "title": "Jhoome Jo Pathaan",
       "query": "Vishal-Shekhar, Arijit Singh & Sukriti Kakar Jhoome Jo Pathaan official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://open.spotify.com/album/2ooWY7xriwwyj23dAI32C2",
+        "https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=2408694"
+      ],
+      "note": "BO Pathaan, titre vocal et droits YRF Music / ayants droit; lien MP3 non fiable écarté. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 10,
       "artist": "FIFTY FIFTY",
       "title": "Cupid (Twin Version)",
       "query": "FIFTY FIFTY Cupid (Twin Version) official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=OFDTqxlgWOw"
+      ],
+      "note": "Version Twin officielle Sony Music Korea; déclaration libre de réutilisateur non titulaire écartée. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 11,
       "artist": "MAGIC!",
       "title": "Rude",
       "query": "MAGIC! Rude official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=3WzamI8QD2s"
+      ],
+      "note": "Enregistrement officiel RCA/Sony, avec voix; remake libre ne correspond pas au titre studio original. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 12,
       "artist": "Sabrina Carpenter",
       "title": "Espresso",
       "query": "Sabrina Carpenter Espresso official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=kIft-LUHHVA",
+        "https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=2571935"
+      ],
+      "note": "Titre chanté Island/UMG; droits de composition identifiés; aucune licence autonome gratuite. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 13,
       "artist": "Avicii",
       "title": "The Nights",
       "query": "Avicii The Nights official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=W4C-NEWrnSQ"
+      ],
+      "note": "Métadonnées UMG, voix Nicholas Furlong; attribution sans copyright d'un réutilisateur non probante. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 14,
       "artist": "LE SSERAFIM",
       "title": "Perfect Night",
       "query": "LE SSERAFIM Perfect Night official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Gqfq_8jPw8Q",
+        "https://weverse.io/lesserafim/notice/15669"
+      ],
+      "note": "Chanson du groupe SOURCE MUSIC, annonce officielle; aucune licence gratuite de radio indépendante. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 15,
       "artist": "Kerstin Ott & Helene Fischer",
       "title": "Regenbogenfarben",
       "query": "Kerstin Ott & Helene Fischer Regenbogenfarben official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=GxdjY3-zDmY",
+        "https://music.apple.com/us/album/regenbogenfarben-single/1447386487"
+      ],
+      "note": "Duo vocal Polydor/UMG; version commerciale exacte identifiée, aucun droit radio gratuit. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 16,
       "artist": "GIMS & DYSTINCT",
       "title": "Spider",
       "query": "GIMS & DYSTINCT Spider official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=su8lPj0PFKI",
+        "https://www.qobuz.com/fr-fr/album/spider-gims-dystinct/dqbsbvdj1ifyb"
+      ],
+      "note": "Duo vocal PLAY TWO / GÉANTE ROUGE; version commerciale, pas d'autorisation gratuite. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 17,
       "artist": "Tarkan",
       "title": "Şımarık",
       "query": "Tarkan Şımarık official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=JJPlzNajdUs",
+        "https://musicbrainz.org/release/2abdff7d-b6de-41af-86a4-2541791465a6"
+      ],
+      "note": "Version studio Tarkan, Istanbul Plak; aucune licence gratuite vérifiée. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 18,
       "artist": "Ayra Starr",
       "title": "Rush",
       "query": "Ayra Starr Rush official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=-Xd1VSwCi2o",
+        "https://music.apple.com/us/album/rush-single/1675381084"
+      ],
+      "note": "Single vocal Platoon/Mavin; licence d'un enregistrement de concert ne s'étend pas à l'original studio. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 19,
       "artist": "Fujii Kaze",
       "title": "Kirari",
       "query": "Fujii Kaze Kirari official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=SeZc-COmioY",
+        "https://fujiikaze.com/music/kirari/"
+      ],
+      "note": "Titre vocal de Fujii Kaze, page officielle et UMG; aucune autorisation radio indépendante gratuite. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 20,
       "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
       "title": "Pedro",
       "query": "Jaxomy, Agatino Romero & Raffaella Carrà Pedro official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.youtube.com/watch?v=5WXs6hzsuZs",
+        "https://musicbrainz.org/release/4ee0fab6-2f1b-4039-9b1a-2d36ef335103"
+      ],
+      "note": "Remix officiel B1 Recordings; achat/streaming ne constitue pas un droit de transcodage et diffusion. Aucun fichier direct et aucune preuve explicite cumulée de téléchargement gratuit, transcodage et diffusion radio publique. Laisser en attente.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 21,
@@ -1168,21 +1254,27 @@
       "artist": "Kevin MacLeod",
       "title": "Blue Ska",
       "query": "Kevin MacLeod Blue Ska official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 331,
       "artist": "Kevin MacLeod",
       "title": "Cipher",
       "query": "Kevin MacLeod Cipher official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 332,
       "artist": "Kevin MacLeod",
       "title": "Danger Storm",
       "query": "Kevin MacLeod Danger Storm official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 333,
@@ -1203,14 +1295,18 @@
       "artist": "Kevin MacLeod",
       "title": "Exit the Premises",
       "query": "Kevin MacLeod Exit the Premises official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 336,
       "artist": "Kevin MacLeod",
       "title": "The Lift",
       "query": "Kevin MacLeod The Lift official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 337,
@@ -1314,7 +1410,10 @@
       "artist": "PinkPantheress & Zara Larsson",
       "title": "Stateside + Zara Larsson",
       "query": "PinkPantheress & Zara Larsson Stateside + Zara Larsson official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "excluded_from_review": true,
+      "note": "Refus de Nashoba, aucune recherche ni diffusion supplémentaire.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 351,
@@ -1335,7 +1434,10 @@
       "artist": "Shakira & Burna Boy",
       "title": "Dai Dai",
       "query": "Shakira & Burna Boy Dai Dai official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "excluded_from_review": true,
+      "note": "Refus de Nashoba, aucune recherche ni diffusion supplémentaire.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 354,
@@ -1468,28 +1570,36 @@
       "artist": "TeknoAXE",
       "title": "Bubble G Funk Electro 2",
       "query": "TeknoAXE Bubble G Funk Electro 2 official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 373,
       "artist": "TeknoAXE",
       "title": "Bubble Gum Drop",
       "query": "TeknoAXE Bubble Gum Drop official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 374,
       "artist": "TeknoAXE",
       "title": "Dance With the Giants",
       "query": "TeknoAXE Dance With the Giants official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 375,
       "artist": "TeknoAXE",
       "title": "Dead Cat Baunc3",
       "query": "TeknoAXE Dead Cat Baunc3 official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 376,
@@ -1517,7 +1627,9 @@
       "artist": "TeknoAXE",
       "title": "Groovy Hubris",
       "query": "TeknoAXE Groovy Hubris official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 380,
@@ -1531,7 +1643,9 @@
       "artist": "TeknoAXE",
       "title": "Lost in the Funk",
       "query": "TeknoAXE Lost in the Funk official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 382,
@@ -1587,21 +1701,27 @@
       "artist": "TeknoAXE",
       "title": "Submarine Dance",
       "query": "TeknoAXE Submarine Dance official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 390,
       "artist": "TeknoAXE",
       "title": "Technopop 7b",
       "query": "TeknoAXE Technopop 7b official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 391,
       "artist": "TeknoAXE",
       "title": "Technopop 8a",
       "query": "TeknoAXE Technopop 8a official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 392,
@@ -1622,7 +1742,9 @@
       "artist": "TeknoAXE",
       "title": "Weekday Analogue",
       "query": "TeknoAXE Weekday Analogue official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 395,
@@ -1643,14 +1765,18 @@
       "artist": "TeknoAXE",
       "title": "Yet Another Analog Dance Track",
       "query": "TeknoAXE Yet Another Analog Dance Track official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 398,
       "artist": "TeknoAXE",
       "title": "Zen Electro",
       "query": "TeknoAXE Zen Electro official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "excluded_instrumental",
+      "note": "Instrumentale désactivée dans D1; ne jamais réactiver.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 399,
@@ -1692,7 +1818,10 @@
       "artist": "Vishal and Sheykhar, Arijit Singh & Sukriti Kakar",
       "title": "Jhoome Jo Pathaan",
       "query": "Vishal and Sheykhar, Arijit Singh & Sukriti Kakar Jhoome Jo Pathaan official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "excluded_from_review": true,
+      "note": "Même titre/version de Pathaan, variation des crédits artiste; conserver le numéro et suivre la vérification #9.",
+      "reviewed_on": "2026-12-24"
     },
     {
       "number": 405,
@@ -1740,6 +1869,111 @@
       "artist": "Vaundy",
       "title": "怪獣の花唄 (Kaiju no Hanauta)",
       "query": "Vaundy 怪獣の花唄 (Kaiju no Hanauta) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 416,
+      "artist": "Fish Leong",
+      "title": "勇氣 (Courage)",
+      "query": "Fish Leong 勇氣 (Courage) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 417,
+      "artist": "BONNADOL feat. IIVY B",
+      "title": "ฉลามชอบงับคุณ",
+      "query": "BONNADOL feat. IIVY B ฉลามชอบงับคุณ official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 418,
+      "artist": "Siti Nurhaliza",
+      "title": "Cindai",
+      "query": "Siti Nurhaliza Cindai official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 419,
+      "artist": "Girls' Generation",
+      "title": "MR. TAXI (Japanese Version)",
+      "query": "Girls' Generation MR. TAXI (Japanese Version) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 420,
+      "artist": "Faye Wong",
+      "title": "紅豆 (Red Bean)",
+      "query": "Faye Wong 紅豆 (Red Bean) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 421,
+      "artist": "M!LK",
+      "title": "爆裂愛してる (Bakuretsu Aishiteru)",
+      "query": "M!LK 爆裂愛してる (Bakuretsu Aishiteru) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 422,
+      "artist": "Moira Dela Torre",
+      "title": "Tagpuan",
+      "query": "Moira Dela Torre Tagpuan official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 423,
+      "artist": "Eddy Herrera",
+      "title": "Tu Eres Ajena",
+      "query": "Eddy Herrera Tu Eres Ajena official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 424,
+      "artist": "Asha Bhosle, Udit Narayan, Vaishali Samant & A.R. Rahman",
+      "title": "Radha Kaise Na Jale",
+      "query": "Asha Bhosle, Udit Narayan, Vaishali Samant & A.R. Rahman Radha Kaise Na Jale official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 425,
+      "artist": "Connie Francis",
+      "title": "Pretty Little Baby",
+      "query": "Connie Francis Pretty Little Baby official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 426,
+      "artist": "Andrea Berg",
+      "title": "Ich liebe das Leben",
+      "query": "Andrea Berg Ich liebe das Leben official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 427,
+      "artist": "Rozalén",
+      "title": "Girasoles",
+      "query": "Rozalén Girasoles official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 428,
+      "artist": "Robin Schulz feat. Jasmine Thompson",
+      "title": "Sun Goes Down (Radio Mix)",
+      "query": "Robin Schulz feat. Jasmine Thompson Sun Goes Down (Radio Mix) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 429,
+      "artist": "Zara Larsson",
+      "title": "Midnight Sun",
+      "query": "Zara Larsson Midnight Sun official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 430,
+      "artist": "Bob Marley & The Wailers",
+      "title": "Is This Love",
+      "query": "Bob Marley & The Wailers Is This Love official free download license standalone radio streaming",
       "status": "pending_research"
     }
   ]
