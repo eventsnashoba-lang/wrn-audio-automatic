@@ -3,9 +3,9 @@
   "test_prefix": "hyper-x1-test/vocal-catalog/",
   "current_safe_cap_bytes": 100000000,
   "target_cap_bytes": 3000000000,
-  "provider_spending_caps_verified": false,
-  "account_usage_verified": false,
-  "verification_note": "Do not enable target until owner verifies account-wide storage usage, free allowances and spending caps in Backblaze Caps & Alerts. Prefix limits alone cannot guarantee zero account charges.",
+  "provider_spending_caps_verified": true,
+  "account_usage_verified": true,
+  "verification_note": "Owner-provided account Caps & Alerts screenshot, 2026-12-24: storage cap USD 0 (10 GB), download cap USD 0 (1 GB), transaction B/C limits 2500/day each; alerts enabled. Displayed daily storage usage 63 MB, current storage/download charges USD 0. Account usage verified as dashboard snapshot, not an exhaustive live inventory. Prior independent WRN bucket audit: 105853218 bytes retained, including 44483334 test vocal bytes. Keep provider caps unchanged. 3 GB applies only to the isolated vocal prefix; stop on provider cap errors, no paid expansion. Recheck account caps before any subsequent increase.",
   "maximum_new_tracks_per_run": 5,
   "maximum_single_source_bytes": 30000000
 }
