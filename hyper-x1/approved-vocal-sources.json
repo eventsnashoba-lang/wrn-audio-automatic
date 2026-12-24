@@ -179,7 +179,7 @@
       "public_radio_streaming_verified": true,
       "rights_reviewed": true,
       "test_only": true,
-      "review_note": "Direct complete recording verified on Wikimedia Commons; source artist page and CC BY 3.0 US attribution evidence. Attribution required. Candidate registered in vocal-candidates.json for test retrieval. Correctly numbered candidate registered for test retrieval."
+      "review_note": "Direct complete recording verified on Wikimedia Commons; source artist page and CC BY 3.0 US attribution evidence. Attribution required. Candidate registered in vocal-candidates.json for test retrieval. Correctly numbered candidate registered for test retrieval. Retry requested for the single missing catalog entry."
     }
   ],
   "note": "Only complete sung recordings from the WRN candidate list. Each entry requires a public official direct audio URL, rights evidence for free download, transcoding, and independent public radio streaming, explicit human/agent verification, duration and candidate number. Do not add a YouTube/TikTok stream URL, credentials, or confidential license documents."
