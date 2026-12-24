@@ -36,6 +36,15 @@ jobs:
               for t in m.get('tracks',[]): print('PUBLIC track:',t.get('title'),t.get('audio_url'))
               assert m.get('dynamic_status')=='ok' and len(m['tracks'])>=7
               assert 'function scheduleRecovery()' in html and 'Radio WRN de secours' in html
+              assert html.count('if(wantPlayback&&tracks.length)load(0,true)')==2, 'Missing resume on catalog replacement'
+              assert 'await refreshCatalog();if(!wantPlayback)return;' in html, 'Pause not honored during retry'
+              assert 'Lecture interrompue · récupération automatique' in html, 'Recovery on playback rejection missing'
+              import subprocess, tempfile, pathlib
+              with tempfile.TemporaryDirectory() as td:
+                  script=pathlib.Path(td)/'royal.js'
+                  script.write_text(re.search(r'<script>(.*?)</script>',html,re.S).group(1),encoding='utf-8')
+                  subprocess.run(['node','--check',str(script)],check=True)
+              print('ROYAL regression markers and client JavaScript syntax verified')
               import time, hashlib
               for attempt in range(3):
                   with http.open(base+'/hyper-x1/library.json',timeout=15) as cr:
