@@ -34,6 +34,29 @@ jobs:
                   m=json.load(r)
               print('PUBLIC dynamic_status:',m.get('dynamic_status'),'added:',m.get('added'),'tracks:',len(m.get('tracks',[])))
               for t in m.get('tracks',[]): print('PUBLIC track:',t.get('title'),t.get('audio_url'))
+              assert m.get('dynamic_status')=='ok' and len(m['tracks'])>=7
+              assert 'function scheduleRecovery()' in html and 'Radio WRN de secours' in html
+              import time, hashlib
+              for attempt in range(3):
+                  with http.open(base+'/hyper-x1/library.json',timeout=15) as cr:
+                      cm=json.load(cr)
+                      print('SMART CACHE catalog:',attempt,cr.headers.get('X-WRN-Cache'),len(cm.get('tracks',[])))
+                      assert len(cm.get('tracks',[]))>=7
+                  if cr.headers.get('X-WRN-Cache')=='HIT': break
+                  time.sleep(2)
+              target=min((t for t in m['tracks'] if '/catalog-audio/' in t.get('audio_url','')),key=lambda t:t.get('size',99999999))
+              assert 0<target['size']<=40000000
+              with http.open(base+target['audio_url'],timeout=30) as ar:
+                  data=ar.read(40000001)
+                  print('SMART CACHE full audio:',ar.status,ar.headers.get('X-WRN-Cache'),len(data),hashlib.sha256(data).hexdigest())
+                  assert ar.status==200 and len(data)==target['size']
+              time.sleep(3)
+              req=urllib.request.Request(base+target['audio_url'],headers={'Range':'bytes=0-4095'})
+              with http.open(req,timeout=20) as ar:
+                  part=ar.read(4097)
+                  print('SMART CACHE range:',ar.status,ar.headers.get('X-WRN-Cache'),len(part))
+                  assert ar.status==206 and part==data[:4096]
+              print('SMART CACHE playback check complete; no upload or billing changes.')
           except Exception as e:
               print('PUBLIC request error:',type(e).__name__,getattr(e,'code',None))
               if hasattr(e,'headers'):
@@ -41,6 +64,7 @@ jobs:
               if hasattr(e,'read'):
                   body=e.read(2048).decode('utf-8','replace')
                   print('PUBLIC response type:', 'Cloudflare challenge' if 'challenge' in body.lower() else 'Cloudflare denial' if 'cloudflare' in body.lower() else 'other')
+              raise
           key=os.environ['B2_KEY_ID']+':'+os.environ['B2_APPLICATION_KEY']
           try:
               auth=call('https://api.backblazeb2.com/b2api/v3/b2_authorize_account',{'Authorization':'Basic '+base64.b64encode(key.encode()).decode()})
