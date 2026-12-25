@@ -1,0 +1,44 @@
+name: WRN - YouTube API Audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read official YouTube metadata only
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.parse, urllib.error
+          ids = ["KiIc54yyktw","ryG4CSQ_aJE","ukbpb2Dufuo","No4Ku3NGQOU","zs6aDvOTlMo","4tXrPj2JJ_c","AdIer7rKyq0","MgsdDfdGdHc","YxWlaYCA8MU","OFDTqxlgWOw","3WzamI8QD2s","kIft-LUHHVA","W4C-NEWrnSQ","Gqfq_8jPw8Q","GxdjY3-zDmY","aUjAD7g2JWA","cpp69ghR1IM","crtQSTYWtqE","TcLLpZBWsck","5WXs6hzsuZs","uMme1L7bvj4","Fm4WiX6i1FE","P1jK0yKj5jI","gUbeQ7eb3nc","b52HCuCSMPo","Z_4uvlzSlgE","kqN_-OAGa28","y7hgJ0DaleY","-23UKjwu_10","BkoE4m9gA_M","Oegx79NrvVs","sHatfoYEQo0","WVjK8fjmzkc","HK_XI1MPKW0","W80rrFI9b_A","JLi3LBCEzN4","nd3NojPk1rQ","DiTd771WumE","IIW2Gch1wec","8ySJJMu8ReY","Mh1vqE1PMgQ","T6tsAnwphwY","NaGTsORRFsM","xi-qdhQUxIg","uMaoBvGPEvI","gciOR7VysJo","TELmP5uvAbs","HF_nIjQOIaU","8TsZmNrFMKM","UfYNxhZEsaU","ASEK1UPX1VU","qsvTtp-n_a0","NrUQENdWVRk","knwhV_uUNb0","AasCYEPsvFc","i-b6IrfPsss","ShgAspeDRds","L4KvD79RwbM","CyL0_jJ_XMc","c4lLcMW0KsU","79ucr8WTBIY","zEN5ssnldUw","DeWlw6jn-qw","pQBntSH-qFA","zxNTvVkTQ1M","u6y5NSiRPOw","-zTOPqlfOec","V_jp5_VAzXk","0MVy0VQfxUU","p_kTSQ40V1k","7CUz7Ec7cWc","emMR03tG2CE","dZwxgfKsG0Y","aNKGUaWb0kE","i4YlQ2J3tMk","QUNcX9Z3Mqo","9WLCiqddu5M","s-Sqe30hn4U","_APQB2-Um-I","naUp-yR0QjQ","GcXurBc6vao","z-XHpftdXEE","Qncea8NtFAE","BF2_ipR1OI0","vBFc6PTO_9w","Ng76SFK8Vnc","jxQHd9Y2JWU","z7H7Z8U-aUE","CREVR7p6nWk","qZTVU04UOO4","qiIBo1teoq0","F8e2ohz1Jwg","ZIjv7CVLFxA","tLQyvOgr5KQ","U8E3j6y__BA","14cxcH1eiPc","Y3edk9xfoUI","RG-D4bcg54s","RPrGpS5aMfc","NUx9pSR1a4o","h9MxmEQ-B-Q","wvKy2vNReiw","gPxjpWi97wg","wlR6wjs-a_Q","rJM0U6vTovM","5MlIZo29lTs","7SHohKbEKog","aykb9pGfTR4","Jg7qsW8qboE","Z1FyY4sM7ok","vJ1SMy6a9vo","OmEPFmyKO74","cSqlwNjq77c","nSCqFvQesb0","OSCuOsaOE48","sHXBNWvR748","BRir0qs538Q","DO_aopUeFnw","87XeG7Dxxto","sjtyqmA-pH4","Tm9E1Le69Ko","K0pKc935Y98","QBDem6bffyo","_2aQpcrU4DQ","j1h0rPYKces","V9EUmduEtwU","WqGs_5Jw3pU","T4G5uTd72EM","UuADYIYRmA8","QD3CQlFGTRU","MqcFHCNXiok","CnlMTBwsBHs","3zh9Wb1KuW8","QbHBfxAOucI","kNDbaYEp0tU","0IJGFoG3fII","GXLcTSuHz9k","8xvLnEEVyuo","TXzrF1Znp5g","5wmfXve11rM","20bYUQZOAeQ","Gd03pGqzxHA","Q25UNCIseSk","cH_9ZwTVnuI","OsUFgUxm5bY","QczYZnsoRAM","0NkVsQ2wjrQ","h1hgfGT8PH0","sGgMHiRiklo","co2FK0WbXX0","CiOohtXs2h0","BrGElm2d9ck","f8IqVtY_4jo","gL07hMn9XyU","H9R1Hl6sJeE","XVrO_3lnbig","1RrF6Ee_io0","EGhgrVTeN30","fKcxM0kWqWc","9_bTl2vvYQg","NJAv_7lHUIU","d0rOHgzCe6s","sKa8HtWgOxk","qvk4Rl7r2GY","kL3_5O30HwA"]
+          key = os.environ.get('YOUTUBE_API_KEY')
+          if not key:
+              raise SystemExit('Missing API key')
+          found = {}
+          for i in range(0,len(ids),50):
+              params = urllib.parse.urlencode(dict(part='snippet,contentDetails,status',id=','.join(ids[i:i+50])))
+              req = urllib.request.Request('https://www.googleapis.com/youtube/v3/videos?'+params,headers={'X-Goog-Api-Key':key})
+              try:
+                  with urllib.request.urlopen(req,timeout=20) as res:
+                      data=json.load(res)
+              except urllib.error.HTTPError as e:
+                  raise SystemExit('YouTube API HTTP '+str(e.code))
+              except Exception:
+                  raise SystemExit('YouTube API connection failed')
+              for v in data.get('items',[]):
+                  found[v['id']]=v
+          for id in ids:
+              v=found.get(id)
+              if not v:
+                  print(json.dumps(dict(id=id,status='not_returned')))
+                  continue
+              s=v['snippet']; c=v['contentDetails']; t=v['status']; region=c.get('regionRestriction',{})
+              geo={k: k in region.get('allowed',['FR','BE']) and k not in region.get('blocked',[]) for k in ['FR','BE']}
+              print(json.dumps(dict(id=id,title=s.get('title'),channel=s.get('channelTitle'),channelId=s.get('channelId'),duration=c.get('duration'),embeddable=t.get('embeddable'),privacy=t.get('privacyStatus'),geo_by_reported_restrictions=geo,regionRestriction=region),ensure_ascii=False))
+          print('Returned:',len(found),'/',len(ids))
+          print('No playback, fixed cover or radio rights verified.')
+          PY
