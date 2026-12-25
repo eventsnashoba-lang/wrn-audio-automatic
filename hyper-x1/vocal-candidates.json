@@ -4651,7 +4651,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_01_-_Release.ogg",
           "kind": "rights_verified_direct_audio"
         }
-      ]
+      ],
+      "test_only": true
     },
     {
       "number": 432,
@@ -4667,7 +4668,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_Breadcrumbs_-_01_-_Swansong.ogg",
           "kind": "rights_verified_direct_audio"
         }
-      ]
+      ],
+      "test_only": true
     },
     {
       "number": 433,
@@ -4683,7 +4685,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_Here_Today_-_08_-_Soft_Orange_Glow.ogg",
           "kind": "rights_verified_direct_audio"
         }
-      ]
+      ],
+      "test_only": true
     },
     {
       "number": 434,
@@ -4699,7 +4702,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_Here_Today_-_09_-_Morning_After.ogg",
           "kind": "rights_verified_direct_audio"
         }
-      ]
+      ],
+      "test_only": true
     },
     {
       "number": 435,
@@ -4715,7 +4719,298 @@
           "url": "https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_The_Wake_-_10_-_Golden_Sunrise.ogg",
           "kind": "rights_verified_direct_audio"
         }
-      ]
+      ],
+      "test_only": true
+    },
+    {
+      "number": 436,
+      "title": "Mysterious Times (Radio Mix)",
+      "artist": "Sash! feat. Tina Cousins",
+      "genre": "Eurodance",
+      "discovery": "youtube",
+      "youtube_id": "CiOohtXs2h0",
+      "reference": "https://www.youtube.com/watch?v=CiOohtXs2h0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=CiOohtXs2h0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 437,
+      "title": "Multo",
+      "artist": "Cup of Joe",
+      "genre": "OPM pop / love",
+      "discovery": "tiktok",
+      "youtube_id": "BrGElm2d9ck",
+      "reference": "https://www.youtube.com/watch?v=BrGElm2d9ck",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-live-celebrates-filipino-creativity-at-the-first-tiktok-live-awards?lang=en-PH",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BrGElm2d9ck",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 438,
+      "title": "光年之外 (Light Years Away)",
+      "artist": "G.E.M.",
+      "genre": "Mandopop / pop",
+      "discovery": "youtube",
+      "youtube_id": "f8IqVtY_4jo",
+      "reference": "https://www.youtube.com/watch?v=f8IqVtY_4jo",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=f8IqVtY_4jo",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 439,
+      "title": "REBEL HEART",
+      "artist": "IVE",
+      "genre": "K-pop",
+      "discovery": "tiktok",
+      "youtube_id": "gL07hMn9XyU",
+      "reference": "https://www.youtube.com/watch?v=gL07hMn9XyU",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/2025mediaday?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gL07hMn9XyU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 440,
+      "title": "悲しみがとまらない (I Can't Stop the Loneliness)",
+      "artist": "Anri",
+      "genre": "City Pop",
+      "discovery": "youtube",
+      "youtube_id": "H9R1Hl6sJeE",
+      "reference": "https://www.youtube.com/watch?v=H9R1Hl6sJeE",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=H9R1Hl6sJeE",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 441,
+      "title": "오늘만 I LOVE YOU (IF I SAY, I LOVE YOU)",
+      "artist": "BOYNEXTDOOR",
+      "genre": "K-pop",
+      "discovery": "tiktok",
+      "youtube_id": "XVrO_3lnbig",
+      "reference": "https://www.youtube.com/watch?v=XVrO_3lnbig",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/2025mediaday?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XVrO_3lnbig",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 442,
+      "title": "Monokrom",
+      "artist": "Tulus",
+      "genre": "Indo pop / love",
+      "discovery": "youtube",
+      "youtube_id": "1RrF6Ee_io0",
+      "reference": "https://www.youtube.com/watch?v=1RrF6Ee_io0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1RrF6Ee_io0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 443,
+      "title": "วาสนาผู้ใด",
+      "artist": "Parkmalody",
+      "genre": "T-pop",
+      "discovery": "tiktok",
+      "youtube_id": "EGhgrVTeN30",
+      "reference": "https://www.youtube.com/watch?v=EGhgrVTeN30",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/year-on-tiktok-thailand?lang=th-TH",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EGhgrVTeN30",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 444,
+      "title": "紅色高跟鞋 (Red High Heels)",
+      "artist": "Tanya Chua",
+      "genre": "Mandopop",
+      "discovery": "youtube",
+      "youtube_id": "fKcxM0kWqWc",
+      "reference": "https://www.youtube.com/watch?v=fKcxM0kWqWc",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fKcxM0kWqWc",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 445,
+      "title": "Golden",
+      "artist": "HUNTR/X, EJAE, AUDREY NUNA & REI AMI",
+      "genre": "K-pop / pop soundtrack",
+      "discovery": "tiktok",
+      "youtube_id": "9_bTl2vvYQg",
+      "reference": "https://www.youtube.com/watch?v=9_bTl2vvYQg",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/2025mediaday?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9_bTl2vvYQg",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 446,
+      "title": "Kesariya (From Brahmastra)",
+      "artist": "Pritam, Arijit Singh & Amitabh Bhattacharya",
+      "genre": "Bollywood pop",
+      "discovery": "youtube",
+      "youtube_id": "NJAv_7lHUIU",
+      "reference": "https://www.youtube.com/watch?v=NJAv_7lHUIU",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NJAv_7lHUIU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 447,
+      "title": "かわいいだけじゃだめですか？",
+      "artist": "CUTIE STREET",
+      "genre": "J-pop",
+      "discovery": "tiktok",
+      "youtube_id": "d0rOHgzCe6s",
+      "reference": "https://www.youtube.com/watch?v=d0rOHgzCe6s",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok2025trend?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d0rOHgzCe6s",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 448,
+      "title": "Kathang Isip",
+      "artist": "Ben&Ben",
+      "genre": "OPM folk pop / love",
+      "discovery": "youtube",
+      "youtube_id": "sKa8HtWgOxk",
+      "reference": "https://www.youtube.com/watch?v=sKa8HtWgOxk",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sKa8HtWgOxk",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 449,
+      "title": "百花繚乱 (Hyakkaryoran)",
+      "artist": "Lilas Ikuta",
+      "genre": "J-pop",
+      "discovery": "tiktok",
+      "youtube_id": "qvk4Rl7r2GY",
+      "reference": "https://www.youtube.com/watch?v=qvk4Rl7r2GY",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-first-half-trend-awards-2025-award-announcement?from_seo_redirect=1&lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qvk4Rl7r2GY",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 450,
+      "title": "Sie hat es wieder getan",
+      "artist": "Thomas Anders feat. Florian Silbereisen",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "kL3_5O30HwA",
+      "reference": "https://www.youtube.com/watch?v=kL3_5O30HwA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kL3_5O30HwA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
     }
   ]
 }
