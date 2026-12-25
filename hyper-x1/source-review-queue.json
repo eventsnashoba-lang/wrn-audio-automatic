@@ -264,105 +264,195 @@
       "artist": "Purple Disco Machine & Sophie and the Giants",
       "title": "Hypnotized",
       "query": "Purple Disco Machine & Sophie and the Giants Hypnotized official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.qobuz.com/us-en/album/hypnotized-purple-disco-machine-sophie-and-the-giants/sot3zhmpg1qvc",
+        "https://www.youtube.com/watch?v=vyigxdlbRKQ"
+      ],
+      "note": "Sophie Scott lead vocal; Sweat It Out / UMG commercial recording, no free standalone radio/transcoding grant found.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 23,
       "artist": "Rema",
       "title": "Calm Down",
       "query": "Rema Calm Down official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://music.apple.com/us/album/calm-down-single/1817652926",
+        "https://www.youtube.com/watch?v=DKrelwjugQA"
+      ],
+      "note": "Rema solo Mavin/Jonzing recording identified; Selena Gomez remix is distinct. No explicit independent radio/free download/transcoding grant.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 24,
       "artist": "Peggy Gou",
       "title": "(It Goes Like) Nanana",
       "query": "Peggy Gou (It Goes Like) Nanana official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://remotecontrolrecords.com.au/listen-peggy-gou-it-goes-like-nanana/",
+        "https://www.youtube.com/watch?v=P1jK0yKj5jI"
+      ],
+      "note": "XL label single with Peggy Gou vocal; paid store/streaming not grant of standalone radio rights.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 25,
       "artist": "Stromae",
       "title": "Alors on danse (Radio Edit)",
       "query": "Stromae Alors on danse (Radio Edit) official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "no_verified_source",
+      "evidence": [
+        "https://www.youtube.com/watch?v=WkLMsQHLFtk",
+        "https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=1791788"
+      ],
+      "note": "Original Mosaert song identified; exact Radio Edit and permitted full direct source not established; no independent free radio/transcoding grant.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 26,
       "artist": "Kungs",
       "title": "Never Going Home",
       "query": "Kungs Never Going Home official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://music.apple.com/us/album/never-going-home-single/1566539918",
+        "https://www.youtube.com/watch?v=b52HCuCSMPo"
+      ],
+      "note": "Val/Island Def Jam commercial recording. No explicit free direct download, transcoding and autonomous radio authorization.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 27,
       "artist": "Tyla",
       "title": "Water",
       "query": "Tyla Water official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://music.apple.com/us/song/1717680248",
+        "https://www.youtube.com/watch?v=xynO0CdiE6Q"
+      ],
+      "note": "Tyla vocal, FAX/Epic commercial release. No explicit permission for independent radio streaming or free transcoding.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 28,
       "artist": "Álvaro Soler",
       "title": "Sofia",
       "query": "Álvaro Soler Sofia official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://open.spotify.com/intl-fr/track/0urDLEnHddaaQ6pJavi6bR",
+        "https://www.youtube.com/watch?v=kqN_-OAGa28"
+      ],
+      "note": "Álvaro Soler commercial UMG release. No independently authorized file or free broadcast/transcoding grant.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 29,
       "artist": "INNA",
       "title": "UP",
       "query": "INNA UP official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://open.spotify.com/album/21x0bCve7UJ7ZAapjt8GFz",
+        "https://www.youtube.com/watch?v=y7hgJ0DaleY"
+      ],
+      "note": "INNA solo, Global Records/Warner; distinct from Sean Paul version. No explicit standalone radio/free download/transcoding permission.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 30,
       "artist": "Lost Frequencies & Calum Scott",
       "title": "Where Are You Now",
       "query": "Lost Frequencies & Calum Scott Where Are You Now official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://music.apple.com/us/album/where-are-you-now-single/1576395044",
+        "https://www.youtube.com/watch?v=-23UKjwu_10"
+      ],
+      "note": "Calum Scott lead vocal; Sony/Epic commercial release. No direct source with required permission.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 31,
       "artist": "Ofenbach & Norma Jean Martine",
       "title": "Overdrive",
       "query": "Ofenbach & Norma Jean Martine Overdrive official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://open.spotify.com/album/0JjAge9evodP8avsLsqidc",
+        "https://www.youtube.com/watch?v=BkoE4m9gA_M"
+      ],
+      "note": "Norma Jean Martine lead vocal, Elektra/Warner exclusive licence. No free autonomous radio/transcoding authorization.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 32,
       "artist": "Minelli",
       "title": "Rampampam",
       "query": "Minelli Rampampam official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://music.apple.com/us/album/rampampam-single/1571989659",
+        "https://www.youtube.com/watch?v=XqgYj8atJqo"
+      ],
+      "note": "Minelli vocal, Global Records and Warner licence; official description reserves rights. No public permission for independent radio.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 33,
       "artist": "Master KG feat. Nomcebo Zikode",
       "title": "Jerusalema",
       "query": "Master KG feat. Nomcebo Zikode Jerusalema official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://musicbrainz.org/release/4ce8cc12-0905-4c55-8acb-52e273d129d8",
+        "https://musicbrainz.org/release/c0cf8efc-7733-421b-b3cf-e532e2636b3c"
+      ],
+      "note": "Open Mic Productions recording, Nomcebo Zikode vocals; multiple versions. No verified authorized free direct source; unofficial download results excluded.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 34,
       "artist": "Shouse",
       "title": "Love Tonight (Original)",
       "query": "Shouse Love Tonight (Original) official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.shouseshouse.com/lovetonight",
+        "https://shousexoxo.bandcamp.com/track/love-tonight"
+      ],
+      "note": "Artist source documents vocal anthem; official Bandcamp explicitly all rights reserved. Download/store listing does not grant retransmission.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 35,
       "artist": "Shakira & Bizarrap",
       "title": "Shakira: Bzrp Music Sessions, Vol. 53/66",
       "query": "Shakira & Bizarrap Shakira: Bzrp Music Sessions, Vol. 53/66 official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://www.beatport.com/release/shakira-bzrp-music-sessions-vol-5366/5301047",
+        "https://www.qobuz.com/fr-fr/album/shakira-bzrp-music-sessions-vol-53-66-bizarrap-shakira/x5fbl4rzcje6a"
+      ],
+      "note": "DALE PLAY commercial vocal recording; official store listing confirms title including 53/66. No public free download, transcoding and radio authorization.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 36,
       "artist": "Edward Maya & Vika Jigulina",
       "title": "Stereo Love",
       "query": "Edward Maya & Vika Jigulina Stereo Love official free download license standalone radio streaming",
-      "status": "pending_research"
+      "status": "permission_required",
+      "evidence": [
+        "https://mayavinmusic.com/album/single-stereo-love-feat-vika-jigulina/",
+        "https://tidal.com/album/stereo-love/34514827"
+      ],
+      "note": "Artist discography credits Vika Jigulina; Cat Music/Ultra exclusive licence. No verified public grant.",
+      "reviewed_on": "2026-12-25"
     },
     {
       "number": 37,
@@ -1974,6 +2064,111 @@
       "artist": "Bob Marley & The Wailers",
       "title": "Is This Love",
       "query": "Bob Marley & The Wailers Is This Love official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 436,
+      "artist": "Sash! feat. Tina Cousins",
+      "title": "Mysterious Times (Radio Mix)",
+      "query": "Sash! feat. Tina Cousins Mysterious Times (Radio Mix) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 437,
+      "artist": "Cup of Joe",
+      "title": "Multo",
+      "query": "Cup of Joe Multo official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 438,
+      "artist": "G.E.M.",
+      "title": "光年之外 (Light Years Away)",
+      "query": "G.E.M. 光年之外 (Light Years Away) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 439,
+      "artist": "IVE",
+      "title": "REBEL HEART",
+      "query": "IVE REBEL HEART official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 440,
+      "artist": "Anri",
+      "title": "悲しみがとまらない (I Can't Stop the Loneliness)",
+      "query": "Anri 悲しみがとまらない (I Can't Stop the Loneliness) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 441,
+      "artist": "BOYNEXTDOOR",
+      "title": "오늘만 I LOVE YOU (IF I SAY, I LOVE YOU)",
+      "query": "BOYNEXTDOOR 오늘만 I LOVE YOU (IF I SAY, I LOVE YOU) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 442,
+      "artist": "Tulus",
+      "title": "Monokrom",
+      "query": "Tulus Monokrom official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 443,
+      "artist": "Parkmalody",
+      "title": "วาสนาผู้ใด",
+      "query": "Parkmalody วาสนาผู้ใด official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 444,
+      "artist": "Tanya Chua",
+      "title": "紅色高跟鞋 (Red High Heels)",
+      "query": "Tanya Chua 紅色高跟鞋 (Red High Heels) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 445,
+      "artist": "HUNTR/X, EJAE, AUDREY NUNA & REI AMI",
+      "title": "Golden",
+      "query": "HUNTR/X, EJAE, AUDREY NUNA & REI AMI Golden official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 446,
+      "artist": "Pritam, Arijit Singh & Amitabh Bhattacharya",
+      "title": "Kesariya (From Brahmastra)",
+      "query": "Pritam, Arijit Singh & Amitabh Bhattacharya Kesariya (From Brahmastra) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 447,
+      "artist": "CUTIE STREET",
+      "title": "かわいいだけじゃだめですか？",
+      "query": "CUTIE STREET かわいいだけじゃだめですか？ official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 448,
+      "artist": "Ben&Ben",
+      "title": "Kathang Isip",
+      "query": "Ben&Ben Kathang Isip official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 449,
+      "artist": "Lilas Ikuta",
+      "title": "百花繚乱 (Hyakkaryoran)",
+      "query": "Lilas Ikuta 百花繚乱 (Hyakkaryoran) official free download license standalone radio streaming",
+      "status": "pending_research"
+    },
+    {
+      "number": 450,
+      "artist": "Thomas Anders feat. Florian Silbereisen",
+      "title": "Sie hat es wieder getan",
+      "query": "Thomas Anders feat. Florian Silbereisen Sie hat es wieder getan official free download license standalone radio streaming",
       "status": "pending_research"
     }
   ]
