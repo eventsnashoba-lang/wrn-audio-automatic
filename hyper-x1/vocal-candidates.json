@@ -5011,6 +5011,296 @@
         }
       ],
       "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 451,
+      "title": "Only You (And You Alone)",
+      "artist": "The Platters",
+      "genre": "Oldies / doo-wop / love",
+      "discovery": "youtube",
+      "youtube_id": "uTQhYcreb0Y",
+      "reference": "https://www.youtube.com/watch?v=uTQhYcreb0Y",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uTQhYcreb0Y",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 452,
+      "title": "超最強 (Cho Saikyo)",
+      "artist": "Cho Tokimeki♡Sendenbu",
+      "genre": "J-pop / idol pop",
+      "discovery": "tiktok",
+      "youtube_id": "PwlB-rXk1gM",
+      "reference": "https://www.youtube.com/watch?v=PwlB-rXk1gM",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songwriter-of-the-year-japan?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PwlB-rXk1gM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 453,
+      "title": "All I Have to Do Is Dream",
+      "artist": "The Everly Brothers",
+      "genre": "Oldies / pop rock / love",
+      "discovery": "youtube",
+      "youtube_id": "-2d-Ns17V7E",
+      "reference": "https://www.youtube.com/watch?v=-2d-Ns17V7E",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-2d-Ns17V7E",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 454,
+      "title": "Soda Pop",
+      "artist": "Saja Boys",
+      "genre": "K-pop / pop dance",
+      "discovery": "tiktok",
+      "youtube_id": "iMgyLlPnxoM",
+      "reference": "https://www.youtube.com/watch?v=iMgyLlPnxoM",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songofthesummer-2025?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iMgyLlPnxoM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 455,
+      "title": "Du",
+      "artist": "Peter Maffay",
+      "genre": "Schlager classique / love",
+      "discovery": "youtube",
+      "youtube_id": "bAaisLTIUu4",
+      "reference": "https://www.youtube.com/watch?v=bAaisLTIUu4",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bAaisLTIUu4",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 456,
+      "title": "นะหน้าทอง (Na Na Thong)",
+      "artist": "Joey Phuwasit",
+      "genre": "T-pop / pop rock",
+      "discovery": "tiktok",
+      "youtube_id": "SZMepaJ1lB4",
+      "reference": "https://www.youtube.com/watch?v=SZMepaJ1lB4",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-awards-thailand-2024?lang=th-TH",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SZMepaJ1lB4",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 457,
+      "title": "Aku Cinta Padamu",
+      "artist": "Siti Nurhaliza",
+      "genre": "Pop malaisienne / love",
+      "discovery": "youtube",
+      "youtube_id": "G7_ch4xsC_Q",
+      "reference": "https://www.youtube.com/watch?v=G7_ch4xsC_Q",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=G7_ch4xsC_Q",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 458,
+      "title": "36Grad",
+      "artist": "2raumwohnung",
+      "genre": "Dance pop allemande",
+      "discovery": "tiktok",
+      "youtube_id": "1bIdwkmrZdE",
+      "reference": "https://www.youtube.com/watch?v=1bIdwkmrZdE",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-2026-deutschland?lang=de-DE",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1bIdwkmrZdE",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 459,
+      "title": "有一種悲傷 (A Kind of Sorrow)",
+      "artist": "A-Lin",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "kQ6-3TIVlwI",
+      "reference": "https://www.youtube.com/watch?v=kQ6-3TIVlwI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kQ6-3TIVlwI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 460,
+      "title": "Von hier an blind",
+      "artist": "Wir sind Helden",
+      "genre": "Pop rock allemande",
+      "discovery": "tiktok",
+      "youtube_id": "HPbiVWPMMME",
+      "reference": "https://www.youtube.com/watch?v=HPbiVWPMMME",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-2026-deutschland?lang=de-DE",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HPbiVWPMMME",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 461,
+      "title": "真夜中のドア〜stay with me",
+      "artist": "Miki Matsubara",
+      "genre": "City Pop",
+      "discovery": "youtube",
+      "youtube_id": "ZS6p32gX_yk",
+      "reference": "https://www.youtube.com/watch?v=ZS6p32gX_yk",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZS6p32gX_yk",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 462,
+      "title": "Ngishutheni",
+      "artist": "Goon Flavour, Master KG & Eemoh",
+      "genre": "Amapiano",
+      "discovery": "tiktok",
+      "youtube_id": "1Rc7dtGG1uQ",
+      "reference": "https://www.youtube.com/watch?v=1Rc7dtGG1uQ",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/summer-2025-songs-dominating-tiktok-in-nigeria-and-south-africa?lang=en-ZA",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1Rc7dtGG1uQ",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 463,
+      "title": "Tingin",
+      "artist": "Cup of Joe & Janine",
+      "genre": "OPM pop",
+      "discovery": "youtube",
+      "youtube_id": "H84CYaNZyBI",
+      "reference": "https://www.youtube.com/watch?v=H84CYaNZyBI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=H84CYaNZyBI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 464,
+      "title": "A Donde Va El Viento",
+      "artist": "Julieta Venegas",
+      "genre": "Latin pop / world",
+      "discovery": "tiktok",
+      "youtube_id": "pw8z12mhpAM",
+      "reference": "https://www.youtube.com/watch?v=pw8z12mhpAM",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-mexico-2025?from_seo_redirect=1&lang=es-419",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pw8z12mhpAM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 465,
+      "title": "我懷念的 (Wo Huai Nian De)",
+      "artist": "Stefanie Sun",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "rfjeRtVsQXQ",
+      "reference": "https://www.youtube.com/watch?v=rfjeRtVsQXQ",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rfjeRtVsQXQ",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
     }
   ]
 }
