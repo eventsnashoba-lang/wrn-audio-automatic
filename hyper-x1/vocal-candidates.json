@@ -78,6 +78,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=No4Ku3NGQOU",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.youtube.com/watch?v=No4Ku3NGQOU",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -159,6 +164,11 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MgsdDfdGdHc",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
           "url": "https://www.youtube.com/watch?v=MgsdDfdGdHc",
           "kind": "discovery_reference_only"
         }
@@ -332,6 +342,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=aUjAD7g2JWA",
           "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.youtube.com/watch?v=aUjAD7g2JWA",
+          "kind": "discovery_reference_only"
         }
       ]
     },
@@ -384,6 +399,11 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=crtQSTYWtqE",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "tiktok",
           "url": "https://www.youtube.com/watch?v=crtQSTYWtqE",
           "kind": "discovery_reference_only"
         }
@@ -5297,6 +5317,296 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=rfjeRtVsQXQ",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 466,
+      "title": "Ich bin wie du",
+      "artist": "Marianne Rosenberg",
+      "genre": "Schlager / Discofox",
+      "discovery": "youtube",
+      "youtube_id": "zYREfL2j3tw",
+      "reference": "https://www.youtube.com/watch?v=zYREfL2j3tw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zYREfL2j3tw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 467,
+      "title": "恋風 (Koikaze)",
+      "artist": "Lilas Ikuta",
+      "genre": "J-pop",
+      "discovery": "tiktok",
+      "youtube_id": "WEYKF44MWNU",
+      "reference": "https://www.youtube.com/watch?v=WEYKF44MWNU",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WEYKF44MWNU",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 468,
+      "title": "Save the Last Dance for Me",
+      "artist": "The Drifters",
+      "genre": "Oldies / soul dansante",
+      "discovery": "youtube",
+      "youtube_id": "vYgxbYlhUnw",
+      "reference": "https://www.youtube.com/watch?v=vYgxbYlhUnw",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vYgxbYlhUnw",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 469,
+      "title": "明日の私に幸あれ (Ashita no Watashi ni Sachi Are)",
+      "artist": "Nanawo Akari",
+      "genre": "J-pop / anime pop",
+      "discovery": "tiktok",
+      "youtube_id": "_bwck8VdBLo",
+      "reference": "https://www.youtube.com/watch?v=_bwck8VdBLo",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_bwck8VdBLo",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 470,
+      "title": "This Is What It Feels Like",
+      "artist": "Armin van Buuren & Trevor Guthrie",
+      "genre": "EDM mélodique / dance vocale",
+      "discovery": "youtube",
+      "youtube_id": "HukyFUAVuGo",
+      "reference": "https://www.youtube.com/watch?v=HukyFUAVuGo",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HukyFUAVuGo",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 471,
+      "title": "STOP GENERATION",
+      "artist": "Tina Moon",
+      "genre": "J-pop",
+      "discovery": "tiktok",
+      "youtube_id": "c_j0-3O4Pgs",
+      "reference": "https://www.youtube.com/watch?v=c_j0-3O4Pgs",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=c_j0-3O4Pgs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 472,
+      "title": "See Tình",
+      "artist": "Hoàng Thùy Linh",
+      "genre": "V-pop / dance",
+      "discovery": "youtube",
+      "youtube_id": "vdck9OBanpc",
+      "reference": "https://www.youtube.com/watch?v=vdck9OBanpc",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vdck9OBanpc",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 473,
+      "title": "Wasiu Ayinde",
+      "artist": "BhadBoi OML",
+      "genre": "Afropop / Fuji",
+      "discovery": "tiktok",
+      "youtube_id": "P6P1BQ0tw8k",
+      "reference": "https://www.youtube.com/watch?v=P6P1BQ0tw8k",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/summer-2025-songs-dominating-tiktok-in-nigeria-and-south-africa?lang=en-ZA",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=P6P1BQ0tw8k",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 474,
+      "title": "小幸運 (A Little Happiness)",
+      "artist": "Hebe Tien",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "YD9r_tTtlaA",
+      "reference": "https://www.youtube.com/watch?v=YD9r_tTtlaA",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YD9r_tTtlaA",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 475,
+      "title": "Doma",
+      "artist": "Jósean Log",
+      "genre": "Pop latino alternative",
+      "discovery": "tiktok",
+      "youtube_id": "1ywXRvrxll4",
+      "reference": "https://www.youtube.com/watch?v=1ywXRvrxll4",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-2026-mx?lang=es-419",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1ywXRvrxll4",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 476,
+      "title": "光輝歲月 (Glorious Years)",
+      "artist": "Beyond",
+      "genre": "Cantopop / pop rock",
+      "discovery": "youtube",
+      "youtube_id": "BfZ77lVOF4E",
+      "reference": "https://www.youtube.com/watch?v=BfZ77lVOF4E",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BfZ77lVOF4E",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 477,
+      "title": "Forever Young",
+      "artist": "Alphaville",
+      "genre": "Synthpop / oldies",
+      "discovery": "tiktok",
+      "youtube_id": "W5guhMw_EH0",
+      "reference": "https://www.youtube.com/watch?v=W5guhMw_EH0",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/der-tiktok-jahresrueckblick-2024?lang=de-DE",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=W5guhMw_EH0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 478,
+      "title": "Tum Hi Ho",
+      "artist": "Arijit Singh & Mithoon",
+      "genre": "Bollywood / love",
+      "discovery": "youtube",
+      "youtube_id": "fsiPzT50ZiM",
+      "reference": "https://www.youtube.com/watch?v=fsiPzT50ZiM",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fsiPzT50ZiM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 479,
+      "title": "Your Love Is My Drug",
+      "artist": "Kesha",
+      "genre": "Dance pop",
+      "discovery": "tiktok",
+      "youtube_id": "Gp-V1PqVQXs",
+      "reference": "https://www.youtube.com/watch?v=Gp-V1PqVQXs",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2025?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gp-V1PqVQXs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 480,
+      "title": "她說 (She Says)",
+      "artist": "JJ Lin",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "2YKd5uG-v_o",
+      "reference": "https://www.youtube.com/watch?v=2YKd5uG-v_o",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2YKd5uG-v_o",
           "kind": "discovery_reference_only"
         }
       ],
