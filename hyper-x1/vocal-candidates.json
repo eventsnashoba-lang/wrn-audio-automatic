@@ -5611,6 +5611,296 @@
         }
       ],
       "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 481,
+      "title": "Griechischer Wein",
+      "artist": "Udo Jürgens",
+      "genre": "Schlager classique",
+      "discovery": "youtube",
+      "youtube_id": "eKveb4BjK_c",
+      "reference": "https://www.youtube.com/watch?v=eKveb4BjK_c",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eKveb4BjK_c",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 482,
+      "title": "君と夏フェス (Kimi to Natsu Fes)",
+      "artist": "SHISHAMO",
+      "genre": "J-Pop / pop rock",
+      "discovery": "tiktok",
+      "youtube_id": "y50Pl6pbqlk",
+      "reference": "https://www.youtube.com/watch?v=y50Pl6pbqlk",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok2026tiktok-songs-of-the-summer-2026?lang=ja-JP",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=y50Pl6pbqlk",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 483,
+      "title": "唯一 (The One and Only)",
+      "artist": "Leehom Wang",
+      "genre": "Mandopop / love",
+      "discovery": "youtube",
+      "youtube_id": "HQhOhO3JSG0",
+      "reference": "https://www.youtube.com/watch?v=HQhOhO3JSG0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HQhOhO3JSG0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 484,
+      "title": "ดวงใจ",
+      "artist": "ปราง ปรางทิพย์ (Prang Prangthip)",
+      "genre": "T-Pop / pop mélodique",
+      "discovery": "tiktok",
+      "youtube_id": "t-DEVFNfSU4",
+      "reference": "https://www.youtube.com/watch?v=t-DEVFNfSU4",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-behind-the-song-thailand?lang=th-TH",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=t-DEVFNfSU4",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 485,
+      "title": "All That She Wants",
+      "artist": "Ace of Base",
+      "genre": "Pop dance / reggae-pop",
+      "discovery": "youtube",
+      "youtube_id": "FpkawF5GWMI",
+      "reference": "https://www.youtube.com/watch?v=FpkawF5GWMI",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FpkawF5GWMI",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 486,
+      "title": "HMPH! (feat. SOLE)",
+      "artist": "PLAVE feat. SOLE",
+      "genre": "K-Pop",
+      "discovery": "tiktok",
+      "youtube_id": "YcH2U4HHIDs",
+      "reference": "https://www.youtube.com/watch?v=YcH2U4HHIDs",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songs-of-the-summer-2026?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YcH2U4HHIDs",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 487,
+      "title": "Roly-Poly",
+      "artist": "T-ARA",
+      "genre": "K-Pop / disco dance",
+      "discovery": "youtube",
+      "youtube_id": "Pws7laZhyP0",
+      "reference": "https://www.youtube.com/watch?v=Pws7laZhyP0",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Pws7laZhyP0",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 488,
+      "title": "Messy (From F1® The Movie)",
+      "artist": "ROSÉ",
+      "genre": "Pop / love",
+      "discovery": "tiktok",
+      "youtube_id": "PU-vcwjd-5Y",
+      "reference": "https://www.youtube.com/watch?v=PU-vcwjd-5Y",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/songofthesummer-2025?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PU-vcwjd-5Y",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 489,
+      "title": "Maria Magdalena (Remastered 2009)",
+      "artist": "Sandra",
+      "genre": "Oldies / synth-pop",
+      "discovery": "youtube",
+      "youtube_id": "XqVaGnzDfEg",
+      "reference": "https://www.youtube.com/watch?v=XqVaGnzDfEg",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XqVaGnzDfEg",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 490,
+      "title": "Abrazado a Ti",
+      "artist": "Kevin Kaarl",
+      "genre": "Pop indie / love latino",
+      "discovery": "tiktok",
+      "youtube_id": "wjNgoUMj5PE",
+      "reference": "https://www.youtube.com/watch?v=wjNgoUMj5PE",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-mexico-2025?lang=es-419",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wjNgoUMj5PE",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 491,
+      "title": "Sinaran",
+      "artist": "Sheila Majid",
+      "genre": "Pop malaisienne / city pop",
+      "discovery": "youtube",
+      "youtube_id": "fO0iTqHSu9A",
+      "reference": "https://www.youtube.com/watch?v=fO0iTqHSu9A",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fO0iTqHSu9A",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 492,
+      "title": "LDR",
+      "artist": "Shoti",
+      "genre": "OPM / pop love",
+      "discovery": "tiktok",
+      "youtube_id": "eUb-UB8Beho",
+      "reference": "https://www.youtube.com/watch?v=eUb-UB8Beho",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/2025mediaday?lang=ko-KR",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eUb-UB8Beho",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 493,
+      "title": "Bailando (Spanish Version)",
+      "artist": "Enrique Iglesias feat. Descemer Bueno & Gente de Zona",
+      "genre": "Latino / pop dance",
+      "discovery": "youtube",
+      "youtube_id": "Iz0hjRq40ko",
+      "reference": "https://www.youtube.com/watch?v=Iz0hjRq40ko",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Iz0hjRq40ko",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 494,
+      "title": "De Color De Rosa",
+      "artist": "Mentiras: La Serie & Belinda",
+      "genre": "Latino / pop",
+      "discovery": "tiktok",
+      "youtube_id": "_dUdHFcIbpM",
+      "reference": "https://www.youtube.com/watch?v=_dUdHFcIbpM",
+      "discovery_refs": [
+        {
+          "platform": "tiktok",
+          "url": "https://newsroom.tiktok.com/tiktok-song-of-the-summer-mexico-2025?lang=es-419",
+          "kind": "discovery_reference_only"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_dUdHFcIbpM",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
+    },
+    {
+      "number": 495,
+      "title": "泡沫 (Bubble)",
+      "artist": "G.E.M.",
+      "genre": "Mandopop / power ballad",
+      "discovery": "youtube",
+      "youtube_id": "tqvCQuWku8Y",
+      "reference": "https://www.youtube.com/watch?v=tqvCQuWku8Y",
+      "discovery_refs": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tqvCQuWku8Y",
+          "kind": "discovery_reference_only"
+        }
+      ],
+      "audio_status": "awaiting_verified_authorized_source"
     }
   ]
 }
